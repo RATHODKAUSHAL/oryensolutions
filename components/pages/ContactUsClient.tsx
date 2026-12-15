@@ -1,8 +1,12 @@
 "use client";
 
+import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useState } from "react";
 
-import { ArrowRightIcon, CheckIcon } from "@/components/ui/icons";
+import { ArrowRightIcon } from "@/components/ui/icons";
+import { trackEvent } from "@/lib/analytics";
+import { routes } from "@/lib/site";
 
 const services = [
   "Startup MVP",
@@ -40,8 +44,8 @@ function ChoiceGroup({ name, label, options }: { name: string; label: string; op
 }
 
 export function ContactUsForm() {
+  const router = useRouter();
   const [loading, setLoading] = useState(false);
-  const [sent, setSent] = useState(false);
   const [error, setError] = useState("");
 
   async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
@@ -69,8 +73,14 @@ export function ContactUsForm() {
         }),
       });
       if (res.ok) {
+        trackEvent("generate_lead", {
+          form: "contact",
+          service: value("service") || undefined,
+          budget: value("budget") || undefined,
+          timeline: value("timeline") || undefined,
+        });
         form.reset();
-        setSent(true);
+        router.push(routes.thankYou);
         return;
       }
       const { error: message } = await res.json().catch(() => ({}));
@@ -80,23 +90,6 @@ export function ContactUsForm() {
     } finally {
       setLoading(false);
     }
-  }
-
-  if (sent) {
-    return (
-      <div className="flex min-h-[520px] flex-col items-center justify-center rounded-3xl border border-slate-200 bg-white p-10 text-center shadow-[0_30px_60px_rgba(2,16,36,0.08)]">
-        <span className="inline-flex h-16 w-16 items-center justify-center rounded-full bg-emerald-100">
-          <CheckIcon className="h-8 w-8 text-emerald-600" />
-        </span>
-        <h2 className="mt-6 text-2xl font-bold">Thank you, your enquiry is in</h2>
-        <p className="mt-3 max-w-sm text-[15px] leading-7 text-slate-600">
-          We&apos;ll review your project and reply by email with next steps and a time to talk.
-        </p>
-        <button type="button" onClick={() => setSent(false)} className="mt-8 text-sm font-semibold text-[var(--primary)]">
-          Send another enquiry
-        </button>
-      </div>
-    );
   }
 
   return (
@@ -175,7 +168,13 @@ export function ContactUsForm() {
 
       <label className="mt-5 flex items-start gap-3 text-sm text-slate-600">
         <input type="checkbox" name="consent" required className="mt-0.5 h-4 w-4 shrink-0 rounded border-slate-300 accent-[var(--primary)]" />
-        I agree to Oryen Solutions contacting me about this enquiry.
+        <span>
+          I agree to Oryen Solutions contacting me about this enquiry, as described in the{" "}
+          <Link href={routes.privacy} className="font-semibold text-[var(--primary)] underline underline-offset-2">
+            Privacy Policy
+          </Link>
+          .
+        </span>
       </label>
 
       {error ? <p className="mt-4 text-sm text-rose-600">{error}</p> : null}

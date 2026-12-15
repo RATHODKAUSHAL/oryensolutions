@@ -10,7 +10,7 @@ import { breadcrumbList, buildMetadata, routes, serviceSchema, webPageSchema } f
 export const metadata: Metadata = buildMetadata({
   title: "Software Development Services",
   description:
-    "Explore OryenSolutions services for web development, SaaS development, CRM development, AI automation, API integrations, mobile app development, and enterprise software solutions.",
+    "Explore Oryen Solutions services for web development, SaaS development, CRM development, AI automation, API integrations, mobile app development, and enterprise software solutions.",
   path: routes.services,
   keywords: [
     "web development company India",
@@ -32,7 +32,7 @@ export default function ServicesPage() {
           webPageSchema({
             name: "Software Development Services",
             description:
-              "Service directory for OryenSolutions covering custom software development, AI automation, integrations, and digital product engineering.",
+              "Service directory for Oryen Solutions covering custom software development, AI automation, integrations, and digital product engineering.",
             path: routes.services,
             type: "CollectionPage",
           }),
@@ -57,7 +57,7 @@ export default function ServicesPage() {
           </p>
           <h1 className="mt-5 max-w-5xl text-4xl font-bold sm:text-5xl lg:text-6xl">Software Development, Automation, and Integration Services</h1>
           <p className="mt-5 max-w-4xl text-lg leading-8 text-slate-600">
-            OryenSolutions helps businesses in Ahmedabad, Gujarat, India and global markets build modern digital products, streamline operations, and improve engineering workflows.
+            Oryen Solutions helps businesses in Ahmedabad, Gujarat, India and global markets build modern digital products, streamline operations, and improve engineering workflows.
           </p>
         </div>
       </section>

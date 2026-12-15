@@ -26,6 +26,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     description: page.metaDescription,
     path: `/services/${page.slug}`,
     keywords: page.keywords,
+    image: `/services/${page.slug}/opengraph-image`,
   });
 }
 

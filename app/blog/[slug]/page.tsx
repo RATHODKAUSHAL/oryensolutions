@@ -32,11 +32,12 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     path: blogPath(post.slug),
     keywords: post.keywords,
     type: "article",
+    image: `${blogPath(post.slug)}/opengraph-image`,
   });
 
   return {
     ...metadata,
-    // The root layout appends "| OryenSolutions" via its title template.
+    // The root layout appends "| Oryen Solutions" via its title template.
     title: post.metaTitle,
     openGraph: {
       ...metadata.openGraph,
@@ -149,6 +150,7 @@ export default async function BlogPostPage({ params }: PageProps) {
             dateModified: post.updatedAt,
             keywords: post.keywords,
             section: post.category,
+            image: `${path}/opengraph-image`,
           }),
           faqSchema(post.faqs),
         ]}

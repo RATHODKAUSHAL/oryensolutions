@@ -44,3 +44,13 @@ export function formatDate(iso: string) {
     timeZone: "UTC",
   });
 }
+
+/** Broad buying guides used to fill a list when a page has fewer topical posts than it needs. */
+const generalGuides = ["custom-software-development-cost-india", "outsourcing-software-development-to-india", "how-to-choose-software-development-company"];
+
+/** Posts that link to the given page (via relatedServices) first, topped up with general guides. */
+export function postsRelatedTo(path: string, limit = 3): BlogPost[] {
+  const linked = blogPosts.filter((post) => post.relatedServices.some((service) => service.href === path));
+  const fallback = generalGuides.map((slug) => blogPostMap[slug]).filter(Boolean);
+  return [...new Map([...linked, ...fallback].map((post) => [post.slug, post])).values()].slice(0, limit);
+}

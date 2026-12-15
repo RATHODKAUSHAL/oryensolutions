@@ -10,6 +10,7 @@ const navLinks = [
   { label: "Industries", href: "/#industries" },
   { label: "About", href: routes.about },
   { label: "Agile", href: routes.agileMindset },
+  { label: "Blog", href: routes.blog },
   { label: "Careers", href: routes.careers },
   { label: "Contact", href: routes.contact },
 ] as const;
@@ -17,6 +18,16 @@ const navLinks = [
 const serviceLinks = [
   { label: "Web, Mobile & SaaS", href: routes.servicesWeb },
   { label: "AI & Automation", href: routes.servicesAutomation },
+  { label: "Software Company in Ahmedabad", href: routes.ahmedabad },
+  { label: "Project Cost Calculator", href: routes.costCalculator },
+] as const;
+
+/** Keyword anchor text helps the most-searched guides rank for their target queries. */
+const guideLinks = [
+  { label: "Outsourcing software development to India", href: "/blog/outsourcing-software-development-to-india" },
+  { label: "Mobile app development cost", href: "/blog/mobile-app-development-cost" },
+  { label: "Custom software development cost in India", href: "/blog/custom-software-development-cost-india" },
+  { label: "Next.js vs React", href: "/blog/nextjs-vs-react" },
 ] as const;
 
 const socials = [
@@ -114,7 +125,16 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-14 flex flex-col gap-6 border-t border-white/10 pt-8 sm:flex-row sm:items-center sm:justify-between">
+        <nav aria-label="Popular guides" className="mt-12 flex flex-wrap items-center gap-x-6 gap-y-3">
+          <span className="text-xs font-semibold uppercase tracking-wider text-slate-500">Popular guides</span>
+          {guideLinks.map((item) => (
+            <Link key={item.href} href={item.href} className="text-sm text-slate-400 transition hover:text-white">
+              {item.label}
+            </Link>
+          ))}
+        </nav>
+
+        <div className="mt-8 flex flex-col gap-6 border-t border-white/10 pt-8 sm:flex-row sm:items-center sm:justify-between">
           <nav aria-label="Footer" className="flex flex-wrap gap-x-6 gap-y-3">
             {navLinks.map((item) => (
               <Link key={item.label} href={item.href} className="text-sm font-medium text-slate-300 transition hover:text-white">
@@ -144,6 +164,14 @@ export function Footer() {
 
         <div className="flex flex-col items-center justify-between gap-2 border-t border-white/10 py-6 text-xs text-slate-500 sm:flex-row">
           <p>© {new Date().getFullYear()} Oryen Solutions. All rights reserved.</p>
+          <nav aria-label="Legal" className="flex gap-4">
+            <Link href={routes.privacy} className="transition hover:text-white">
+              Privacy Policy
+            </Link>
+            <Link href={routes.terms} className="transition hover:text-white">
+              Terms of Use
+            </Link>
+          </nav>
           <p>Designed &amp; built in Ahmedabad, India.</p>
         </div>
       </div>

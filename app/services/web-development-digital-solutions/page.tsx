@@ -8,8 +8,8 @@ export const metadata: Metadata = buildMetadata({
   description:
     "Custom web applications, mobile apps, CRM & ERP systems and SaaS products built by Oryen Solutions for startups and businesses in the US and worldwide.",
   path: routes.servicesWeb,
+  image: `${routes.servicesWeb}/opengraph-image`,
   keywords: ["Next.js development services", "SaaS development company", "custom CRM development"],
-  image: "/Assets/Web Development & Digital Solutions.png",
 });
 
 export default function WebDevelopmentPage() {
@@ -19,7 +19,7 @@ export default function WebDevelopmentPage() {
       slug={routes.servicesWeb}
       title="Web, Mobile & SaaS Development"
       description="From customer-facing websites and mobile apps to CRMs and full SaaS products, we design and build software that's fast, reliable and ready to grow with your business."
-      heroImage="/Assets/Web Development & Digital Solutions.png"
+      heroImage="/images/web-development-digital-solutions.webp"
       highlights={["Next.js & React", "Android & iOS", "CRM & ERP", "SaaS products"]}
       capabilities={[
         {
@@ -84,7 +84,7 @@ export default function WebDevelopmentPage() {
         {
           question: "Do you develop custom SaaS products?",
           answer:
-            "Yes. OryenSolutions develops SaaS products from MVP to scale, including dashboards, role-based user areas, admin panels, and connected business workflows.",
+            "Yes. Oryen Solutions develops SaaS products from MVP to scale, including dashboards, role-based user areas, admin panels, and connected business workflows.",
         },
         {
           question: "Can you build a custom CRM as part of web development?",
@@ -122,9 +122,9 @@ export default function WebDevelopmentPage() {
             "Yes. We support ongoing optimization, feature iteration, performance tuning, and maintenance after launch.",
         },
         {
-          question: "Why choose OryenSolutions as a web development company in India?",
+          question: "Why choose Oryen Solutions as a web development company in India?",
           answer:
-            "OryenSolutions combines modern engineering, SEO-aware architecture, and practical business workflow understanding from Ahmedabad, Gujarat, India for local and global clients.",
+            "Oryen Solutions combines modern engineering, SEO-aware architecture, and practical business workflow understanding from Ahmedabad, Gujarat, India for local and global clients.",
         },
       ]}
     />

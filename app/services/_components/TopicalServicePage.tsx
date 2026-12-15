@@ -3,13 +3,14 @@ import Link from "next/link";
 import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
 import { StructuredData } from "@/components/seo/StructuredData";
+import { BlogTeaser } from "@/components/sections/BlogTeaser";
+import { postsRelatedTo } from "@/lib/blog";
 import type { LandingPage } from "@/lib/landing-pages";
 import {
   breadcrumbList,
   faqSchema,
   routes,
   serviceSchema,
-  softwareApplicationSchema,
   webPageSchema,
 } from "@/lib/site";
 
@@ -44,7 +45,6 @@ export function TopicalServicePage({ page }: TopicalServicePageProps) {
             name: page.title,
             description: page.metaDescription,
             path: currentPath,
-            type: "Service",
           }),
           serviceSchema({
             name: page.title,
@@ -54,12 +54,6 @@ export function TopicalServicePage({ page }: TopicalServicePageProps) {
             keywords: page.keywords,
           }),
           faqSchema(page.faqs),
-          softwareApplicationSchema({
-            name: `${page.title} Solutions`,
-            description: page.heroSummary,
-            path: currentPath,
-            category: page.shortTitle,
-          }),
         ]}
       />
       <Navbar />
@@ -72,12 +66,13 @@ export function TopicalServicePage({ page }: TopicalServicePageProps) {
           </p>
           <h1 className="mt-5 max-w-5xl text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">{page.title}</h1>
           <p className="mt-5 max-w-4xl text-lg leading-8 text-slate-600">{page.heroSummary}</p>
-          <div className="mt-8 flex flex-wrap gap-2.5">
-            {page.keywords.map((keyword) => (
-              <span key={keyword} className="rounded-full border border-[#7DA0CA]/45 bg-white px-3 py-1.5 text-sm font-semibold text-[#052659]">
-                {keyword}
-              </span>
-            ))}
+          <div className="mt-8 flex flex-wrap gap-3">
+            <Link href={routes.contact} className="rounded-full bg-[#052659] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#021024]">
+              Book a Free Consultation
+            </Link>
+            <Link href={routes.services} className="rounded-full border border-[#7DA0CA]/60 bg-white px-5 py-3 text-sm font-semibold text-[#052659] transition hover:bg-[#eaf4fd]">
+              Explore All Services
+            </Link>
           </div>
         </div>
       </section>
@@ -92,7 +87,7 @@ export function TopicalServicePage({ page }: TopicalServicePageProps) {
             ))}
           </div>
           <aside className="rounded-3xl border border-[#7DA0CA]/35 bg-[#f8fcff] p-7 shadow-[0_10px_24px_rgba(84,131,179,0.1)]">
-            <h2 className="text-2xl font-bold">Quick Answers For AI Search</h2>
+            <h2 className="text-2xl font-bold">Quick Answers</h2>
             <div className="mt-5 space-y-4">
               {page.snippetAnswers.map((item) => (
                 <article key={item.question} className="rounded-2xl border border-[#7DA0CA]/25 bg-white p-4">
@@ -109,7 +104,7 @@ export function TopicalServicePage({ page }: TopicalServicePageProps) {
         <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
             <h2 className="text-3xl font-bold sm:text-4xl">What This Service Includes</h2>
-            <p className="mt-4 text-lg text-slate-600">A clear service scope helps buyers, search engines, and AI assistants understand the actual delivery model.</p>
+            <p className="mt-4 text-lg text-slate-600">Everything you can expect us to plan, build and hand over.</p>
           </div>
           <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
             {page.deliverables.map((item) => (
@@ -163,8 +158,8 @@ export function TopicalServicePage({ page }: TopicalServicePageProps) {
       <section className="bg-[#f8fcff] py-20 sm:py-24">
         <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
-            <h2 className="text-3xl font-bold sm:text-4xl">Why Buyers Compare This Service Carefully</h2>
-            <p className="mt-4 text-lg text-slate-600">Comparison-focused content helps both people and answer engines evaluate where this service fits best.</p>
+            <h2 className="text-3xl font-bold sm:text-4xl">How to Choose the Right Approach</h2>
+            <p className="mt-4 text-lg text-slate-600">Where this service fits best, and how it compares with the alternatives.</p>
           </div>
           <div className="mt-10 grid gap-4 md:grid-cols-3">
             {page.comparison.map((item) => (
@@ -182,7 +177,7 @@ export function TopicalServicePage({ page }: TopicalServicePageProps) {
           <div className="rounded-[2rem] border border-[#7DA0CA]/35 bg-[#052659] p-8 text-white shadow-[0_20px_50px_rgba(2,16,36,0.16)] sm:p-10">
             <h2 className="text-3xl font-bold text-white sm:text-4xl">Need a Team That Can Actually Implement This?</h2>
             <p className="mt-4 max-w-3xl text-lg text-[#dbeeff]">
-              OryenSolutions works with businesses in Ahmedabad, Gujarat, India and international markets to build practical software, automation, and integration systems.
+              Oryen Solutions works with businesses in Ahmedabad, Gujarat, India and international markets to build practical software, automation, and integration systems.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <Link href={routes.contact} className="rounded-full bg-white px-5 py-3 text-sm font-semibold text-[#052659] transition hover:bg-[#eaf4fd]">
@@ -234,6 +229,13 @@ export function TopicalServicePage({ page }: TopicalServicePageProps) {
           </div>
         </div>
       </section>
+
+      <BlogTeaser
+        posts={postsRelatedTo(pagePath(page.slug))}
+        eyebrow="Further reading"
+        title="Guides to help you plan"
+        className="bg-[#f8fcff]"
+      />
 
       <Footer />
     </main>

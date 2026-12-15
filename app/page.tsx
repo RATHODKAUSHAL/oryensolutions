@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
 import { StructuredData } from "@/components/seo/StructuredData";
+import { BlogTeaser } from "@/components/sections/BlogTeaser";
 import { CTASection } from "@/components/sections/CTASection";
 import { EngagementSection } from "@/components/sections/EngagementSection";
 import { FAQSection } from "@/components/sections/FAQSection";
@@ -15,16 +16,28 @@ import { StartupSection } from "@/components/sections/StartupSection";
 import { StatsBar } from "@/components/sections/StatsBar";
 import { WhyChooseUs } from "@/components/sections/WhyChooseUs";
 import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
+import { blogPostMap } from "@/lib/blog";
 import { homeFaqs } from "@/lib/faqs";
 import { breadcrumbList, buildMetadata, faqSchema, routes, serviceSchema, webPageSchema } from "@/lib/site";
 
-export const metadata: Metadata = buildMetadata({
-  title: "Custom Software, Web & Mobile App Development Company",
-  description:
-    "Oryen Solutions builds web platforms, mobile apps, CRM & ERP systems, SaaS products and startup MVPs for clients in the US and worldwide, across 10+ industries. Book a free consultation.",
-  path: routes.home,
-  keywords: ["custom software development", "mobile app development company", "CRM development company", "SaaS development company"],
-});
+const homeTitle = "Oryen Solutions – Custom Software & App Development Company";
+
+export const metadata: Metadata = {
+  ...buildMetadata({
+    title: homeTitle,
+    description:
+      "Oryen Solutions builds web platforms, mobile apps, CRM & ERP systems, SaaS products and startup MVPs for clients in the US and worldwide, across 10+ industries. Book a free consultation.",
+    path: routes.home,
+    keywords: ["custom software development", "mobile app development company", "CRM development company", "SaaS development company"],
+  }),
+  // Brand first, and never suffixed by the layout's title template.
+  title: { absolute: homeTitle },
+};
+
+/** The guides that already earn search impressions get the strongest internal link: the home page. */
+const featuredGuides = ["outsourcing-software-development-to-india", "mobile-app-development-cost", "custom-software-development-cost-india"]
+  .map((slug) => blogPostMap[slug])
+  .filter(Boolean);
 
 export default function Home() {
   return (
@@ -33,9 +46,9 @@ export default function Home() {
         data={[
           breadcrumbList([{ name: "Home", path: routes.home }]),
           webPageSchema({
-            name: "OryenSolutions Home",
+            name: "Oryen Solutions Home",
             description:
-              "Homepage for OryenSolutions, a software development company offering web development, mobile apps, AI automation, and software integration services.",
+              "Homepage for Oryen Solutions, a software development company offering web development, mobile apps, AI automation, and software integration services.",
             path: routes.home,
           }),
           faqSchema([...homeFaqs]),
@@ -63,6 +76,7 @@ export default function Home() {
       <ProcessSection />
       <EngagementSection />
       <IntegrationsSection />
+      <BlogTeaser posts={featuredGuides} />
       <FAQSection />
       <CTASection />
       <Footer />

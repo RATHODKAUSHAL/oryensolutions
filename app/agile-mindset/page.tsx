@@ -85,14 +85,13 @@ export default function AgileMindsetPage() {
           ]),
           webPageSchema({
             name: "Agile Delivery Approach",
-            description: "How OryenSolutions uses agile delivery to accelerate software and automation projects.",
+            description: "How Oryen Solutions uses agile delivery to accelerate software and automation projects.",
             path: routes.agileMindset,
           }),
           articleSchema({
             headline: "How Oryen Solutions Delivers Faster With Agile",
             description: "An overview of the agile planning, sprint execution and continuous improvement methods used by Oryen Solutions.",
             path: routes.agileMindset,
-            image: "/Assets/Oryen_Solutions.png",
           }),
           faqSchema([...agileFaqs]),
         ]}

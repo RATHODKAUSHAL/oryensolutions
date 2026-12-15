@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const siteConfig = {
-  name: "OryenSolutions",
+  name: "Oryen Solutions",
   legalName: "Oryen Solutions",
   description:
     "Oryen Solutions is a software development company in Ahmedabad, Gujarat, India delivering web development, SaaS development, CRM development, mobile app development, AI automation, API integrations, and enterprise software solutions for global clients.",
@@ -51,6 +51,11 @@ export const routes = {
   servicesWeb: "/services/web-development-digital-solutions",
   servicesAutomation: "/services/software-integration-custom-automation",
   blog: "/blog",
+  privacy: "/privacy-policy",
+  terms: "/terms",
+  thankYou: "/thank-you",
+  ahmedabad: "/software-company-ahmedabad",
+  costCalculator: "/project-cost-calculator",
 } as const;
 
 export function absoluteUrl(path: string) {
@@ -62,6 +67,10 @@ type MetadataOptions = {
   description: string;
   path: string;
   keywords?: string[];
+  /**
+   * Share image. Defaults to the site-wide generated card; routes with their own
+   * opengraph-image file (services, blog posts) override it automatically.
+   */
   image?: string;
   type?: "website" | "article";
 };
@@ -71,7 +80,7 @@ export function buildMetadata({
   description,
   path,
   keywords = [],
-  image = "/Assets/Oryen_Solutions.png",
+  image = "/opengraph-image",
   type = "website",
 }: MetadataOptions): Metadata {
   const url = absoluteUrl(path);
@@ -106,14 +115,7 @@ export function buildMetadata({
       description,
       siteName: siteConfig.name,
       locale: "en_US",
-      images: [
-        {
-          url: absoluteUrl(image),
-          width: 1320,
-          height: 752,
-          alt: title,
-        },
-      ],
+      images: [{ url: absoluteUrl(image), alt: title }],
     },
     twitter: {
       card: "summary_large_image",
@@ -145,8 +147,8 @@ export function organizationSchema() {
     name: siteConfig.legalName,
     alternateName: siteConfig.name,
     url: siteConfig.url,
-    logo: absoluteUrl("/Assets/Oryen_Solutions.png"),
-    image: absoluteUrl("/Assets/Oryen_Solutions.png"),
+    logo: absoluteUrl("/images/oryen-solutions-logo.png"),
+    image: absoluteUrl("/images/oryen-solutions-logo.png"),
     email: siteConfig.email,
     telephone: siteConfig.phone,
     description: siteConfig.description,
@@ -178,7 +180,7 @@ export function localBusinessSchema() {
     "@type": "ProfessionalService",
     "@id": `${siteConfig.url}#localbusiness`,
     name: siteConfig.legalName,
-    image: absoluteUrl("/Assets/Oryen_Solutions.png"),
+    image: absoluteUrl("/images/oryen-solutions-logo.png"),
     url: siteConfig.url,
     telephone: siteConfig.phone,
     email: siteConfig.email,
@@ -235,7 +237,7 @@ export function webPageSchema({
     about: {
       "@id": `${siteConfig.url}#organization`,
     },
-    primaryImageOfPage: absoluteUrl("/Assets/Oryen_Solutions.png"),
+    primaryImageOfPage: absoluteUrl("/images/oryen-solutions-logo.png"),
     inLanguage: "en",
   };
 }
@@ -298,7 +300,7 @@ export function articleSchema({
   headline,
   description,
   path,
-  image = "/Assets/Agile.jpg",
+  image = "/images/agile-mindset.jpg",
 }: {
   headline: string;
   description: string;
@@ -322,58 +324,6 @@ export function articleSchema({
   };
 }
 
-export function reviewSchema() {
-  return {
-    "@context": "https://schema.org",
-    "@type": "Review",
-    itemReviewed: {
-      "@id": `${siteConfig.url}#organization`,
-    },
-    author: {
-      "@type": "Person",
-      name: "OryenSolutions Client",
-    },
-    reviewRating: {
-      "@type": "Rating",
-      ratingValue: 5,
-      bestRating: 5,
-    },
-    reviewBody:
-      "Oryen Solutions is known for practical delivery, responsive communication, and strong execution across software development and automation initiatives.",
-  };
-}
-
-export function softwareApplicationSchema({
-  name,
-  description,
-  path,
-  category,
-}: {
-  name: string;
-  description: string;
-  path: string;
-  category: string;
-}) {
-  return {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    name,
-    description,
-    applicationCategory: category,
-    operatingSystem: "Web",
-    url: absoluteUrl(path),
-    provider: {
-      "@id": `${siteConfig.url}#organization`,
-    },
-    offers: {
-      "@type": "Offer",
-      price: "0",
-      priceCurrency: "USD",
-      availability: "https://schema.org/InStock",
-    },
-  };
-}
-
 export function blogPostingSchema({
   headline,
   description,
@@ -382,7 +332,7 @@ export function blogPostingSchema({
   dateModified,
   keywords = [],
   section,
-  image = "/Assets/Oryen_Solutions.png",
+  image = "/images/oryen-solutions-logo.png",
 }: {
   headline: string;
   description: string;

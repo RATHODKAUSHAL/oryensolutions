@@ -91,7 +91,7 @@ export function PWAController() {
   return (
     <div className="fixed inset-x-4 bottom-4 z-50 md:left-auto md:right-6 md:max-w-sm">
       <div className="rounded-[1.75rem] border border-[#7DA0CA]/35 bg-white/95 p-4 shadow-[0_20px_50px_rgba(2,16,36,0.18)] backdrop-blur-xl">
-        <p className="text-sm font-semibold text-[#052659]">Install OryenSolutions</p>
+        <p className="text-sm font-semibold text-[#052659]">Install Oryen Solutions</p>
         <p className="mt-1 text-sm leading-6 text-slate-600">
           Add the app to your home screen for faster access and a cleaner mobile experience.
         </p>

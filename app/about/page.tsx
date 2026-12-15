@@ -69,7 +69,7 @@ const aboutFaqs = [
 ] as const;
 
 export const metadata: Metadata = buildMetadata({
-  title: "About Oryen Solutions",
+  title: "About Us – Software Company in Ahmedabad",
   description:
     "Oryen Solutions is a founder-led software studio in Ahmedabad, India, building web, mobile, CRM, SaaS and AI automation solutions for clients in the US and worldwide.",
   path: routes.about,
@@ -83,9 +83,9 @@ export default function AboutPage() {
         data={[
           organizationSchema(),
           webPageSchema({
-            name: "About OryenSolutions",
+            name: "About Oryen Solutions",
             description:
-              "Learn about OryenSolutions, an Ahmedabad-based software and automation company focused on agile engineering and practical digital delivery.",
+              "Learn about Oryen Solutions, an Ahmedabad-based software and automation company focused on agile engineering and practical digital delivery.",
             path: routes.about,
             type: "AboutPage",
           }),

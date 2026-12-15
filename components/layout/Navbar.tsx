@@ -7,7 +7,7 @@ import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
 
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
-import { ArrowRightIcon, CodeIcon, LayersIcon, PlugIcon } from "@/components/ui/icons";
+import { ArrowRightIcon, CalculatorIcon, CodeIcon, LayersIcon, PlugIcon } from "@/components/ui/icons";
 
 type NavItem = { label: string; href: string; description?: string; icon?: typeof CodeIcon };
 
@@ -35,11 +35,18 @@ const navGroups: { about: readonly NavItem[]; services: readonly NavItem[] } = {
       description: "Connect your systems and automate manual work",
       icon: PlugIcon,
     },
+    {
+      label: "Project Cost Calculator",
+      href: "/project-cost-calculator",
+      description: "Instant cost and timeline estimate, free",
+      icon: CalculatorIcon,
+    },
   ],
 } as const;
 
 const topLinks: readonly NavItem[] = [
   { label: "Home", href: "/" },
+  { label: "Blog", href: "/blog" },
   { label: "Careers", href: "/careers" },
   { label: "Contact Us", href: "/contact-us" },
 ] as const;
@@ -187,12 +194,12 @@ export function Navbar() {
       <div className="mx-auto flex h-[72px] w-full max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <Link href="/" aria-label="Oryen Solutions home">
           <Image
-            src="/Assets/Oryen_Solutions.png"
+            src="/images/oryen-solutions-logo.png"
             alt="Oryen Solutions logo"
-            width={1320}
-            height={752}
-            sizes="(max-width: 768px) 112px, 128px"
-            className="h-16 w-auto object-contain"
+            width={600}
+            height={159}
+            sizes="(max-width: 640px) 106px, 121px"
+            className="h-7 w-auto object-contain sm:h-8"
             priority
           />
         </Link>
@@ -203,6 +210,12 @@ export function Navbar() {
           </Link>
           <Dropdown label="Services" items={navGroups.services} wide />
           <Dropdown label="About" items={navGroups.about} />
+          <Link
+            href="/blog"
+            className={`${linkBase} ${pathname.startsWith("/blog") ? "text-[var(--primary)]" : "text-slate-700 hover:text-[var(--primary)]"}`}
+          >
+            Blog
+          </Link>
           <Link
             href="/careers"
             className={`${linkBase} ${pathname === "/careers" ? "text-[var(--primary)]" : "text-slate-700 hover:text-[var(--primary)]"}`}

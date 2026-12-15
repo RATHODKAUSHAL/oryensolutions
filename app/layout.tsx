@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import type { Viewport } from "next";
 import { Caveat, Plus_Jakarta_Sans } from "next/font/google";
 import Script from "next/script";
+import { ContactClickTracker } from "@/components/analytics/ContactClickTracker";
 import { IntroLoader } from "@/components/loading/IntroLoader";
 import { RouteProgress } from "@/components/loading/RouteProgress";
 import { PWAController } from "@/components/pwa/PWAController";
@@ -25,8 +26,8 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   manifest: "/manifest.webmanifest",
   title: {
-    default: "OryenSolutions | Web, Mobile, AI Automation & Custom Software",
-    template: "%s | OryenSolutions",
+    default: "Oryen Solutions | Web, Mobile, AI Automation & Custom Software",
+    template: "%s | Oryen Solutions",
   },
   description: siteConfig.description,
   applicationName: siteConfig.name,
@@ -45,22 +46,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: siteConfig.url,
     siteName: siteConfig.name,
-    title: "OryenSolutions | Web, Mobile, AI Automation & Custom Software",
+    title: "Oryen Solutions | Web, Mobile, AI Automation & Custom Software",
     description: siteConfig.description,
-    images: [
-      {
-        url: "/Assets/Oryen_Solutions.png",
-        width: 1320,
-        height: 752,
-        alt: "Oryen Solutions logo and brand graphic",
-      },
-    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "OryenSolutions | Web, Mobile, AI Automation & Custom Software",
+    title: "Oryen Solutions | Web, Mobile, AI Automation & Custom Software",
     description: siteConfig.description,
-    images: ["/Assets/Oryen_Solutions.png"],
   },
   icons: {
     icon: [{ url: "/favicon.ico" }],
@@ -73,6 +65,13 @@ export const metadata: Metadata = {
     title: siteConfig.name,
   },
   category: "technology",
+  // Site ownership codes from Google Search Console and Bing Webmaster Tools (HTML tag method).
+  verification: {
+    google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || undefined,
+    other: process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION
+      ? { "msvalidate.01": process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION }
+      : undefined,
+  },
 };
 
 export const viewport: Viewport = {
@@ -102,6 +101,7 @@ export default function RootLayout({
         <StructuredData data={[organizationSchema(), localBusinessSchema(), websiteSchema()]} />
         {children}
         <PWAController />
+        <ContactClickTracker />
       </body>
     </html>
   );

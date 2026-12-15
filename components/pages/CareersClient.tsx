@@ -1,11 +1,14 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 
 import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { trackEvent } from "@/lib/analytics";
+import { routes } from "@/lib/site";
 
 const benefits = [
   "Real project ownership with direct leadership collaboration",
@@ -30,6 +33,7 @@ export function CareersClient() {
     const res = await fetch("/api/resume-submit", { method: "POST", body: data });
     setLoading(false);
     if (res.ok) {
+      trackEvent("job_application", { form: "careers" });
       form.reset();
       setStatus("Resume submitted successfully. We will contact you when relevant openings are available.");
       return;
@@ -49,9 +53,9 @@ export function CareersClient() {
             <p className="inline-flex rounded-full border border-[#7DA0CA]/70 bg-white px-4 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-[#052659]">
               Careers
             </p>
-            <h1 className="mt-5 text-4xl font-bold sm:text-5xl">Why Work With OryenSolutions?</h1>
+            <h1 className="mt-5 text-4xl font-bold sm:text-5xl">Why Work With Oryen Solutions?</h1>
             <p className="mt-4 text-lg text-slate-600">
-              Explore careers at OryenSolutions and connect with a team working across modern web development, mobile apps, and integration engineering.
+              Explore careers at Oryen Solutions and connect with a team working across modern web development, mobile apps, and integration engineering.
             </p>
           </div>
         </div>
@@ -88,6 +92,13 @@ export function CareersClient() {
                     {loading ? "Submitting..." : "Send Resume"}
                   </Button>
                   {status && <p className="text-sm text-slate-600">{status}</p>}
+                  <p className="text-xs text-slate-500">
+                    By sending your resume you agree to us storing it for up to 12 months, as described in our{" "}
+                    <Link href={routes.privacy} className="font-semibold text-[#0077b6] underline underline-offset-2">
+                      Privacy Policy
+                    </Link>
+                    .
+                  </p>
                 </form>
               </div>
             </section>

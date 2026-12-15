@@ -9,11 +9,16 @@ const retiredServicePages = [
 
 const nextConfig: NextConfig = {
   async redirects() {
-    return retiredServicePages.map((source) => ({
-      source,
-      destination: "/services",
-      permanent: true,
-    }));
+    return [
+      ...retiredServicePages.map((source) => ({
+        source,
+        destination: "/services",
+        permanent: true,
+      })),
+      // Images moved to /images with web-friendly names; keep old indexed URLs working.
+      { source: "/Assets/Oryen_Solutions.png", destination: "/images/oryen-solutions-logo.png", permanent: true },
+      { source: "/Assets/Agile.jpg", destination: "/images/agile-mindset.jpg", permanent: true },
+    ];
   },
 };
 

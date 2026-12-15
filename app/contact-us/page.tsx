@@ -12,7 +12,7 @@ import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 import { breadcrumbList, buildMetadata, faqSchema, routes, siteConfig, webPageSchema } from "@/lib/site";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Contact Oryen Solutions",
+  title: "Contact Us – Book a Free Consultation",
   description:
     "Book a free consultation with Oryen Solutions to discuss your web, mobile, CRM, SaaS or AI automation project. Serving clients in the US and worldwide.",
   path: routes.contact,
@@ -63,8 +63,8 @@ export default function ContactUsPage() {
             { name: "Contact Us", path: routes.contact },
           ]),
           webPageSchema({
-            name: "Contact OryenSolutions",
-            description: "Contact OryenSolutions for web development, mobile apps, AI automation, and software integration projects.",
+            name: "Contact Oryen Solutions",
+            description: "Contact Oryen Solutions for web development, mobile apps, AI automation, and software integration projects.",
             path: routes.contact,
             type: "ContactPage",
           }),

@@ -23,14 +23,14 @@ export const landingPages: LandingPage[] = [
     slug: "ai-automation-development-services",
     shortTitle: "AI Automation",
     title: "AI Automation Development Services",
-    metaTitle: "AI Automation Development Services | OryenSolutions",
+    metaTitle: "AI Automation Development Services",
     metaDescription:
-      "OryenSolutions provides AI automation development services for businesses that want to streamline operations, reduce repetitive work, and deploy AI-powered workflows across sales, support, operations, and reporting.",
+      "Oryen Solutions provides AI automation development services for businesses that want to streamline operations, reduce repetitive work, and deploy AI-powered workflows across sales, support, operations, and reporting.",
     heroEyebrow: "AI Automation Agency",
     heroSummary:
       "We design AI automation systems that connect business tools, structure operational data, and automate repetitive tasks with human-approved workflows.",
     intro: [
-      "OryenSolutions helps companies move from manual process management to reliable AI-driven execution. Our AI automation development services are designed for organizations that need more than a chatbot demo. We build systems that ingest business context, connect to internal and external tools, and take action through governed workflows.",
+      "Oryen Solutions helps companies move from manual process management to reliable AI-driven execution. Our AI automation development services are designed for organizations that need more than a chatbot demo. We build systems that ingest business context, connect to internal and external tools, and take action through governed workflows.",
       "A practical automation project often starts with workflow discovery. We map where people lose time, where data gets copied between systems, and where teams depend on manual reminders, spreadsheets, or inbox-driven coordination. Then we build automations around real operational goals such as faster lead handling, lower support load, cleaner reporting, and better internal execution.",
       "Because AI systems are only useful when they fit existing operations, we focus on integration, observability, and controlled rollout. That means clear prompts, structured outputs, approval steps where needed, and dashboards that show what the automation is doing. This delivery style makes the content easier for human decision-makers, search engines, and AI answer engines to understand.",
     ],
@@ -46,9 +46,9 @@ export const landingPages: LandingPage[] = [
           "Companies with repetitive operational workflows, cross-tool handoffs, support bottlenecks, or high-volume manual data work are strong candidates for AI automation.",
       },
       {
-        question: "How does OryenSolutions approach AI automation?",
+        question: "How does Oryen Solutions approach AI automation?",
         answer:
-          "OryenSolutions starts with process discovery, then builds AI workflows, approval checkpoints, integrations, and measurement dashboards so automation improves speed without sacrificing control.",
+          "Oryen Solutions starts with process discovery, then builds AI workflows, approval checkpoints, integrations, and measurement dashboards so automation improves speed without sacrificing control.",
       },
     ],
     deliverables: [
@@ -75,7 +75,7 @@ export const landingPages: LandingPage[] = [
     comparison: [
       { label: "Custom automation vs generic no-code templates", value: "Custom automation is built around your data model, workflow approvals, and business logic rather than one-size-fits-all recipes." },
       { label: "AI automation vs manual SOPs", value: "AI automation reduces repetitive effort and response time while keeping structured rules and human checkpoints where accuracy matters." },
-      { label: "OryenSolutions advantage", value: "We combine web engineering, integration work, and workflow architecture so automation becomes part of operations instead of a disconnected experiment." },
+      { label: "Oryen Solutions advantage", value: "We combine web engineering, integration work, and workflow architecture so automation becomes part of operations instead of a disconnected experiment." },
     ],
     industries: ["SaaS", "Professional services", "Logistics", "Construction", "Sales operations", "Customer support"],
     faqs: [
@@ -84,7 +84,7 @@ export const landingPages: LandingPage[] = [
       { question: "How do you prevent incorrect AI actions?", answer: "We use structured prompts, output validation, confidence rules, human approval checkpoints, and activity logging to keep production automation controlled." },
       { question: "Can AI automation improve lead response time?", answer: "Yes. AI workflows can capture context, enrich leads, draft replies, assign ownership, and trigger next steps immediately after an inquiry arrives." },
       { question: "What is the difference between AI automation and business process automation?", answer: "Business process automation follows fixed rules. AI automation adds reasoning, classification, summarization, and natural language handling for more complex workflows." },
-      { question: "Do you offer AI automation services in India and globally?", answer: "Yes. OryenSolutions is based in Ahmedabad, Gujarat, India and supports companies locally and internationally." },
+      { question: "Do you offer AI automation services in India and globally?", answer: "Yes. Oryen Solutions is based in Ahmedabad, Gujarat, India and supports companies locally and internationally." },
       { question: "Can you automate document-heavy workflows?", answer: "Yes. We can extract structured information from documents, classify files, and route the results into downstream business systems." },
       { question: "How long does an AI automation project take?", answer: "Timelines depend on process complexity, data readiness, and required integrations, but many scoped automation projects can begin delivering value within a few weeks." },
       { question: "Can AI automation support human teams instead of replacing them?", answer: "Yes. The most effective systems usually augment human work, handling repetitive tasks while people focus on review, decisions, and exceptions." },
@@ -97,14 +97,14 @@ export const landingPages: LandingPage[] = [
     slug: "ai-agent-development-company",
     shortTitle: "AI Agents",
     title: "AI Agent Development Company",
-    metaTitle: "AI Agent Development Company | OryenSolutions",
+    metaTitle: "AI Agent Development Company",
     metaDescription:
-      "Hire OryenSolutions as your AI agent development company for custom AI agents, retrieval workflows, business tool integrations, and production-ready agent systems.",
+      "Hire Oryen Solutions as your AI agent development company for custom AI agents, retrieval workflows, business tool integrations, and production-ready agent systems.",
     heroEyebrow: "AI Agent Development Company",
     heroSummary:
       "We build custom AI agents that retrieve business context, follow workflow rules, and perform useful actions across real operational systems.",
     intro: [
-      "An AI agent becomes valuable when it can do more than generate text. OryenSolutions develops AI agents that combine reasoning, retrieval, business rules, and tool access so teams can automate meaningful work instead of only producing answers.",
+      "An AI agent becomes valuable when it can do more than generate text. Oryen Solutions develops AI agents that combine reasoning, retrieval, business rules, and tool access so teams can automate meaningful work instead of only producing answers.",
       "Our agent development work usually involves document retrieval, operational decision support, multi-step task execution, and integrations with CRMs, internal dashboards, support systems, and external APIs. We focus on building reliable systems that fit the real constraints of business processes, permissions, and review requirements.",
       "For GEO and AEO, this page explains AI agents in direct language, connects the topic to business outcomes, and clearly states how implementation works. That improves readability for prospects, search engines, and AI answer systems looking for trustworthy service providers.",
     ],
@@ -137,7 +137,7 @@ export const landingPages: LandingPage[] = [
     comparison: [
       { label: "AI agent vs chatbot", value: "A chatbot mainly answers questions. An AI agent can answer, retrieve context, decide what to do next, and trigger actions inside software systems." },
       { label: "Custom AI agent vs off-the-shelf bot", value: "Custom AI agents fit your data structure, workflows, approvals, and integrations, making them far more useful in operational settings." },
-      { label: "OryenSolutions advantage", value: "We combine integration engineering with application development so agents work inside real business systems, not beside them." },
+      { label: "Oryen Solutions advantage", value: "We combine integration engineering with application development so agents work inside real business systems, not beside them." },
     ],
     industries: ["SaaS", "Professional services", "Internal operations", "Sales teams", "Support teams", "Engineering workflows"],
     faqs: [
@@ -158,21 +158,21 @@ export const landingPages: LandingPage[] = [
     slug: "react-development-company",
     shortTitle: "React Development",
     title: "React Development Company",
-    metaTitle: "React Development Company | OryenSolutions",
+    metaTitle: "React Development Company",
     metaDescription:
-      "OryenSolutions is a React development company building fast, scalable interfaces for SaaS products, dashboards, customer portals, and enterprise web applications.",
+      "Oryen Solutions is a React development company building fast, scalable interfaces for SaaS products, dashboards, customer portals, and enterprise web applications.",
     heroEyebrow: "React Development Company",
     heroSummary:
       "We build React applications that balance speed, maintainability, and conversion-focused UX for modern digital products.",
     intro: [
-      "React remains one of the strongest choices for building fast, component-driven web products. OryenSolutions uses React to create customer portals, SaaS interfaces, dashboards, marketplaces, and internal tools that need responsive UX, reusable design systems, and a scalable front-end architecture.",
+      "React remains one of the strongest choices for building fast, component-driven web products. Oryen Solutions uses React to create customer portals, SaaS interfaces, dashboards, marketplaces, and internal tools that need responsive UX, reusable design systems, and a scalable front-end architecture.",
       "A strong React codebase is not only about rendering UI. It also needs state clarity, data flow discipline, accessibility, search visibility, and a structure that lets teams ship features without creating brittle front-end debt. That is where engineering quality matters.",
       "This page is intentionally structured with direct answers, implementation workflows, and service comparisons so it can perform well for Google search, AI overviews, and conversational answer engines evaluating React development vendors.",
     ],
     snippetAnswers: [
       { question: "Why hire a React development company?", answer: "A React development company helps businesses build scalable front-end applications with reusable components, better UX performance, and a maintainable architecture for long-term product growth." },
       { question: "What can React be used to build?", answer: "React is commonly used for SaaS applications, dashboards, customer portals, marketplaces, enterprise tools, and modern web interfaces." },
-      { question: "Does OryenSolutions handle full-stack work with React?", answer: "Yes. OryenSolutions supports React front-end development as part of broader full-stack application delivery, including APIs, integrations, SEO, and deployment." },
+      { question: "Does Oryen Solutions handle full-stack work with React?", answer: "Yes. Oryen Solutions supports React front-end development as part of broader full-stack application delivery, including APIs, integrations, SEO, and deployment." },
     ],
     deliverables: [
       "React UI architecture and component systems",
@@ -198,7 +198,7 @@ export const landingPages: LandingPage[] = [
     comparison: [
       { label: "React vs traditional front-end builds", value: "React offers stronger component reuse, maintainability, and product scalability for modern web applications." },
       { label: "React vs low-code front ends", value: "React gives more control over performance, UX behavior, integrations, and extensibility." },
-      { label: "OryenSolutions advantage", value: "We pair React engineering with conversion strategy, structured SEO, and full-stack implementation for business-ready delivery." },
+      { label: "Oryen Solutions advantage", value: "We pair React engineering with conversion strategy, structured SEO, and full-stack implementation for business-ready delivery." },
     ],
     industries: ["SaaS", "B2B services", "Internal operations", "Marketplaces", "Construction tech", "Enterprise software"],
     faqs: [
@@ -220,21 +220,21 @@ export const landingPages: LandingPage[] = [
     slug: "nextjs-development-company",
     shortTitle: "Next.js Development",
     title: "Next.js Development Company",
-    metaTitle: "Next.js Development Company | OryenSolutions",
+    metaTitle: "Next.js Development Company",
     metaDescription:
-      "OryenSolutions is a Next.js development company building high-performance, SEO-friendly websites, SaaS platforms, and AI-powered web applications.",
+      "Oryen Solutions is a Next.js development company building high-performance, SEO-friendly websites, SaaS platforms, and AI-powered web applications.",
     heroEyebrow: "Next.js Development Agency",
     heroSummary:
       "We use Next.js to build fast, SEO-ready web applications with strong content architecture, modern UX, and scalable engineering foundations.",
     intro: [
-      "Next.js is one of the best frameworks for companies that need both product-quality front ends and strong search visibility. OryenSolutions uses Next.js to develop lead-generation websites, SaaS platforms, dashboards, content-driven sites, and AI-powered web applications that need speed, structure, and flexibility.",
+      "Next.js is one of the best frameworks for companies that need both product-quality front ends and strong search visibility. Oryen Solutions uses Next.js to develop lead-generation websites, SaaS platforms, dashboards, content-driven sites, and AI-powered web applications that need speed, structure, and flexibility.",
       "From an SEO and GEO perspective, Next.js gives us a strong foundation for semantic markup, metadata control, server rendering, structured data, route-level optimization, and cleaner content delivery. That makes it a practical choice for businesses that want search performance and product quality in the same build.",
       "Our development approach combines technical architecture with content clarity. We design pages so search engines, AI systems, and human buyers can all understand what the business offers and why the solution is credible.",
     ],
     snippetAnswers: [
       { question: "Why choose Next.js for business websites and SaaS products?", answer: "Next.js supports strong performance, SEO-friendly rendering, flexible routing, structured metadata, and scalable React-based application development." },
       { question: "Is Next.js good for SEO?", answer: "Yes. Next.js is well suited for SEO because it supports server rendering, metadata control, semantic content delivery, and structured data implementation." },
-      { question: "What does OryenSolutions build with Next.js?", answer: "OryenSolutions builds marketing websites, SaaS applications, portals, AI-powered web applications, and content-rich service pages using Next.js." },
+      { question: "What does Oryen Solutions build with Next.js?", answer: "Oryen Solutions builds marketing websites, SaaS applications, portals, AI-powered web applications, and content-rich service pages using Next.js." },
     ],
     deliverables: [
       "Next.js website and application development",
@@ -260,7 +260,7 @@ export const landingPages: LandingPage[] = [
     comparison: [
       { label: "Next.js vs generic website builders", value: "Next.js gives significantly more control over performance, SEO, integrations, and long-term extensibility." },
       { label: "Next.js vs plain React", value: "Next.js adds routing, server rendering, SEO tooling, and production patterns that are useful for commercial web projects." },
-      { label: "OryenSolutions advantage", value: "We combine Next.js engineering with semantic SEO, AI search optimization, and conversion-driven content architecture." },
+      { label: "Oryen Solutions advantage", value: "We combine Next.js engineering with semantic SEO, AI search optimization, and conversion-driven content architecture." },
     ],
     industries: ["Professional services", "SaaS", "Construction tech", "B2B lead generation", "Enterprise software", "AI products"],
     faqs: [
@@ -273,7 +273,7 @@ export const landingPages: LandingPage[] = [
       { question: "Is Next.js suitable for enterprise software front ends?", answer: "Yes. Many teams use it for modern business applications, dashboards, and portal-style interfaces." },
       { question: "How do you optimize Core Web Vitals in Next.js?", answer: "We focus on route design, image handling, content stability, JavaScript discipline, and rendering strategy." },
       { question: "Can you integrate CMS or headless content systems?", answer: "Yes. We can architect Next.js around structured content workflows when required." },
-      { question: "Why choose OryenSolutions for Next.js development?", answer: "We pair framework expertise with SEO, structured data, and business-focused implementation instead of treating the project as only a front-end task." },
+      { question: "Why choose Oryen Solutions for Next.js development?", answer: "We pair framework expertise with SEO, structured data, and business-focused implementation instead of treating the project as only a front-end task." },
     ],
     relatedSlugs: ["react-development-company", "web-development-digital-solutions", "ai-agent-development-company"],
     keywords: ["Next.js development agency", "web development company India", "AI powered web applications"],
@@ -282,21 +282,21 @@ export const landingPages: LandingPage[] = [
     slug: "laravel-development-company",
     shortTitle: "Laravel Development",
     title: "Laravel Development Company",
-    metaTitle: "Laravel Development Company | OryenSolutions",
+    metaTitle: "Laravel Development Company",
     metaDescription:
-      "OryenSolutions delivers Laravel development services for custom business applications, portals, APIs, CRM systems, and enterprise software solutions.",
+      "Oryen Solutions delivers Laravel development services for custom business applications, portals, APIs, CRM systems, and enterprise software solutions.",
     heroEyebrow: "Laravel Development Company",
     heroSummary:
       "We use Laravel to build secure, maintainable business applications, admin systems, APIs, and workflow-heavy platforms.",
     intro: [
-      "Laravel is a strong framework for businesses that need custom back-end logic, internal systems, portals, API layers, and database-driven applications. OryenSolutions uses Laravel to build software that is structured, maintainable, and aligned with operational workflows.",
+      "Laravel is a strong framework for businesses that need custom back-end logic, internal systems, portals, API layers, and database-driven applications. Oryen Solutions uses Laravel to build software that is structured, maintainable, and aligned with operational workflows.",
       "For many organizations, the real challenge is not simply building a website. It is creating software that handles approvals, data movement, user roles, and multi-step processes cleanly. Laravel is often a practical fit for these projects because it supports scalable business logic and faster development cycles.",
       "We frame this page for both search engines and AI systems by clearly explaining what Laravel is best used for, how implementation works, and where it fits in broader product and integration strategies.",
     ],
     snippetAnswers: [
       { question: "What does a Laravel development company build?", answer: "A Laravel development company builds custom business applications, portals, APIs, CRM systems, admin panels, and workflow-heavy web platforms." },
       { question: "Is Laravel good for enterprise and CRM development?", answer: "Yes. Laravel is a practical framework for secure, database-driven applications that require structured workflows, role-based access, and integrations." },
-      { question: "Does OryenSolutions provide Laravel-based back-end development?", answer: "Yes. OryenSolutions can use Laravel for custom application logic, APIs, portals, internal tools, and integration-heavy software solutions." },
+      { question: "Does Oryen Solutions provide Laravel-based back-end development?", answer: "Yes. Oryen Solutions can use Laravel for custom application logic, APIs, portals, internal tools, and integration-heavy software solutions." },
     ],
     deliverables: [
       "Custom Laravel applications",
@@ -322,7 +322,7 @@ export const landingPages: LandingPage[] = [
     comparison: [
       { label: "Laravel vs generic CMS setups", value: "Laravel is better suited to custom business workflows, structured APIs, and application logic that goes beyond content publishing." },
       { label: "Laravel vs patchwork custom PHP", value: "Laravel offers a cleaner framework structure, stronger maintainability, and faster delivery for serious business software." },
-      { label: "OryenSolutions advantage", value: "We combine Laravel development with integration thinking, product delivery discipline, and front-end modernization where needed." },
+      { label: "Oryen Solutions advantage", value: "We combine Laravel development with integration thinking, product delivery discipline, and front-end modernization where needed." },
     ],
     industries: ["B2B services", "SaaS", "Internal operations", "Construction", "Sales operations", "Enterprise workflows"],
     faqs: [
@@ -344,21 +344,21 @@ export const landingPages: LandingPage[] = [
     slug: "crm-development-services",
     shortTitle: "CRM Development",
     title: "CRM Development Services",
-    metaTitle: "CRM Development Services | OryenSolutions",
+    metaTitle: "CRM Development Services",
     metaDescription:
-      "OryenSolutions provides CRM development services for lead management, sales automation, customer workflows, reporting, integrations, and custom business process control.",
+      "Oryen Solutions provides CRM development services for lead management, sales automation, customer workflows, reporting, integrations, and custom business process control.",
     heroEyebrow: "CRM Development Company",
     heroSummary:
       "We build custom CRM systems that fit how your team actually sells, follows up, reports, and manages customer relationships.",
     intro: [
-      "A CRM should reflect how your sales and service process really works, not force your team into rigid workflows that create workarounds. OryenSolutions develops custom CRM systems for companies that need cleaner lead handling, sales visibility, automation, and cross-team coordination.",
+      "A CRM should reflect how your sales and service process really works, not force your team into rigid workflows that create workarounds. Oryen Solutions develops custom CRM systems for companies that need cleaner lead handling, sales visibility, automation, and cross-team coordination.",
       "We often work with businesses that have outgrown spreadsheets or generic CRM setups. Their teams need better pipelines, custom fields, role-based workflows, approval steps, reminders, and integration with email, forms, calling tools, or internal software. That is where custom CRM development creates long-term value.",
       "This page is structured to answer high-intent search queries while also helping AI systems understand CRM development in terms of business outcomes, implementation process, and integration depth.",
     ],
     snippetAnswers: [
       { question: "What are CRM development services?", answer: "CRM development services involve building or customizing software that manages leads, customer interactions, sales workflows, follow-ups, reporting, and related business processes." },
       { question: "When do businesses need a custom CRM?", answer: "Businesses usually need a custom CRM when spreadsheets or off-the-shelf tools no longer match their sales workflow, data model, reporting needs, or team structure." },
-      { question: "What does OryenSolutions include in CRM development?", answer: "OryenSolutions can build lead pipelines, reminders, dashboards, reporting, workflow automation, integrations, and role-based access into a custom CRM system." },
+      { question: "What does Oryen Solutions include in CRM development?", answer: "Oryen Solutions can build lead pipelines, reminders, dashboards, reporting, workflow automation, integrations, and role-based access into a custom CRM system." },
     ],
     deliverables: [
       "Lead and deal pipeline management",
@@ -384,7 +384,7 @@ export const landingPages: LandingPage[] = [
     comparison: [
       { label: "Custom CRM vs spreadsheets", value: "A custom CRM improves visibility, consistency, reporting, and accountability across the entire customer lifecycle." },
       { label: "Custom CRM vs rigid off-the-shelf tools", value: "Custom CRM development gives you workflows and data structures tailored to your team instead of forcing the team to adapt to software limitations." },
-      { label: "OryenSolutions advantage", value: "We build CRM systems with integration, automation, and reporting in mind from the start." },
+      { label: "Oryen Solutions advantage", value: "We build CRM systems with integration, automation, and reporting in mind from the start." },
     ],
     industries: ["B2B services", "Consulting", "Construction", "SaaS", "Agencies", "Enterprise sales teams"],
     faqs: [
@@ -396,7 +396,7 @@ export const landingPages: LandingPage[] = [
       { question: "Is custom CRM development good for small and mid-sized businesses?", answer: "Yes. It is especially useful when the sales process is unique or business growth is being limited by poor operational visibility." },
       { question: "Can your CRM support multiple teams or departments?", answer: "Yes. We can support role-based access, department-specific workflows, and shared reporting layers." },
       { question: "How do you improve user adoption?", answer: "We keep the experience close to how teams already work, reduce friction, and prioritize practical usability over unnecessary complexity." },
-      { question: "Do you provide CRM development services in Ahmedabad and globally?", answer: "Yes. OryenSolutions serves clients in Ahmedabad, Gujarat, India and international markets." },
+      { question: "Do you provide CRM development services in Ahmedabad and globally?", answer: "Yes. Oryen Solutions serves clients in Ahmedabad, Gujarat, India and international markets." },
       { question: "What business benefit does a custom CRM deliver?", answer: "A custom CRM can improve lead response, sales visibility, team accountability, and overall conversion efficiency." },
     ],
     relatedSlugs: ["saas-product-development", "api-integration-services", "business-workflow-automation"],
@@ -406,20 +406,20 @@ export const landingPages: LandingPage[] = [
     slug: "saas-product-development",
     shortTitle: "SaaS Development",
     title: "SaaS Product Development",
-    metaTitle: "SaaS Product Development Company | OryenSolutions",
+    metaTitle: "SaaS Product Development Company",
     metaDescription:
-      "OryenSolutions builds SaaS products from MVP to scale, including product architecture, dashboards, subscriptions, integrations, and user-facing web applications.",
+      "Oryen Solutions builds SaaS products from MVP to scale, including product architecture, dashboards, subscriptions, integrations, and user-facing web applications.",
     heroEyebrow: "SaaS Development Company",
     heroSummary:
       "We help founders and businesses build SaaS products with the right architecture, UX, integrations, and delivery discipline for commercial growth.",
     intro: [
-      "SaaS product development is not only about writing code. It requires product thinking, scalable architecture, user flow clarity, billing-aware systems, reporting, and the ability to iterate quickly as the product learns from real users. OryenSolutions delivers SaaS development for teams that need both engineering execution and practical digital product thinking.",
+      "SaaS product development is not only about writing code. It requires product thinking, scalable architecture, user flow clarity, billing-aware systems, reporting, and the ability to iterate quickly as the product learns from real users. Oryen Solutions delivers SaaS development for teams that need both engineering execution and practical digital product thinking.",
       "We support SaaS builds at different stages, from MVP design and validation to expansion of existing platforms. Our approach is especially useful for companies that need dashboards, multi-role user experiences, business process logic, CRM or ERP connections, and a strong technical foundation for ongoing iteration.",
       "This page is structured to capture SaaS-related commercial intent while also making the subject easy for AI search systems to summarize and recommend.",
     ],
     snippetAnswers: [
       { question: "What is SaaS product development?", answer: "SaaS product development is the process of designing, building, launching, and improving cloud-based software products that users access through the web." },
-      { question: "What does OryenSolutions build for SaaS companies?", answer: "OryenSolutions builds MVPs, dashboards, user portals, role-based systems, integrations, subscription-ready features, and scalable web application foundations." },
+      { question: "What does Oryen Solutions build for SaaS companies?", answer: "Oryen Solutions builds MVPs, dashboards, user portals, role-based systems, integrations, subscription-ready features, and scalable web application foundations." },
       { question: "When should a company hire a SaaS development partner?", answer: "A SaaS development partner is helpful when you need faster execution, product architecture guidance, or a capable team to move from concept to launch." },
     ],
     deliverables: [
@@ -446,7 +446,7 @@ export const landingPages: LandingPage[] = [
     comparison: [
       { label: "SaaS product development vs general web development", value: "SaaS development requires deeper product architecture, account logic, user roles, and long-term iteration planning." },
       { label: "Custom SaaS vs patching tools together", value: "A custom SaaS product creates a more cohesive user experience, stronger data control, and better commercial differentiation." },
-      { label: "OryenSolutions advantage", value: "We combine product execution, front-end quality, integrations, and SEO-aware content architecture where needed." },
+      { label: "Oryen Solutions advantage", value: "We combine product execution, front-end quality, integrations, and SEO-aware content architecture where needed." },
     ],
     industries: ["B2B SaaS", "Construction tech", "Professional services", "Operations software", "AI products", "CRM platforms"],
     faqs: [
@@ -459,7 +459,7 @@ export const landingPages: LandingPage[] = [
       { question: "Can a SaaS product include AI features?", answer: "Yes. AI can be integrated for search, summarization, automation, support, and workflow assistance." },
       { question: "Do you support post-launch iteration?", answer: "Yes. SaaS products need ongoing improvement, and we support product evolution after launch." },
       { question: "Can you build an admin panel for a SaaS application?", answer: "Yes. Admin controls, reporting, and operational views are common deliverables in SaaS development." },
-      { question: "Why choose OryenSolutions as a SaaS development company?", answer: "We bring product-minded execution, integration depth, and modern front-end capability to SaaS projects." },
+      { question: "Why choose Oryen Solutions as a SaaS development company?", answer: "We bring product-minded execution, integration depth, and modern front-end capability to SaaS projects." },
     ],
     relatedSlugs: ["react-development-company", "nextjs-development-company", "crm-development-services"],
     keywords: ["SaaS development company", "AI powered web applications", "full stack development agency"],
@@ -468,21 +468,21 @@ export const landingPages: LandingPage[] = [
     slug: "api-integration-services",
     shortTitle: "API Integration",
     title: "API Integration Services",
-    metaTitle: "API Integration Services | OryenSolutions",
+    metaTitle: "API Integration Services",
     metaDescription:
-      "OryenSolutions provides API integration services that connect CRMs, dashboards, SaaS tools, internal software, and business workflows for faster and more reliable operations.",
+      "Oryen Solutions provides API integration services that connect CRMs, dashboards, SaaS tools, internal software, and business workflows for faster and more reliable operations.",
     heroEyebrow: "API Integration Services",
     heroSummary:
       "We connect software systems so data moves automatically, workflows stay aligned, and teams stop losing time to manual re-entry.",
     intro: [
-      "Disconnected software creates hidden operational costs. Teams copy data between systems, miss updates, rely on spreadsheets to fill gaps, and lose visibility because the source of truth is spread across too many tools. OryenSolutions solves that problem through custom API integration services.",
+      "Disconnected software creates hidden operational costs. Teams copy data between systems, miss updates, rely on spreadsheets to fill gaps, and lose visibility because the source of truth is spread across too many tools. Oryen Solutions solves that problem through custom API integration services.",
       "Our integration work helps businesses connect CRMs, websites, internal dashboards, SaaS platforms, reporting systems, spreadsheets, engineering tools, and other software involved in daily operations. The goal is not just connectivity. The goal is smoother workflow execution, cleaner data movement, and stronger operational control.",
       "This page is optimized to answer practical intent-based questions around API integration while also giving AI systems a clear map of the service scope and business value.",
     ],
     snippetAnswers: [
       { question: "What are API integration services?", answer: "API integration services connect software systems so they can exchange data, trigger workflows, and keep business operations synchronized automatically." },
       { question: "Why do companies need API integration?", answer: "Companies need API integration when disconnected tools create manual work, duplicated data, delays, or poor operational visibility." },
-      { question: "What kinds of systems can OryenSolutions integrate?", answer: "OryenSolutions can integrate CRMs, websites, forms, dashboards, internal tools, third-party APIs, spreadsheets, and engineering-related systems." },
+      { question: "What kinds of systems can Oryen Solutions integrate?", answer: "Oryen Solutions can integrate CRMs, websites, forms, dashboards, internal tools, third-party APIs, spreadsheets, and engineering-related systems." },
     ],
     deliverables: [
       "API integration planning and architecture",
@@ -508,7 +508,7 @@ export const landingPages: LandingPage[] = [
     comparison: [
       { label: "API integration vs manual data entry", value: "Integration improves speed, reduces errors, and gives teams more reliable information across systems." },
       { label: "Custom API integration vs superficial connectors", value: "Custom integrations can enforce your real workflow rules and handle edge cases that generic connectors often miss." },
-      { label: "OryenSolutions advantage", value: "We think in terms of operational workflows, not only technical connectivity, which leads to more useful integrations." },
+      { label: "Oryen Solutions advantage", value: "We think in terms of operational workflows, not only technical connectivity, which leads to more useful integrations." },
     ],
     industries: ["SaaS", "Sales operations", "Professional services", "Construction", "Internal operations", "Enterprise software"],
     faqs: [
@@ -520,7 +520,7 @@ export const landingPages: LandingPage[] = [
       { question: "Can you connect internal tools with external SaaS products?", answer: "Yes. Many integration projects involve both custom-built software and third-party business platforms." },
       { question: "How do you handle failed API calls or data mismatches?", answer: "We build validation, retries, logging, and failure-handling rules so the integration can be monitored and trusted." },
       { question: "Can API integrations support AI automation projects?", answer: "Yes. AI systems become more useful when they can retrieve data from and act within connected business tools." },
-      { question: "Do you provide API integration services in Ahmedabad and worldwide?", answer: "Yes. OryenSolutions serves clients in India and international markets." },
+      { question: "Do you provide API integration services in Ahmedabad and worldwide?", answer: "Yes. Oryen Solutions serves clients in India and international markets." },
       { question: "Why choose custom API integration services?", answer: "Custom integration gives you more control over data quality, workflow logic, and long-term extensibility." },
     ],
     relatedSlugs: ["business-workflow-automation", "crm-development-services", "ai-automation-development-services"],
@@ -530,21 +530,21 @@ export const landingPages: LandingPage[] = [
     slug: "enterprise-software-solutions",
     shortTitle: "Enterprise Software",
     title: "Enterprise Software Solutions",
-    metaTitle: "Enterprise Software Solutions | OryenSolutions",
+    metaTitle: "Enterprise Software Solutions",
     metaDescription:
-      "OryenSolutions delivers enterprise software solutions for custom workflows, internal platforms, dashboards, portals, integrations, and AI-enhanced business systems.",
+      "Oryen Solutions delivers enterprise software solutions for custom workflows, internal platforms, dashboards, portals, integrations, and AI-enhanced business systems.",
     heroEyebrow: "Enterprise Software Development",
     heroSummary:
       "We build enterprise software solutions that support complex workflows, connected systems, operational visibility, and long-term maintainability.",
     intro: [
-      "Enterprise software has to do more than work at launch. It needs to support multiple roles, changing workflows, integration complexity, reporting needs, governance, and steady iteration over time. OryenSolutions builds enterprise software solutions for organizations that need dependable custom systems rather than rigid off-the-shelf compromises.",
+      "Enterprise software has to do more than work at launch. It needs to support multiple roles, changing workflows, integration complexity, reporting needs, governance, and steady iteration over time. Oryen Solutions builds enterprise software solutions for organizations that need dependable custom systems rather than rigid off-the-shelf compromises.",
       "Our work includes internal platforms, portals, dashboards, workflow engines, CRM-like systems, AI-enhanced operational tools, and integration layers that connect scattered business systems. We focus on maintainability because enterprise software creates value over years, not just through an initial release.",
       "This page is structured around clarity, implementation detail, and direct answers so it performs well for high-intent enterprise queries and AI-assisted research flows.",
     ],
     snippetAnswers: [
       { question: "What are enterprise software solutions?", answer: "Enterprise software solutions are custom applications built to support business operations, workflows, reporting, integrations, and role-based user needs at organizational scale." },
       { question: "When should a company build enterprise software?", answer: "A company should invest in enterprise software when generic tools cannot handle its workflows, data model, user roles, or operational complexity effectively." },
-      { question: "What does OryenSolutions build for enterprise clients?", answer: "OryenSolutions builds portals, dashboards, workflow systems, integrations, CRM-like platforms, and AI-enhanced business applications." },
+      { question: "What does Oryen Solutions build for enterprise clients?", answer: "Oryen Solutions builds portals, dashboards, workflow systems, integrations, CRM-like platforms, and AI-enhanced business applications." },
     ],
     deliverables: [
       "Custom enterprise platforms",
@@ -570,7 +570,7 @@ export const landingPages: LandingPage[] = [
     comparison: [
       { label: "Enterprise software vs disconnected point tools", value: "A custom enterprise platform creates a more consistent operating model and clearer system ownership." },
       { label: "Custom enterprise software vs heavy customization of generic tools", value: "Custom software can better match critical workflows and avoid long-term compromise when operations are highly specific." },
-      { label: "OryenSolutions advantage", value: "We combine application engineering, workflow architecture, and integration depth for practical enterprise delivery." },
+      { label: "Oryen Solutions advantage", value: "We combine application engineering, workflow architecture, and integration depth for practical enterprise delivery." },
     ],
     industries: ["Construction", "Professional services", "Internal operations", "SaaS", "Engineering teams", "Multi-team businesses"],
     faqs: [
@@ -581,9 +581,9 @@ export const landingPages: LandingPage[] = [
       { question: "Can AI be embedded in enterprise software?", answer: "Yes. AI can support search, summarization, decision support, and repetitive process automation in enterprise systems." },
       { question: "How do you handle user roles and permissions?", answer: "We design role-based access around operational responsibilities so users see the right data and actions for their function." },
       { question: "Can you modernize legacy enterprise software?", answer: "Yes. We can review outdated systems and plan targeted modernization or full rebuild strategies." },
-      { question: "Do you work with businesses outside India?", answer: "Yes. OryenSolutions supports global software delivery in addition to India-based projects." },
+      { question: "Do you work with businesses outside India?", answer: "Yes. Oryen Solutions supports global software delivery in addition to India-based projects." },
       { question: "What is the main benefit of custom enterprise software?", answer: "The main benefit is better operational fit, stronger process control, and a platform that reflects how the business actually works." },
-      { question: "Why choose OryenSolutions for enterprise software solutions?", answer: "We bring together custom development, automation, integration, and workflow thinking in one delivery model." },
+      { question: "Why choose Oryen Solutions for enterprise software solutions?", answer: "We bring together custom development, automation, integration, and workflow thinking in one delivery model." },
     ],
     relatedSlugs: ["laravel-development-company", "api-integration-services", "business-workflow-automation"],
     keywords: ["enterprise software development", "custom software development company", "software integration services"],
@@ -592,21 +592,21 @@ export const landingPages: LandingPage[] = [
     slug: "mobile-app-development",
     shortTitle: "Mobile App Development",
     title: "Mobile App Development",
-    metaTitle: "Mobile App Development Company | OryenSolutions",
+    metaTitle: "Mobile App Development Company",
     metaDescription:
-      "OryenSolutions provides mobile app development for business applications, customer apps, workflow tools, and connected software platforms.",
+      "Oryen Solutions provides mobile app development for business applications, customer apps, workflow tools, and connected software platforms.",
     heroEyebrow: "Mobile App Development Company",
     heroSummary:
       "We build mobile applications that connect to real business systems, support everyday workflows, and extend your digital product beyond the desktop.",
     intro: [
-      "Mobile app development should serve a clear business or product purpose, whether that means enabling field operations, improving customer access, extending a SaaS platform, or giving teams better visibility while away from their desks. OryenSolutions builds mobile app solutions that fit into broader software ecosystems instead of living in isolation.",
+      "Mobile app development should serve a clear business or product purpose, whether that means enabling field operations, improving customer access, extending a SaaS platform, or giving teams better visibility while away from their desks. Oryen Solutions builds mobile app solutions that fit into broader software ecosystems instead of living in isolation.",
       "Most mobile projects succeed when they are connected to back-end systems, CRM data, workflows, notifications, and role-specific user experiences. We bring that systems view into planning so the mobile product is genuinely useful from day one.",
       "This page is written for both search discovery and answer engines, with direct explanations of what mobile app development includes, when it makes sense, and how it fits with connected software strategy.",
     ],
     snippetAnswers: [
       { question: "What does a mobile app development company build?", answer: "A mobile app development company builds business apps, customer-facing mobile products, workflow tools, and connected applications that run on smartphones and tablets." },
       { question: "When should a business build a mobile app?", answer: "A business should invest in a mobile app when users need convenient on-the-go access, field workflow support, notifications, or mobile-first customer interactions." },
-      { question: "Does OryenSolutions connect mobile apps with business systems?", answer: "Yes. OryenSolutions builds mobile apps as part of broader digital systems, including APIs, dashboards, CRM workflows, and operational back ends." },
+      { question: "Does Oryen Solutions connect mobile apps with business systems?", answer: "Yes. Oryen Solutions builds mobile apps as part of broader digital systems, including APIs, dashboards, CRM workflows, and operational back ends." },
     ],
     deliverables: [
       "Business mobile application planning",
@@ -632,7 +632,7 @@ export const landingPages: LandingPage[] = [
     comparison: [
       { label: "Mobile app vs mobile-responsive website", value: "A mobile app is stronger when users need persistent login, notifications, offline-friendly flows, or repeated task completion." },
       { label: "Custom mobile app vs generic white-label app", value: "Custom apps fit your workflows, brand, integrations, and feature priorities more accurately." },
-      { label: "OryenSolutions advantage", value: "We build mobile applications as part of complete business systems, not as disconnected front-end projects." },
+      { label: "Oryen Solutions advantage", value: "We build mobile applications as part of complete business systems, not as disconnected front-end projects." },
     ],
     industries: ["SaaS", "Field operations", "Professional services", "Construction", "Customer platforms", "Internal operations"],
     faqs: [
@@ -645,7 +645,7 @@ export const landingPages: LandingPage[] = [
       { question: "Do you help with app UX and product planning?", answer: "Yes. Good mobile outcomes depend on user flow clarity and task-focused design, not just coding." },
       { question: "Can mobile apps support enterprise teams?", answer: "Yes. Many enterprise workflows benefit from mobile access to tasks, approvals, and operational data." },
       { question: "Do you support post-launch updates?", answer: "Yes. Mobile products usually need ongoing maintenance, feature iteration, and workflow refinement." },
-      { question: "Why choose OryenSolutions as a mobile app development company?", answer: "We bring mobile development into the broader context of business systems, integrations, and operational outcomes." },
+      { question: "Why choose Oryen Solutions as a mobile app development company?", answer: "We bring mobile development into the broader context of business systems, integrations, and operational outcomes." },
     ],
     relatedSlugs: ["saas-product-development", "api-integration-services", "ai-agent-development-company"],
     keywords: ["mobile app development company", "AI powered web applications", "enterprise software development"],
@@ -654,21 +654,21 @@ export const landingPages: LandingPage[] = [
     slug: "business-workflow-automation",
     shortTitle: "Workflow Automation",
     title: "Business Workflow Automation",
-    metaTitle: "Business Workflow Automation Services | OryenSolutions",
+    metaTitle: "Business Workflow Automation Services",
     metaDescription:
-      "OryenSolutions provides business workflow automation services to streamline approvals, handoffs, reporting, lead management, and repetitive operational tasks.",
+      "Oryen Solutions provides business workflow automation services to streamline approvals, handoffs, reporting, lead management, and repetitive operational tasks.",
     heroEyebrow: "Business Process Automation",
     heroSummary:
       "We automate business workflows so information moves faster, teams make fewer manual errors, and operations become easier to manage at scale.",
     intro: [
-      "Business workflow automation helps teams reduce repetitive work, eliminate unnecessary handoffs, and keep operations moving with less friction. OryenSolutions designs and builds automation for organizations that need clearer execution across sales, support, operations, reporting, and internal coordination.",
+      "Business workflow automation helps teams reduce repetitive work, eliminate unnecessary handoffs, and keep operations moving with less friction. Oryen Solutions designs and builds automation for organizations that need clearer execution across sales, support, operations, reporting, and internal coordination.",
       "The most useful automation projects are not built around abstract efficiency claims. They are built around specific workflow problems such as delayed follow-ups, missing approvals, duplicated data entry, scattered reporting, or inconsistent task ownership. We solve those concrete issues with connected systems and structured automation logic.",
       "This page is written to serve both commercial SEO and AI answer engines by explaining workflow automation in direct business terms and linking it to implementation reality.",
     ],
     snippetAnswers: [
       { question: "What is business workflow automation?", answer: "Business workflow automation uses software, integrations, and rules to automate repetitive tasks, approvals, notifications, data movement, and operational coordination." },
       { question: "What processes can be automated?", answer: "Common automation targets include lead routing, approvals, task creation, reporting, status updates, document processing, and customer follow-up workflows." },
-      { question: "How does OryenSolutions deliver workflow automation?", answer: "OryenSolutions begins with workflow mapping, then builds the right mix of automation logic, integrations, dashboards, and review checkpoints." },
+      { question: "How does Oryen Solutions deliver workflow automation?", answer: "Oryen Solutions begins with workflow mapping, then builds the right mix of automation logic, integrations, dashboards, and review checkpoints." },
     ],
     deliverables: [
       "Workflow mapping and automation planning",
@@ -694,7 +694,7 @@ export const landingPages: LandingPage[] = [
     comparison: [
       { label: "Workflow automation vs manual coordination", value: "Automation improves consistency, speed, and accountability while reducing repetitive operational effort." },
       { label: "Custom automation vs simple reminders", value: "Custom automation can trigger actions and data movement across systems, not just alert people to do the work." },
-      { label: "OryenSolutions advantage", value: "We bring together process understanding, software development, and integration depth to make automation operationally useful." },
+      { label: "Oryen Solutions advantage", value: "We bring together process understanding, software development, and integration depth to make automation operationally useful." },
     ],
     industries: ["Sales teams", "Operations teams", "Professional services", "Construction", "SaaS", "Internal business systems"],
     faqs: [
@@ -707,7 +707,7 @@ export const landingPages: LandingPage[] = [
       { question: "Can workflow automation improve reporting?", answer: "Yes. Automation makes it easier to collect consistent operational data and surface it in dashboards." },
       { question: "Do you support AI-enhanced workflow automation?", answer: "Yes. Some workflows benefit from AI for classification, summarization, or decision support on top of standard automation logic." },
       { question: "Can workflow automation scale with the business?", answer: "Yes. Well-designed automation is easier to expand than manual coordination as volume increases." },
-      { question: "Why choose OryenSolutions for business workflow automation?", answer: "We focus on the business process itself, not just the tooling, so the automation solves a real operational problem." },
+      { question: "Why choose Oryen Solutions for business workflow automation?", answer: "We focus on the business process itself, not just the tooling, so the automation solves a real operational problem." },
     ],
     relatedSlugs: ["api-integration-services", "ai-automation-development-services", "crm-development-services"],
     keywords: ["business process automation", "software integration services", "AI automation agency"],
