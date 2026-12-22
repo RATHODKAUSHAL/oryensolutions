@@ -12,22 +12,27 @@ import { ArrowRightIcon } from "@/components/ui/icons";
 import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 import { blogPath } from "@/lib/blog";
 import { breadcrumbList, buildMetadata, faqSchema, routes, serviceSchema, webPageSchema } from "@/lib/site";
+import { BrandGradient } from "@/components/ui/brand";
 
 const title = "Software Development Company in Ahmedabad";
 const description =
-  "Oryen Solutions is a software development company in Ahmedabad, Gujarat building websites, web apps, mobile apps, CRMs, SaaS products and AI automation for local and global businesses.";
+  "oryensolutions is a software company in Ahmedabad, Gujarat building websites, web apps, mobile apps, CRMs, SaaS and AI automation for local and global brands.";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Software Development Company in Ahmedabad, Gujarat",
+  title: "Software Company in Ahmedabad, Gujarat",
   description,
   path: routes.ahmedabad,
   keywords: [
+    "software company in Ahmedabad",
     "software development company in Ahmedabad",
-    "software company Ahmedabad",
-    "web development company Ahmedabad",
-    "app development company Ahmedabad",
+    "web development company in Ahmedabad",
+    "mobile app development company Ahmedabad",
+    "IT company in Ahmedabad",
+    "software company in Gujarat",
+    "AI development company Ahmedabad",
+    "website development Ahmedabad",
+    "React developers Ahmedabad",
     "CRM development Ahmedabad",
-    "IT company Ahmedabad",
   ],
 });
 
@@ -124,7 +129,7 @@ export default function AhmedabadPage() {
         eyebrow="Ahmedabad, Gujarat"
         title={
           <>
-            Software Development Company <span className="text-gradient">in Ahmedabad</span>
+            Software Development Company <BrandGradient>in Ahmedabad</BrandGradient>
           </>
         }
         description="We build websites, web and mobile apps, CRMs, SaaS products and AI automation for Ahmedabad businesses that want software that fits how they work, delivered by a local team that stays after launch."
@@ -161,7 +166,7 @@ export default function AhmedabadPage() {
 
       <section className="bg-slate-50 py-20 sm:py-28">
         <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
-          <SectionHeading eyebrow="Why a local team" title="Why Ahmedabad businesses work with Oryen Solutions" />
+          <SectionHeading eyebrow="Why a local team" title="Why Ahmedabad businesses work with oryensolutions" />
           <ul className="mt-14 grid gap-5 sm:grid-cols-2">
             {localReasons.map((reason) => (
               <li key={reason.title} className="rounded-3xl border border-slate-200 bg-white p-7">

@@ -1,9 +1,26 @@
 @import "tailwindcss";
+@import "tw-animate-css";
 
 :root {
   --primary: #0077b6;
   --primary-dark: #005f92;
-  --accent: #0077b6;
+  /* shadcn/ui semantic tokens, mapped to the brand palette. */
+  --primary-foreground: #ffffff;
+  --secondary: #f1f5f9;
+  --secondary-foreground: #0b1b33;
+  --muted: #f1f5f9;
+  --muted-foreground: #64748b;
+  --accent: #e0f2fe;
+  --accent-foreground: #005f92;
+  --card: #ffffff;
+  --card-foreground: #0b1b33;
+  --popover: #ffffff;
+  --popover-foreground: #0b1b33;
+  --destructive: #dc2626;
+  --border: #e2e8f0;
+  --input: #e2e8f0;
+  --ring: #38bdf8;
+  --radius: 0.875rem;
   --accent-light: #e0f2fe;
   --highlight: #0077b6;
   --navy: #021024;
@@ -18,9 +35,6 @@
   --dark: #0f172a;
   --text-body: #475569;
   --text-heading: #0b1b33;
-  /* Secondary accent used in gradients and highlights alongside the brand blue. */
-  --violet: #8b5cf6;
-  --violet-light: #a78bfa;
   --background: #ffffff;
   --foreground: var(--text-heading);
 }
@@ -34,6 +48,26 @@
   --color-navy-2: var(--navy-2);
   --color-sky: var(--sky);
   --font-sans: var(--font-jakarta);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
 }
 
 html {
@@ -54,6 +88,11 @@ html {
     font-family: var(--font-jakarta), system-ui, sans-serif;
     color: var(--text-heading);
     letter-spacing: -0.02em;
+  }
+
+  /* Dark sections (homepage style): headings turn white unless a utility class says otherwise. */
+  .theme-dark :is(h1, h2, h3, h4) {
+    color: #ffffff;
   }
 }
 
@@ -78,15 +117,15 @@ html {
 }
 
 .text-gradient {
-  background: linear-gradient(90deg, #7dd3fc 0%, #38bdf8 40%, #a78bfa 100%);
+  background: linear-gradient(90deg, #0077b6 0%, #0ea5e9 55%, #38bdf8 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
 
-/* Gradient text for light backgrounds (brand blue into violet). */
+/* Gradient text for light backgrounds (brand blue into sky). */
 .text-gradient-dark {
-  background: linear-gradient(90deg, #0077b6 0%, #0ea5e9 45%, #8b5cf6 100%);
+  background: linear-gradient(90deg, #005f92 0%, #0077b6 45%, #0ea5e9 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -134,12 +173,12 @@ details > summary::-webkit-details-marker {
 /* Lightweight CSS sphere: the hero visual before the WebGL globe loads, and on phones. */
 .hero-orb {
   background:
-    radial-gradient(circle at 32% 28%, rgba(193, 232, 255, 0.55), transparent 32%),
-    radial-gradient(circle at 70% 75%, rgba(139, 92, 246, 0.45), transparent 45%),
-    radial-gradient(circle at 50% 50%, #0b3a75 0%, #061a38 62%, #030d1f 100%);
+    radial-gradient(circle at 32% 28%, rgba(255, 255, 255, 0.95), transparent 35%),
+    radial-gradient(circle at 70% 75%, rgba(56, 189, 248, 0.35), transparent 50%),
+    radial-gradient(circle at 50% 50%, #e0f2fe 0%, #bae6fd 60%, #7dd3fc 100%);
   box-shadow:
-    inset -30px -40px 80px rgba(2, 16, 36, 0.85),
-    inset 20px 20px 60px rgba(125, 211, 252, 0.18),
+    inset -30px -40px 80px rgba(0, 119, 182, 0.18),
+    inset 20px 20px 60px rgba(255, 255, 255, 0.6),
     0 0 90px rgba(56, 189, 248, 0.25);
 }
 
@@ -148,7 +187,7 @@ details > summary::-webkit-details-marker {
   position: absolute;
   inset: 0;
   border-radius: inherit;
-  background-image: radial-gradient(rgba(193, 232, 255, 0.35) 1px, transparent 1.4px);
+  background-image: radial-gradient(rgba(0, 119, 182, 0.25) 1px, transparent 1.4px);
   background-size: 12px 12px;
   mask-image: radial-gradient(circle at 40% 40%, black 20%, transparent 70%);
   opacity: 0.6;
@@ -231,7 +270,7 @@ details > summary::-webkit-details-marker {
   z-index: 100;
   display: grid;
   place-items: center;
-  background: radial-gradient(circle at 50% 40%, #0a2a57 0%, var(--navy) 65%);
+  background: radial-gradient(circle at 50% 40%, #f0f9ff 0%, #ffffff 65%);
   animation: introOut 0.35s ease 0.6s forwards;
 }
 
@@ -262,12 +301,12 @@ details > summary::-webkit-details-marker {
   font-size: 1.1rem;
   font-weight: 800;
   letter-spacing: -0.01em;
-  color: #fff;
+  color: var(--text-heading);
 }
 
 .intro-loader-word span {
   margin-left: 0.35rem;
-  color: #7dd3fc;
+  color: var(--primary);
 }
 
 .intro-loader-bar {
@@ -275,14 +314,14 @@ details > summary::-webkit-details-marker {
   height: 3px;
   overflow: hidden;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(0, 119, 182, 0.12);
 }
 
 .intro-loader-bar span {
   display: block;
   height: 100%;
   border-radius: inherit;
-  background: linear-gradient(90deg, #38bdf8, #a78bfa);
+  background: linear-gradient(90deg, #0077b6, #38bdf8);
   transform-origin: left;
   animation: introBar 0.6s cubic-bezier(0.65, 0, 0.35, 1) forwards;
 }
@@ -329,7 +368,7 @@ details > summary::-webkit-details-marker {
   z-index: 90;
   height: 3px;
   pointer-events: none;
-  background: linear-gradient(90deg, #38bdf8, #a78bfa);
+  background: linear-gradient(90deg, #0077b6, #38bdf8);
   box-shadow: 0 0 12px rgba(56, 189, 248, 0.7);
   transform: scaleX(0);
   transform-origin: left;

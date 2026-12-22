@@ -60,7 +60,7 @@ function Step({ number, title, children }: { number: number; title: string; chil
     <fieldset className="rounded-3xl border border-slate-200 bg-white p-5 sm:p-7">
       <legend className="sr-only">{title}</legend>
       <div className="flex items-center gap-3" aria-hidden="true">
-        <span className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-[var(--navy)] text-sm font-bold text-white">{number}</span>
+        <span className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-[var(--primary)] text-sm font-bold text-white">{number}</span>
         <h2 className="text-lg font-bold text-[var(--navy)]">{title}</h2>
       </div>
       <div className="mt-5">{children}</div>
@@ -282,9 +282,9 @@ export function CostCalculator() {
       </div>
 
       <aside ref={estimateRef} id="estimate" className="scroll-mt-24 space-y-5 lg:sticky lg:top-24">
-        <div className="rounded-3xl bg-[var(--navy)] p-6 text-white shadow-[0_30px_60px_rgba(2,16,36,0.18)] sm:p-8">
+        <div className="rounded-3xl bg-gradient-to-br from-[var(--primary)] to-sky-500 p-6 text-white shadow-[0_30px_60px_rgba(0,119,182,0.25)] sm:p-8">
           <div className="flex items-center justify-between gap-4">
-            <p className="text-xs font-bold uppercase tracking-[0.18em] text-sky-300">Your estimate</p>
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-sky-100">Your estimate</p>
             <div className="inline-flex rounded-full bg-white/10 p-1 text-xs font-semibold" role="group" aria-label="Currency">
               {(["INR", "USD"] as const).map((code) => (
                 <button
@@ -292,7 +292,7 @@ export function CostCalculator() {
                   type="button"
                   onClick={() => setCurrency(code)}
                   aria-pressed={currency === code}
-                  className={`rounded-full px-3 py-1 transition ${currency === code ? "bg-white text-[var(--navy)]" : "text-slate-300 hover:text-white"}`}
+                  className={`rounded-full px-3 py-1 transition ${currency === code ? "bg-white text-[var(--primary)]" : "text-sky-100 hover:text-white"}`}
                 >
                   {code}
                 </button>
@@ -302,25 +302,25 @@ export function CostCalculator() {
 
           <div aria-live="polite">
             <p className="mt-4 text-3xl font-extrabold leading-tight sm:text-4xl">{costLabel}</p>
-            <p className="mt-2 text-sm text-slate-300">{type.label}, built in about {weeksLabel}</p>
+            <p className="mt-2 text-sm text-sky-100">{type.label}, built in about {weeksLabel}</p>
           </div>
 
-          <dl className="mt-6 space-y-3 border-t border-white/10 pt-5 text-sm">
+          <dl className="mt-6 space-y-3 border-t border-white/20 pt-5 text-sm">
             <div className="flex justify-between gap-4">
-              <dt className="text-slate-300">Estimated timeline</dt>
+              <dt className="text-sky-100">Estimated timeline</dt>
               <dd className="font-semibold">{weeksLabel}</dd>
             </div>
             <div className="flex justify-between gap-4">
-              <dt className="text-slate-300">Yearly maintenance</dt>
+              <dt className="text-sky-100">Yearly maintenance</dt>
               <dd className="text-right font-semibold">{formatRange(result.maintenance, currency)}</dd>
             </div>
             <div className="flex justify-between gap-4">
-              <dt className="text-slate-300">Features selected</dt>
+              <dt className="text-sky-100">Features selected</dt>
               <dd className="font-semibold">{selection.features.length}</dd>
             </div>
           </dl>
 
-          <p className="mt-5 text-xs leading-5 text-slate-400">
+          <p className="mt-5 text-xs leading-5 text-sky-100/90">
             Indicative range for budgeting, not a quote. Hosting, third-party subscriptions and AI usage fees are extra.
           </p>
         </div>
@@ -348,7 +348,7 @@ export function CostCalculator() {
           <label className="mt-4 flex items-start gap-3 text-xs text-slate-600">
             <input type="checkbox" name="consent" required className="mt-0.5 h-4 w-4 shrink-0 rounded border-slate-300 accent-[var(--primary)]" />
             <span>
-              I agree to Oryen Solutions contacting me about this estimate, as described in the{" "}
+              I agree to oryensolutions contacting me about this estimate, as described in the{" "}
               <Link href={routes.privacy} className="font-semibold text-[var(--primary)] underline underline-offset-2">
                 Privacy Policy
               </Link>
@@ -374,7 +374,7 @@ export function CostCalculator() {
         href="#estimate"
         aria-hidden={!showMobileBar}
         tabIndex={showMobileBar ? undefined : -1}
-        className={`fixed inset-x-3 bottom-3 z-40 flex items-center justify-between gap-3 rounded-2xl bg-[var(--navy)] px-5 py-3 text-white shadow-[0_16px_40px_rgba(2,16,36,0.35)] transition duration-200 lg:hidden ${
+        className={`fixed inset-x-3 bottom-3 z-40 flex items-center justify-between gap-3 rounded-2xl bg-[var(--primary)] px-5 py-3 text-white shadow-[0_16px_40px_rgba(2,16,36,0.35)] transition duration-200 lg:hidden ${
           showMobileBar ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-4 opacity-0"
         }`}
       >

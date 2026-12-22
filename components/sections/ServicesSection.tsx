@@ -1,7 +1,7 @@
-﻿import Link from "next/link";
+import Link from "next/link";
 
 import { SectionHeading } from "@/components/sections/SectionHeading";
-import { TiltCard } from "@/components/ui/TiltCard";
+import { BrandGradient, GlowCard, GlowLink, Reveal } from "@/components/ui/brand";
 import { ArrowRightIcon, ChatIcon, CodeIcon, LayersIcon, MobileIcon, SparklesIcon, UsersIcon } from "@/components/ui/icons";
 import { routes } from "@/lib/site";
 
@@ -12,8 +12,8 @@ const services = [
     tags: ["Next.js & React", "Customer portals", "SEO-ready"],
     icon: CodeIcon,
     href: routes.servicesWeb,
-    accent: "from-sky-400 to-blue-600",
-    glow: "bg-sky-400/20",
+    accent: "from-sky-400 to-[#0077b6]",
+    glow: "bg-sky-300/25",
     featured: true,
   },
   {
@@ -21,27 +21,27 @@ const services = [
     desc: "Android and iOS apps your customers enjoy using, connected to your back office in real time.",
     tags: ["Android & iOS", "UI/UX design", "API connected"],
     icon: MobileIcon,
-    href: routes.servicesWeb,
-    accent: "from-violet-400 to-violet-600",
-    glow: "bg-violet-400/20",
+    href: "/services/mobile-app-development",
+    accent: "from-sky-400 to-[#0077b6]",
+    glow: "bg-sky-300/25",
   },
   {
     title: "CRM & ERP Systems",
     desc: "Replace spreadsheets with one system for leads, orders, inventory and reporting, shaped around your process.",
     tags: ["Lead management", "Workflows", "Dashboards"],
     icon: UsersIcon,
-    href: routes.servicesWeb,
-    accent: "from-emerald-400 to-teal-600",
-    glow: "bg-emerald-400/20",
+    href: "/services/crm-development-services",
+    accent: "from-sky-400 to-[#0077b6]",
+    glow: "bg-sky-300/25",
   },
   {
     title: "SaaS Product Engineering",
     desc: "From MVP to market-ready product with subscriptions, multi-tenant architecture and analytics built in.",
     tags: ["MVP to scale", "Billing", "Multi-tenant"],
     icon: LayersIcon,
-    href: routes.servicesWeb,
-    accent: "from-amber-400 to-orange-500",
-    glow: "bg-amber-400/20",
+    href: "/services/saas-product-development",
+    accent: "from-sky-400 to-[#0077b6]",
+    glow: "bg-sky-300/25",
   },
   {
     title: "AI, Integration & Automation",
@@ -49,8 +49,8 @@ const services = [
     tags: ["API integrations", "AI assistants", "Data sync"],
     icon: SparklesIcon,
     href: routes.servicesAutomation,
-    accent: "from-fuchsia-400 to-pink-600",
-    glow: "bg-fuchsia-400/20",
+    accent: "from-sky-400 to-[#0077b6]",
+    glow: "bg-sky-300/25",
   },
 ] as const;
 
@@ -72,7 +72,7 @@ function BrowserMock() {
           ))}
         </div>
         <div className="grid grid-cols-3 gap-3">
-          {["bg-sky-100", "bg-violet-100", "bg-emerald-100"].map((tint) => (
+          {["bg-sky-100", "bg-sky-50", "bg-blue-50"].map((tint) => (
             <div key={tint} className={`rounded-xl ${tint} p-3`}>
               <span className="block h-1.5 w-8 rounded-full bg-slate-400/40" />
               <span className="mt-2.5 block h-3 w-12 rounded-md bg-slate-500/30" />
@@ -80,7 +80,7 @@ function BrowserMock() {
           ))}
           <div className="col-span-3 flex h-16 items-end gap-1.5 rounded-xl bg-slate-50 p-3">
             {[40, 65, 50, 80, 60, 95, 75, 88].map((h, i) => (
-              <span key={i} className="flex-1 rounded-t bg-gradient-to-t from-sky-400 to-violet-400" style={{ height: `${h}%` }} />
+              <span key={i} className="flex-1 rounded-t bg-gradient-to-t from-[#0077b6] to-sky-300" style={{ height: `${h}%` }} />
             ))}
           </div>
         </div>
@@ -98,7 +98,7 @@ export function ServicesSection() {
           eyebrow="What we do"
           title={
             <>
-              One team for every <span className="text-gradient-dark">layer of your software</span>
+              One team for every <BrandGradient>layer of your software</BrandGradient>
             </>
           }
           description="Whether you need a customer-facing app, an internal system or automation behind the scenes, we design, build and support it end to end."
@@ -110,16 +110,12 @@ export function ServicesSection() {
             const Icon = service.icon;
             const featured = "featured" in service && service.featured;
             return (
-              <TiltCard
-                key={service.title}
-                className="rounded-3xl"
-                containerClassName={featured ? "md:col-span-2" : ""}
-                max={featured ? 3 : 6}
-              >
+              <Reveal key={service.title} className={featured ? "md:col-span-2" : ""} delay={index * 0.08} distance={30}>
+              <GlowCard className="h-full rounded-3xl p-0">
                 <Link
                   href={service.href}
-                  className={`group relative flex h-full flex-col overflow-hidden rounded-3xl border border-slate-200/80 p-7 transition-all duration-300 hover:-translate-y-1 hover:border-transparent hover:shadow-[0_28px_60px_rgba(2,16,36,0.12)] sm:p-8 ${
-                    featured ? "bg-gradient-to-br from-sky-50 via-white to-violet-50" : "bg-white"
+                  className={`group relative flex h-full flex-col overflow-hidden rounded-3xl p-7 transition-all duration-300 sm:p-8 ${
+                    featured ? "bg-gradient-to-br from-sky-50 via-white to-sky-50" : "bg-white"
                   }`}
                 >
                   <div className={`pointer-events-none absolute -right-20 -top-20 h-56 w-56 rounded-full opacity-0 blur-3xl transition-opacity duration-500 group-hover:opacity-100 ${service.glow}`} />
@@ -153,34 +149,33 @@ export function ServicesSection() {
                     {featured ? <BrowserMock /> : null}
                   </div>
                 </Link>
-              </TiltCard>
+              </GlowCard>
+              </Reveal>
             );
           })}
 
           {/* Full-width call to action for visitors who don't see an exact fit. */}
-          <Link
-            href={routes.contact}
-            className="group relative flex flex-col items-start gap-6 overflow-hidden rounded-3xl bg-[var(--navy)] p-7 text-white transition-all duration-300 hover:shadow-[0_28px_60px_rgba(2,16,36,0.3)] sm:p-8 md:col-span-2 lg:col-span-3 lg:flex-row lg:items-center lg:justify-between"
+          <div
+            className="group relative flex flex-col items-start gap-6 overflow-hidden rounded-3xl border border-sky-100 bg-gradient-to-r from-sky-50 via-white to-sky-50 p-7 transition-all duration-300 hover:border-sky-200 hover:shadow-[0_28px_60px_rgba(0,119,182,0.12)] sm:p-8 md:col-span-2 lg:col-span-3 lg:flex-row lg:items-center lg:justify-between"
           >
-            <div className="pointer-events-none absolute inset-0 dark-grid opacity-60" />
-            <div className="pointer-events-none absolute -left-10 -top-20 h-56 w-56 rounded-full bg-violet-500/25 blur-3xl" />
-            <div className="pointer-events-none absolute -bottom-24 right-10 h-56 w-56 rounded-full bg-sky-400/25 blur-3xl" />
+                        <div className="pointer-events-none absolute -left-10 -top-20 h-56 w-56 rounded-full bg-sky-200/40 blur-3xl" />
+            <div className="pointer-events-none absolute -bottom-24 right-10 h-56 w-56 rounded-full bg-sky-100/60 blur-3xl" />
             <div className="relative flex items-start gap-5">
-              <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-white/10 text-sky-300 ring-1 ring-inset ring-white/15">
+              <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-[var(--primary)] text-white shadow-[0_10px_24px_rgba(0,119,182,0.25)]">
                 <ChatIcon className="h-6 w-6" />
               </span>
               <div>
-                <h3 className="text-xl font-bold text-white sm:text-2xl">Not sure where to start?</h3>
-                <p className="mt-2 max-w-2xl text-[15px] leading-7 text-slate-300">
+                <h3 className="text-xl font-bold text-[var(--text-heading)] sm:text-2xl">Not sure where to start?</h3>
+                <p className="mt-2 max-w-2xl text-[15px] leading-7 text-slate-600">
                   Tell us the problem you want to solve and we&apos;ll suggest the right approach, scope and timeline in a free consultation.
                 </p>
               </div>
             </div>
-            <span className="relative inline-flex shrink-0 items-center gap-2 rounded-full bg-sky-400 px-6 py-3 text-sm font-bold text-[var(--navy)] transition group-hover:bg-sky-300">
+            <GlowLink href={routes.contact} className="relative shrink-0">
               Book a free consultation
               <ArrowRightIcon className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-            </span>
-          </Link>
+            </GlowLink>
+          </div>
         </div>
       </div>
     </section>

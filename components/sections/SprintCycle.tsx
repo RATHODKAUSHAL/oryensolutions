@@ -68,10 +68,10 @@ export function SprintCycle() {
           transition={{ type: "spring", stiffness: 60, damping: 16 }}
           style={{ background: "conic-gradient(from -36deg, rgba(0,119,182,0.18) 0deg 72deg, transparent 72deg)" }}
         />
-        <div className="absolute inset-[30%] flex flex-col items-center justify-center rounded-full bg-[var(--navy)] text-center shadow-[0_24px_50px_rgba(2,16,36,0.25)]">
-          <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-sky-300 sm:text-xs">Every sprint</p>
+        <div className="absolute inset-[30%] flex flex-col items-center justify-center rounded-full bg-gradient-to-br from-sky-400 to-[var(--primary)] text-center shadow-[0_24px_50px_rgba(0,119,182,0.3)]">
+          <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-sky-50 sm:text-xs">Every sprint</p>
           <p className="mt-1 text-lg font-extrabold text-white sm:text-2xl">Repeat</p>
-          <p className="text-[10px] text-slate-400 sm:text-xs">until launch & beyond</p>
+          <p className="text-[10px] text-sky-50/90 sm:text-xs">until launch & beyond</p>
         </div>
 
         {steps.map((step, i) => {

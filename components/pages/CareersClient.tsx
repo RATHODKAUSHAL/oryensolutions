@@ -53,9 +53,9 @@ export function CareersClient() {
             <p className="inline-flex rounded-full border border-[#7DA0CA]/70 bg-white px-4 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-[#052659]">
               Careers
             </p>
-            <h1 className="mt-5 text-4xl font-bold sm:text-5xl">Why Work With Oryen Solutions?</h1>
+            <h1 className="mt-5 text-4xl font-bold sm:text-5xl">Why Work With oryensolutions?</h1>
             <p className="mt-4 text-lg text-slate-600">
-              Explore careers at Oryen Solutions and connect with a team working across modern web development, mobile apps, and integration engineering.
+              Explore careers at oryensolutions and connect with a team working across modern web development, mobile apps, and integration engineering.
             </p>
           </div>
         </div>

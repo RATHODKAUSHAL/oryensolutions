@@ -1,6 +1,6 @@
 import { ogContentType, ogSize, renderOgCard } from "@/lib/og";
 
-export const alt = "Oryen Solutions – custom software, web, mobile and AI automation";
+export const alt = "oryensolutions – custom software, web, mobile and AI automation";
 export const size = ogSize;
 export const contentType = ogContentType;
 

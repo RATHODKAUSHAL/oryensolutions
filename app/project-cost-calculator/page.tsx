@@ -12,18 +12,22 @@ import { SectionHeading } from "@/components/sections/SectionHeading";
 import { ArrowRightIcon } from "@/components/ui/icons";
 import { blogPath, blogPostMap } from "@/lib/blog";
 import { breadcrumbList, buildMetadata, faqSchema, routes, webPageSchema } from "@/lib/site";
+import { BrandGradient } from "@/components/ui/brand";
 
 const title = "Software Development Cost Calculator";
 const description =
-  "Estimate what your website, web app, mobile app, CRM, SaaS product or AI automation will cost in India (INR or USD) and how long it will take. Free, instant and no sign-up.";
+  "Free software and app development cost calculator: estimate your website, mobile app, CRM, SaaS or AI automation cost in India (INR or USD) in seconds.";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Software & App Development Cost Calculator (India, 2026)",
+  title: "App & Software Cost Calculator (India)",
   description,
   path: routes.costCalculator,
   image: `${routes.costCalculator}/opengraph-image`,
   keywords: [
     "software development cost calculator",
+    "React Native app development cost",
+    "cross platform app development cost",
+    "app development cost in India",
     "app development cost calculator",
     "website cost calculator India",
     "mobile app cost calculator India",
@@ -92,7 +96,7 @@ export default function CostCalculatorPage() {
         eyebrow="Free tool"
         title={
           <>
-            How much will your software <span className="text-gradient">cost to build?</span>
+            How much will your software <BrandGradient>cost to build?</BrandGradient>
           </>
         }
         description="Answer five quick questions to get an instant cost and timeline estimate for your website, app, CRM, SaaS product or AI automation. No sign-up needed."

@@ -201,7 +201,7 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
             </Sheet>
             <div>
               <p className="text-xs font-medium uppercase text-slate-500">Admin Panel</p>
-              <h1 className="text-base font-semibold text-slate-950 md:text-lg">Oryen Solutions</h1>
+              <h1 className="text-base font-semibold text-slate-950 md:text-lg">oryensolutions</h1>
             </div>
           </div>
 

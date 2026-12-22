@@ -7,6 +7,7 @@ import { Navbar } from "@/components/layout/Navbar";
 import { StructuredData } from "@/components/seo/StructuredData";
 import { CTASection } from "@/components/sections/CTASection";
 import { FaqAccordion } from "@/components/sections/FaqAccordion";
+import { DotBackdrop } from "@/components/ui/brand";
 import { ArrowRightIcon, CheckIcon } from "@/components/ui/icons";
 import { blogPath, blogPostMap, blogPosts, formatDate, readingMinutes, sectionId, type BlogSection } from "@/lib/blog";
 import { blogPostingSchema, breadcrumbList, buildMetadata, faqSchema, routes } from "@/lib/site";
@@ -37,7 +38,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   return {
     ...metadata,
-    // The root layout appends "| Oryen Solutions" via its title template.
+    // The root layout appends "| oryensolutions" via its title template.
     title: post.metaTitle,
     openGraph: {
       ...metadata.openGraph,
@@ -91,7 +92,7 @@ function Section({ section }: { section: BlogSection }) {
       {section.table ? (
         <div className="mt-6 overflow-x-auto rounded-2xl border border-slate-200">
           <table className="w-full min-w-[560px] border-collapse text-left text-[15px]">
-            <thead className="bg-[var(--navy)] text-white">
+            <thead className="bg-[var(--primary)] text-white">
               <tr>
                 {section.table.headers.map((header, i) => (
                   <th key={`${header}-${i}`} scope="col" className="px-4 py-3 font-semibold">
@@ -157,29 +158,29 @@ export default async function BlogPostPage({ params }: PageProps) {
       />
       <Navbar />
 
-      <header className="relative isolate overflow-hidden bg-[var(--navy)] text-white">
-        <div className="pointer-events-none absolute inset-0 -z-10 dark-grid" />
-        <div className="pointer-events-none absolute -top-40 left-1/3 -z-10 h-[460px] w-[760px] rounded-full bg-[#0077b6]/30 blur-[130px]" />
+      <header className="relative isolate overflow-hidden bg-gradient-to-b from-sky-50 via-white to-white text-[var(--text-heading)]">
+        <DotBackdrop className="[mask-image:radial-gradient(ellipse_at_top,black_30%,transparent_75%)]" />
+        <div className="pointer-events-none absolute -top-40 left-1/3 -z-10 h-[460px] w-[760px] rounded-full bg-sky-200/50 blur-[130px]" />
         <div className="mx-auto w-full max-w-4xl px-4 pb-16 pt-10 sm:px-6 sm:pb-20 lg:px-8">
-          <nav aria-label="Breadcrumb" className="text-xs text-slate-400">
-            <Link href={routes.home} className="transition hover:text-white">
+          <nav aria-label="Breadcrumb" className="text-xs text-slate-500">
+            <Link href={routes.home} className="transition hover:text-[var(--primary)]">
               Home
             </Link>
             <span className="mx-2">/</span>
-            <Link href={routes.blog} className="transition hover:text-white">
+            <Link href={routes.blog} className="transition hover:text-[var(--primary)]">
               Blog
             </Link>
             <span className="mx-2">/</span>
-            <span className="text-slate-200">{post.category}</span>
+            <span className="text-slate-700">{post.category}</span>
           </nav>
-          <p className="mt-8 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-sky-300">
-            <span className="h-px w-6 bg-sky-300" />
+          <p className="mt-8 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-[var(--primary)]">
+            <span className="h-px w-6 bg-[var(--primary)]" />
             {post.category}
           </p>
-          <h1 className="mt-4 text-balance text-3xl font-extrabold leading-[1.15] text-white sm:text-4xl lg:text-5xl">{post.title}</h1>
-          <p className="mt-6 max-w-3xl text-pretty text-base leading-7 text-slate-300 sm:text-lg sm:leading-8">{post.excerpt}</p>
-          <p className="mt-6 text-sm text-slate-400">
-            By Oryen Solutions · <time dateTime={post.updatedAt}>Updated {formatDate(post.updatedAt)}</time> · {minutes} min read
+          <h1 className="mt-4 text-balance text-3xl font-extrabold leading-[1.15] text-[var(--text-heading)] sm:text-4xl lg:text-5xl">{post.title}</h1>
+          <p className="mt-6 max-w-3xl text-pretty text-base leading-7 text-slate-600 sm:text-lg sm:leading-8">{post.excerpt}</p>
+          <p className="mt-6 text-sm text-slate-500">
+            By oryensolutions · <time dateTime={post.updatedAt}>Updated {formatDate(post.updatedAt)}</time> · {minutes} min read
           </p>
         </div>
       </header>

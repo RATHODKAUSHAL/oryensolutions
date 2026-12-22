@@ -4,18 +4,20 @@ export const businessPosts: BlogPost[] = [
   {
     slug: "custom-software-development-cost-india",
     title: "How Much Does Custom Software Development Cost in India? (2026 Guide)",
-    metaTitle: "Custom Software Development Cost in India (2026 Guide)",
+    metaTitle: "Custom Software Development Cost in India",
     metaDescription:
-      "What custom software development really costs in India in 2026: price ranges for websites, web apps, SaaS, CRMs and mobile apps, the factors that drive cost, and how to budget without surprises.",
+      "Custom software development cost in India for 2026: price ranges by project type, hourly rates, what drives cost and how to budget without surprises.",
     excerpt:
       "Indicative price ranges for websites, web apps, SaaS products, CRMs and mobile apps built in India, plus the factors that move your budget up or down.",
     category: "Pricing & Planning",
     keywords: [
       "custom software development cost India",
-      "software development cost",
-      "web application development cost",
-      "how much does software cost",
-      "hire software developers India cost",
+      "software development cost in India",
+      "software development hourly rates India",
+      "website development cost in India",
+      "CRM development cost India",
+      "app development cost in India",
+      "software project cost calculator",
     ],
     publishedAt: "2026-11-06",
     updatedAt: "2026-12-15",
@@ -103,9 +105,9 @@ export const businessPosts: BlogPost[] = [
           "Start with a focused MVP, use proven frameworks and managed cloud services, avoid custom design where a clean component library works, and release in phases so real user feedback guides later spending.",
       },
       {
-        question: "Does Oryen Solutions provide free estimates?",
+        question: "Does oryensolutions provide free estimates?",
         answer:
-          "Yes. Oryen Solutions offers a free consultation where we review your idea and share a phased scope, timeline and cost range.",
+          "Yes. oryensolutions offers a free consultation where we review your idea and share a phased scope, timeline and cost range.",
       },
     ],
     relatedServices: [
@@ -119,18 +121,18 @@ export const businessPosts: BlogPost[] = [
   {
     slug: "how-to-choose-software-development-company",
     title: "How to Choose a Software Development Company: A 12-Point Checklist",
-    metaTitle: "How to Choose a Software Development Company (12-Point Checklist)",
+    metaTitle: "Choosing a Software Development Company",
     metaDescription:
-      "A practical 12-point checklist for choosing the right software development company: portfolio, process, communication, code ownership, pricing models, red flags and the questions to ask before you sign.",
+      "How to choose a software development company: a 12-point checklist covering portfolio, process, communication, pricing, contracts and red flags.",
     excerpt:
       "The questions to ask, the red flags to watch for and the 12 checks that separate a reliable development partner from an expensive mistake.",
     category: "Pricing & Planning",
     keywords: [
       "how to choose a software development company",
-      "best software development company",
-      "hire software development agency",
+      "software development company checklist",
       "questions to ask a software development company",
-      "software development partner",
+      "hire software development company India",
+      "software company in Ahmedabad",
     ],
     publishedAt: "2026-11-06",
     updatedAt: "2026-11-06",
@@ -184,9 +186,9 @@ export const businessPosts: BlogPost[] = [
         ],
       },
       {
-        heading: "How Oryen Solutions approaches new projects",
+        heading: "How oryensolutions approaches new projects",
         paragraphs: [
-          "Every Oryen Solutions engagement starts with a free discovery call, followed by a phased scope that separates must-haves from later improvements. We work in weekly sprints with live demos, keep code in your repository from day one, and offer support plans after launch.",
+          "Every oryensolutions engagement starts with a free discovery call, followed by a phased scope that separates must-haves from later improvements. We work in weekly sprints with live demos, keep code in your repository from day one, and offer support plans after launch.",
         ],
       },
     ],
@@ -217,21 +219,21 @@ export const businessPosts: BlogPost[] = [
   {
     slug: "outsourcing-software-development-to-india",
     title: "Outsourcing Software Development to India (2026 Guide): Costs, Risks and Best Practices",
-    metaTitle: "Outsourcing Software Development to India (2026 Guide): Costs, Risks & Tips",
+    metaTitle: "Outsource Software Development to India",
     metaDescription:
-      "A practical 2026 guide to outsourcing software development to India: hourly rates and project costs, India vs other countries, engagement models, contracts, time zones and how to choose a partner.",
+      "Outsource software development to India with confidence: 2026 costs, engagement models, risks, contracts and best practices for working with Indian teams.",
     excerpt:
       "What outsourcing to India costs in 2026, how India compares with Eastern Europe, Latin America and the Philippines, and a step-by-step playbook for contracts, time zones and choosing a partner.",
     category: "Pricing & Planning",
     keywords: [
+      "outsource software development to India",
       "outsourcing software development to India",
-      "outsource software development India",
+      "outsource web development to India",
+      "offshore software development company India",
+      "hire dedicated developers India",
       "software development outsourcing India",
-      "offshore software development India",
-      "outsourcing coding to India",
-      "hire Indian developers",
-      "software development company India",
       "offshore development team",
+      "outsourcing coding to India",
     ],
     publishedAt: "2026-11-06",
     updatedAt: "2026-12-15",
@@ -430,7 +432,7 @@ export const businessPosts: BlogPost[] = [
         heading: "Why Ahmedabad and Gujarat",
         paragraphs: [
           "Bengaluru, Pune and Hyderabad are India's best-known technology cities, but cities like Ahmedabad have grown into strong technology hubs with experienced engineers, lower attrition and more competitive costs. Gujarat also has a strong business culture, which helps teams understand clients' commercial goals and not just the technical brief.",
-          "Oryen Solutions is a software development company in Ahmedabad, Gujarat, working with startups and businesses in the US, UK, Europe, the Middle East and across India. Use our project cost calculator for a quick estimate, or contact our team for a scoped proposal.",
+          "oryensolutions is a software development company in Ahmedabad, Gujarat, working with startups and businesses in the US, UK, Europe, the Middle East and across India. Use our project cost calculator for a quick estimate, or contact our team for a scoped proposal.",
         ],
       },
     ],
@@ -487,14 +489,14 @@ export const businessPosts: BlogPost[] = [
       { label: "Project cost calculator", href: "/project-cost-calculator" },
       { label: "Contact our team", href: "/contact-us" },
     ],
-    relatedPosts: ["how-to-choose-software-development-company", "custom-software-development-cost-india", "mobile-app-development-cost"],
+    relatedPosts: ["hire-dedicated-developers-india", "outsource-web-development-india", "custom-software-development-cost-india"],
   },
   {
     slug: "saas-mvp-development-guide",
     title: "How to Build a SaaS MVP: A Step-by-Step Guide for Founders",
-    metaTitle: "How to Build a SaaS MVP: Step-by-Step Guide for Founders",
+    metaTitle: "How to Build a SaaS MVP (Step-by-Step)",
     metaDescription:
-      "A step-by-step guide to building a SaaS MVP: validating the idea, defining scope, choosing a tech stack, multi-tenancy, billing, launch and iteration, with timelines and costs.",
+      "How to build a SaaS MVP step by step: validate the idea, define scope, pick a tech stack, estimate cost and timeline, and launch to your first customers.",
     excerpt:
       "From idea validation to first paying customers: how to scope, build and launch a SaaS MVP without overspending.",
     category: "SaaS & Product",
@@ -502,8 +504,9 @@ export const businessPosts: BlogPost[] = [
       "how to build a SaaS MVP",
       "SaaS MVP development",
       "SaaS development company",
-      "MVP development cost",
-      "SaaS tech stack",
+      "SaaS development cost",
+      "MVP vs prototype",
+      "build a SaaS product",
     ],
     publishedAt: "2026-11-06",
     updatedAt: "2026-11-06",
@@ -597,31 +600,34 @@ export const businessPosts: BlogPost[] = [
   },
   {
     slug: "mobile-app-development-cost",
-    title: "Mobile App Development Cost in 2026: Native vs Cross-Platform (USD, EUR & INR)",
-    metaTitle: "Mobile App Development Cost 2026: Native vs Cross-Platform (USD, EUR, INR)",
+    title: "React Native & Cross-Platform App Development Cost in 2026 (USD, EUR & INR)",
+    metaTitle: "React Native App Development Cost (2026)",
     metaDescription:
-      "How much does an app cost in 2026? Cross-platform apps cost $3,500–$250,000+, native apps 1.4–1.7× more. Compare React Native and Flutter costs, and US, Europe and India rates.",
+      "React Native app development cost in 2026: cross-platform app development cost from $3,500, native vs cross-platform, with USD, EUR and INR price ranges.",
     excerpt:
       "Real 2026 price ranges in USD, EUR and INR for cross-platform and native apps, React Native costs in Europe, the US and India, and a line-by-line example budget.",
     category: "Mobile",
     keywords: [
       "mobile app development cost",
       "cross platform app development cost",
-      "native app development cost",
+      "cross platform mobile app development cost",
       "React Native app development cost",
-      "app development cost Europe",
+      "React Native app cost 2026",
+      "React Native app development cost Europe",
+      "native app development cost",
       "Flutter app development cost",
-      "app development cost India",
+      "app development cost in India",
       "how much does it cost to make an app",
     ],
     publishedAt: "2026-11-06",
-    updatedAt: "2026-12-15",
+    updatedAt: "2026-12-22",
     keyTakeaway:
       "In 2026 a cross-platform app built with React Native or Flutter typically costs $3,500–$9,500 (₹3–8 lakh) for a simple app with an India-based team, $40,000–$100,000 with a US agency, and €18,000–€85,000 in Europe. Medium apps cost roughly 2.5 times that and complex apps 5 times or more. Building separate native iOS and Android apps usually costs 1.4–1.7 times as much as one cross-platform app.",
     sections: [
       {
         heading: "How mobile app cost is calculated",
         paragraphs: [
+          "This guide breaks down React Native app development cost and cross-platform app development cost in 2026, compares them with native iOS and Android builds, and gives price ranges in USD, EUR and INR for India, Europe and US teams.",
           "Every app quote comes down to one formula: hours of work multiplied by the team's hourly rate. The hours depend on what the app does (screens, user roles, integrations, real-time features). The rate depends mostly on where the team is based and how senior it is.",
           "That is why two honest quotes for the same app can differ by a factor of four. A medium-complexity app needs roughly 900 to 1,800 hours whether it is built in Ahmedabad, Warsaw or Austin. What changes is the price of each hour.",
           "The tables below use typical 2026 agency rates and realistic hour ranges. They are indicative budgets to help you plan, not fixed quotes: your own scope can move a project up or down a band.",
@@ -853,6 +859,6 @@ export const businessPosts: BlogPost[] = [
       { label: "React development", href: "/services/react-development-company" },
       { label: "API integration services", href: "/services/api-integration-services" },
     ],
-    relatedPosts: ["outsourcing-software-development-to-india", "custom-software-development-cost-india", "saas-mvp-development-guide"],
+    relatedPosts: ["react-native-vs-flutter", "outsourcing-software-development-to-india", "custom-software-development-cost-india"],
   },
 ];

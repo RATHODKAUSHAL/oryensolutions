@@ -11,11 +11,11 @@ type ChangeFrequency = NonNullable<MetadataRoute.Sitemap[number]["changeFrequenc
  * so Google can trust these dates and recrawl changed pages sooner.
  */
 const staticPages: Array<{ path: string; updatedAt: string; changeFrequency: ChangeFrequency; priority: number }> = [
-  { path: routes.home, updatedAt: "2026-12-13", changeFrequency: "weekly", priority: 1 },
-  { path: routes.services, updatedAt: "2026-12-13", changeFrequency: "weekly", priority: 0.92 },
+  { path: routes.home, updatedAt: "2026-12-22", changeFrequency: "weekly", priority: 1 },
+  { path: routes.services, updatedAt: "2026-12-22", changeFrequency: "weekly", priority: 0.92 },
   { path: routes.servicesWeb, updatedAt: "2026-12-13", changeFrequency: "monthly", priority: 0.85 },
   { path: routes.servicesAutomation, updatedAt: "2026-12-13", changeFrequency: "monthly", priority: 0.85 },
-  { path: routes.ahmedabad, updatedAt: "2026-12-13", changeFrequency: "monthly", priority: 0.88 },
+  { path: routes.ahmedabad, updatedAt: "2026-12-22", changeFrequency: "monthly", priority: 0.88 },
   { path: routes.costCalculator, updatedAt: "2026-12-13", changeFrequency: "monthly", priority: 0.85 },
   { path: routes.about, updatedAt: "2026-12-13", changeFrequency: "monthly", priority: 0.8 },
   { path: routes.contact, updatedAt: "2026-12-13", changeFrequency: "monthly", priority: 0.8 },
@@ -26,7 +26,7 @@ const staticPages: Array<{ path: string; updatedAt: string; changeFrequency: Cha
 ];
 
 /** Content of the topical service pages in lib/landing-pages.ts last changed on this date. */
-const landingPagesUpdatedAt = "2026-12-13";
+const landingPagesUpdatedAt = "2026-12-22";
 
 /** The blog index page itself last changed on this date; new posts also count as a change. */
 const blogIndexUpdatedAt = "2026-11-06";

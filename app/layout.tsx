@@ -26,14 +26,14 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   manifest: "/manifest.webmanifest",
   title: {
-    default: "Oryen Solutions | Web, Mobile, AI Automation & Custom Software",
-    template: "%s | Oryen Solutions",
+    default: "oryensolutions | Web, Mobile, AI Automation & Custom Software",
+    template: "%s | oryensolutions",
   },
   description: siteConfig.description,
   applicationName: siteConfig.name,
   keywords: siteConfig.keywords,
-  creator: siteConfig.legalName,
-  publisher: siteConfig.legalName,
+  creator: siteConfig.name,
+  publisher: siteConfig.name,
   alternates: {
     canonical: siteConfig.url,
   },
@@ -46,12 +46,12 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: siteConfig.url,
     siteName: siteConfig.name,
-    title: "Oryen Solutions | Web, Mobile, AI Automation & Custom Software",
+    title: "oryensolutions | Web, Mobile, AI Automation & Custom Software",
     description: siteConfig.description,
   },
   twitter: {
     card: "summary_large_image",
-    title: "Oryen Solutions | Web, Mobile, AI Automation & Custom Software",
+    title: "oryensolutions | Web, Mobile, AI Automation & Custom Software",
     description: siteConfig.description,
   },
   icons: {

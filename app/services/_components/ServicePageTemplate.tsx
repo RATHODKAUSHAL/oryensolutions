@@ -92,16 +92,15 @@ export function ServicePageTemplate({
         aside={
           <div className="relative">
             <div className="absolute -inset-4 rounded-[2.5rem] bg-sky-400/15 blur-2xl" />
-            <div className="relative overflow-hidden rounded-3xl border border-white/15 shadow-[0_40px_80px_rgba(0,0,0,0.45)]">
+            <div className="relative overflow-hidden rounded-3xl border border-slate-200 shadow-[0_40px_80px_rgba(0,119,182,0.18)]">
               <Image src={heroImage} alt={title} width={1536} height={1024} priority sizes="(max-width: 1024px) 100vw, 600px" className="h-auto w-full object-cover" />
-              <div className="absolute inset-0 bg-gradient-to-t from-[var(--navy)]/70 via-transparent to-transparent" />
-            </div>
-            <div className="absolute -bottom-6 left-6 right-6 rounded-2xl border border-white/15 bg-[#0a2348]/90 p-4 shadow-2xl backdrop-blur sm:left-auto sm:w-72">
-              <p className="text-[11px] font-semibold uppercase tracking-wider text-sky-300">Ideal for</p>
+                          </div>
+            <div className="absolute -bottom-6 left-6 right-6 rounded-2xl border border-slate-200 bg-white/95 p-4 shadow-2xl backdrop-blur sm:left-auto sm:w-72">
+              <p className="text-[11px] font-semibold uppercase tracking-wider text-[var(--primary)]">Ideal for</p>
               <ul className="mt-2 space-y-1.5">
                 {idealFor.slice(0, 3).map((item) => (
-                  <li key={item} className="flex items-center gap-2 text-sm text-white">
-                    <CheckIcon className="h-4 w-4 shrink-0 text-emerald-300" />
+                  <li key={item} className="flex items-center gap-2 text-sm text-slate-700">
+                    <CheckIcon className="h-4 w-4 shrink-0 text-[var(--primary)]" />
                     {item}
                   </li>
                 ))}
@@ -136,24 +135,22 @@ export function ServicePageTemplate({
         </div>
       </section>
 
-      <section className="relative isolate overflow-hidden bg-[var(--navy)] py-20 sm:py-24">
-        <div className="pointer-events-none absolute inset-0 -z-10 dark-grid" />
-        <div className="pointer-events-none absolute -right-40 top-0 -z-10 h-96 w-96 rounded-full bg-[#0077b6]/30 blur-[120px]" />
+      <section className="relative isolate overflow-hidden bg-sky-50/60 py-20 sm:py-24">
+        <div className="pointer-events-none absolute -right-40 top-0 -z-10 h-96 w-96 rounded-full bg-sky-200/50 blur-[120px]" />
         <div className="mx-auto grid w-full max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-[0.9fr_1.1fr] lg:items-center lg:px-8">
           <div>
             <SectionHeading
-              tone="dark"
               align="left"
               eyebrow="The results"
               title="What changes for your business"
               description="Software is only worth building if it moves the numbers that matter. Here's what our clients aim for, and what we design around."
             />
-            <div className="mt-8 rounded-2xl border border-white/10 bg-white/[0.04] p-5">
-              <p className="text-xs font-semibold uppercase tracking-wider text-sky-300">A great fit if you are</p>
+            <div className="mt-8 rounded-2xl border border-sky-100 bg-white p-5">
+              <p className="text-xs font-semibold uppercase tracking-wider text-[var(--primary)]">A great fit if you are</p>
               <ul className="mt-3 space-y-2">
                 {idealFor.map((item) => (
-                  <li key={item} className="flex items-start gap-2.5 text-sm text-slate-200">
-                    <CheckIcon className="mt-0.5 h-4 w-4 shrink-0 text-emerald-300" />
+                  <li key={item} className="flex items-start gap-2.5 text-sm text-slate-700">
+                    <CheckIcon className="mt-0.5 h-4 w-4 shrink-0 text-[var(--primary)]" />
                     {item}
                   </li>
                 ))}
@@ -164,13 +161,13 @@ export function ServicePageTemplate({
             {outcomes.map((item) => (
               <li
                 key={item.title}
-                className="rounded-3xl border border-white/10 bg-gradient-to-b from-white/[0.08] to-white/[0.02] p-6 transition hover:border-sky-400/40"
+                className="rounded-3xl border border-slate-200 bg-white p-6 transition hover:border-sky-300 hover:shadow-[0_18px_40px_rgba(0,119,182,0.08)]"
               >
-                <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-sky-400/15 text-sky-300">
+                <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-sky-100 text-[var(--primary)]">
                   <CheckIcon className="h-5 w-5" />
                 </span>
-                <h3 className="mt-5 text-base font-bold text-white">{item.title}</h3>
-                <p className="mt-2 text-sm leading-6 text-slate-300">{item.text}</p>
+                <h3 className="mt-5 text-base font-bold text-[var(--text-heading)]">{item.title}</h3>
+                <p className="mt-2 text-sm leading-6 text-slate-600">{item.text}</p>
               </li>
             ))}
           </ul>

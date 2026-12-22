@@ -1,7 +1,7 @@
 // Shared by the homepage FAQ section and its FAQPage schema so the two always match.
 export const homeFaqs = [
   {
-    question: "What does Oryen Solutions build?",
+    question: "What does oryensolutions build?",
     answer:
       "We design and build custom web applications, mobile apps (Android & iOS), CRM and ERP systems, SaaS products and AI-powered automation.",
   },

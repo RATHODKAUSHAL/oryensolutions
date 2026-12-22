@@ -13,9 +13,9 @@ export function IntroLoader() {
             <svg viewBox="0 0 64 64" className="h-16 w-16">
               <defs>
                 <linearGradient id="intro-gradient" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0%" stopColor="#7dd3fc" />
+                  <stop offset="0%" stopColor="#0077b6" />
                   <stop offset="55%" stopColor="#38bdf8" />
-                  <stop offset="100%" stopColor="#a78bfa" />
+                  <stop offset="100%" stopColor="#7dd3fc" />
                 </linearGradient>
               </defs>
               <circle className="intro-loader-ring" cx="32" cy="32" r="26" fill="none" stroke="url(#intro-gradient)" strokeWidth="4" strokeLinecap="round" />
@@ -23,7 +23,7 @@ export function IntroLoader() {
             </svg>
           </div>
           <p className="intro-loader-word">
-            Oryen<span>Solutions</span>
+            oryen<span>solutions</span>
           </p>
           <div className="intro-loader-bar">
             <span />

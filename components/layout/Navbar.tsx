@@ -6,6 +6,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
 
+import { GlowLink } from "@/components/ui/brand";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { ArrowRightIcon, CalculatorIcon, CodeIcon, LayersIcon, PlugIcon } from "@/components/ui/icons";
 
@@ -67,9 +68,15 @@ function MenuIcon() {
   );
 }
 
-const linkBase = "rounded-full px-3.5 py-2 text-sm font-semibold transition-colors";
+const linkBase = "rounded-full px-3.5 py-2 text-sm font-semibold transition-colors duration-300";
 
-function Dropdown({ label, items, wide = false }: { label: string; items: readonly NavItem[]; wide?: boolean }) {
+/** Link colours: white over the dark homepage hero, navy everywhere else. */
+function linkTone(active: boolean, onDark: boolean) {
+  if (onDark) return active ? "text-sky-300" : "text-white/85 hover:text-white";
+  return active ? "text-[var(--primary)]" : "text-slate-700 hover:text-[var(--primary)]";
+}
+
+function Dropdown({ label, items, wide = false, onDark = false }: { label: string; items: readonly NavItem[]; wide?: boolean; onDark?: boolean }) {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
   const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -90,7 +97,7 @@ function Dropdown({ label, items, wide = false }: { label: string; items: readon
         type="button"
         aria-expanded={open}
         onClick={() => setOpen((v) => !v)}
-        className={`${linkBase} inline-flex items-center gap-1 ${active ? "text-[var(--primary)]" : "text-slate-700 hover:text-[var(--primary)]"}`}
+        className={`${linkBase} inline-flex items-center gap-1 ${linkTone(active, onDark)}`}
       >
         {label}
         <ChevronDown open={open} />
@@ -177,69 +184,71 @@ export function Navbar() {
   const [openGroup, setOpenGroup] = useState<"about" | "services" | null>("services");
   const [scrolled, setScrolled] = useState(false);
   const pathname = usePathname();
+  // The homepage hero is dark and runs under the bar, so the bar starts transparent with white text there.
+  const overHero = pathname === "/";
+  const onDark = overHero && !scrolled;
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 8);
+    const onScroll = () => setScrolled(window.scrollY > 24);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
   return (
-    <header
-      className={`sticky top-0 z-50 border-b bg-white/90 backdrop-blur-md transition-shadow ${
-        scrolled ? "border-slate-200 shadow-[0_8px_30px_rgba(2,16,36,0.06)]" : "border-transparent"
-      }`}
-    >
-      <div className="mx-auto flex h-[72px] w-full max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        <Link href="/" aria-label="Oryen Solutions home">
+    <>
+      <header className="pointer-events-none fixed inset-x-0 top-0 z-50">
+        {/* Full-width bar at the top; on scroll it shrinks into a floating glass pill. */}
+        <div
+          className={`pointer-events-auto mx-auto flex items-center justify-between transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+            scrolled
+              ? "mt-3 h-[60px] w-[calc(100%-1.5rem)] max-w-5xl rounded-full border border-slate-200/70 bg-white/75 px-3 pl-5 shadow-[0_12px_40px_rgba(2,16,36,0.12)] backdrop-blur-xl sm:pl-6"
+              : `mt-0 h-[72px] w-full max-w-[100rem] rounded-none border border-transparent px-4 sm:px-6 lg:px-10 ${
+                  overHero ? "bg-transparent" : "border-b-slate-200/60 bg-white/80 backdrop-blur-md"
+                }`
+          }`}
+        >
+        <Link href="/" aria-label="oryensolutions home">
           <Image
             src="/images/oryen-solutions-logo.png"
-            alt="Oryen Solutions logo"
+            alt="oryensolutions logo"
             width={600}
             height={159}
             sizes="(max-width: 640px) 106px, 121px"
-            className="h-7 w-auto object-contain sm:h-8"
+            className={`h-7 w-auto object-contain transition-[filter] duration-300 sm:h-8 ${onDark ? "brightness-0 invert" : ""}`}
             priority
           />
         </Link>
 
-        <nav aria-label="Main" className="hidden items-center gap-1 md:flex">
-          <Link href="/" className={`${linkBase} ${pathname === "/" ? "text-[var(--primary)]" : "text-slate-700 hover:text-[var(--primary)]"}`}>
+        <nav aria-label="Main" className="hidden items-center gap-0.5 md:flex">
+          <Link href="/" className={`${linkBase} ${linkTone(pathname === "/", onDark)}`}>
             Home
           </Link>
-          <Dropdown label="Services" items={navGroups.services} wide />
-          <Dropdown label="About" items={navGroups.about} />
-          <Link
-            href="/blog"
-            className={`${linkBase} ${pathname.startsWith("/blog") ? "text-[var(--primary)]" : "text-slate-700 hover:text-[var(--primary)]"}`}
-          >
+          <Dropdown label="Services" items={navGroups.services} wide onDark={onDark} />
+          <Dropdown label="About" items={navGroups.about} onDark={onDark} />
+          <Link href="/blog" className={`${linkBase} ${linkTone(pathname.startsWith("/blog"), onDark)}`}>
             Blog
           </Link>
-          <Link
-            href="/careers"
-            className={`${linkBase} ${pathname === "/careers" ? "text-[var(--primary)]" : "text-slate-700 hover:text-[var(--primary)]"}`}
-          >
+          <Link href="/careers" className={`${linkBase} ${linkTone(pathname === "/careers", onDark)}`}>
             Careers
           </Link>
-          <Link
-            href="/contact-us"
-            className={`${linkBase} ${pathname === "/contact-us" ? "text-[var(--primary)]" : "text-slate-700 hover:text-[var(--primary)]"}`}
-          >
+          <Link href="/contact-us" className={`${linkBase} ${linkTone(pathname === "/contact-us", onDark)}`}>
             Contact
           </Link>
         </nav>
 
-        <Link
-          href="/contact-us"
-          className="group hidden h-11 items-center gap-2 rounded-full bg-[var(--navy)] px-5 text-sm font-semibold text-white shadow-[0_10px_24px_rgba(2,16,36,0.2)] transition hover:bg-[var(--primary)] md:inline-flex"
-        >
-          Book a free consultation
-          <ArrowRightIcon className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-        </Link>
+        <span className="hidden md:block">
+          <GlowLink href="/contact-us" className={`px-5 text-sm font-semibold transition-all duration-500 ${scrolled ? "h-10" : "h-11"}`}>
+            {scrolled ? "Let's talk" : "Book a free consultation"}
+            <ArrowRightIcon className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+          </GlowLink>
+        </span>
 
         <Sheet>
-          <SheetTrigger className="rounded-xl border border-slate-200 p-2.5 text-slate-700 md:hidden" aria-label="Open menu">
+          <SheetTrigger
+            className={`rounded-full border p-2.5 transition-colors md:hidden ${onDark ? "border-white/25 bg-white/10 text-white" : "border-slate-200 bg-white text-slate-700"}`}
+            aria-label="Open menu"
+          >
             <MenuIcon />
           </SheetTrigger>
 
@@ -274,7 +283,7 @@ export function Navbar() {
               <div className="mt-auto border-t border-slate-200 bg-white p-4">
                 <Link
                   href="/contact-us"
-                  className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-[var(--navy)] text-sm font-semibold text-white"
+                  className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-[var(--primary)] text-sm font-semibold text-white"
                 >
                   Book a free consultation
                   <ArrowRightIcon className="h-4 w-4" />
@@ -283,7 +292,10 @@ export function Navbar() {
             </div>
           </SheetContent>
         </Sheet>
-      </div>
-    </header>
+        </div>
+      </header>
+      {/* The bar is fixed, so inner pages get a spacer; the homepage hero runs underneath it instead. */}
+      {overHero ? null : <div aria-hidden="true" className="h-[72px]" />}
+    </>
   );
 }

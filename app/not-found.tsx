@@ -34,7 +34,7 @@ export default function NotFound() {
         <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row">
           <Link
             href={routes.home}
-            className="inline-flex items-center justify-center gap-2 rounded-full bg-[var(--navy)] px-7 py-3.5 text-sm font-bold text-white transition hover:-translate-y-0.5"
+            className="inline-flex items-center justify-center gap-2 rounded-full bg-[var(--primary)] px-7 py-3.5 text-sm font-bold text-white transition hover:-translate-y-0.5"
           >
             Back to home
             <ArrowRightIcon className="h-4 w-4" />

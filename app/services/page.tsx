@@ -10,12 +10,17 @@ import { breadcrumbList, buildMetadata, routes, serviceSchema, webPageSchema } f
 export const metadata: Metadata = buildMetadata({
   title: "Software Development Services",
   description:
-    "Explore Oryen Solutions services for web development, SaaS development, CRM development, AI automation, API integrations, mobile app development, and enterprise software solutions.",
+    "Software development services from oryensolutions: web and SaaS development, custom CRM, mobile apps, AI automation, API integration and enterprise software.",
   path: routes.services,
   keywords: [
+    "software development services India",
+    "custom software development company India",
     "web development company India",
-    "custom software development company",
+    "mobile app development company India",
     "AI automation agency",
+    "AI agent development company",
+    "custom CRM development",
+    "SaaS development company",
     "API integration services",
   ],
 });
@@ -32,7 +37,7 @@ export default function ServicesPage() {
           webPageSchema({
             name: "Software Development Services",
             description:
-              "Service directory for Oryen Solutions covering custom software development, AI automation, integrations, and digital product engineering.",
+              "Service directory for oryensolutions covering custom software development, AI automation, integrations, and digital product engineering.",
             path: routes.services,
             type: "CollectionPage",
           }),
@@ -57,7 +62,7 @@ export default function ServicesPage() {
           </p>
           <h1 className="mt-5 max-w-5xl text-4xl font-bold sm:text-5xl lg:text-6xl">Software Development, Automation, and Integration Services</h1>
           <p className="mt-5 max-w-4xl text-lg leading-8 text-slate-600">
-            Oryen Solutions helps businesses in Ahmedabad, Gujarat, India and global markets build modern digital products, streamline operations, and improve engineering workflows.
+            oryensolutions helps businesses in Ahmedabad, Gujarat, India and global markets build modern digital products, streamline operations, and improve engineering workflows.
           </p>
         </div>
       </section>
@@ -71,7 +76,7 @@ export default function ServicesPage() {
                 <h2 className="mt-3 text-2xl font-bold">{page.title}</h2>
                 <p className="mt-3 text-slate-600">{page.metaDescription}</p>
                 <div className="mt-5 flex flex-wrap gap-2">
-                  {page.keywords.map((keyword) => (
+                  {page.keywords.slice(0, 4).map((keyword) => (
                     <span key={keyword} className="rounded-full border border-[#7DA0CA]/35 bg-[#f8fcff] px-3 py-1 text-xs font-semibold text-[#052659]">
                       {keyword}
                     </span>

@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { BrandGradient, GlowLink, Reveal } from "@/components/ui/brand";
 
 import { SectionHeading } from "@/components/sections/SectionHeading";
 import { ArrowRightIcon, CheckIcon, RocketIcon } from "@/components/ui/icons";
@@ -46,7 +46,7 @@ export function StartupSection() {
             eyebrow="For startups"
             title={
               <>
-                Launching a startup? Go from <span className="text-[var(--primary)]">idea to MVP</span>, fast.
+                Launching a startup? Go from <BrandGradient>idea to MVP</BrandGradient>, fast.
               </>
             }
             description="You need a product in users' hands quickly, without cutting corners you'll regret later. We help founders build a focused first version that's ready to grow."
@@ -63,21 +63,18 @@ export function StartupSection() {
             ))}
           </ul>
 
-          <Link
-            href={routes.contact}
-            className="group mt-9 inline-flex h-12 items-center gap-2 rounded-full bg-[var(--navy)] px-6 text-sm font-semibold text-white transition hover:bg-[var(--primary)]"
-          >
+          <GlowLink href={routes.contact} className="mt-9 h-12 px-6">
             Plan my MVP
             <ArrowRightIcon className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-          </Link>
+          </GlowLink>
         </div>
 
-        <div className="relative overflow-hidden rounded-[2rem] bg-[var(--navy)] p-6 sm:p-9">
-          <div className="pointer-events-none absolute inset-0 dark-grid" />
-          <div className="pointer-events-none absolute -right-16 -top-16 h-64 w-64 rounded-full bg-[#0077b6]/40 blur-[90px]" />
+        <Reveal distance={40}>
+        <div className="relative overflow-hidden rounded-[2rem] border border-sky-100 bg-gradient-to-br from-sky-50 via-white to-sky-50 p-6 sm:p-9">
+          <div className="pointer-events-none absolute -right-16 -top-16 h-64 w-64 rounded-full bg-sky-200/50 blur-[90px]" />
 
           <div className="relative flex items-center justify-between">
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-sky-300">Startup launch roadmap</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--primary)]">Startup launch roadmap</p>
             <span
               className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-sky-300 to-[#0077b6] text-white"
               style={{ boxShadow: "inset 0 1px 0 rgba(255,255,255,0.45), 0 4px 0 #03406b" }}
@@ -90,20 +87,23 @@ export function StartupSection() {
             <div className="pointer-events-none absolute bottom-4 left-[15px] top-4 w-px bg-gradient-to-b from-sky-400 via-sky-400/40 to-transparent" />
             <ol className="relative space-y-5">
             {roadmap.map((step, i) => (
-              <li key={step.stage} className="relative flex gap-4">
-                <span className="relative z-10 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-sky-400 text-xs font-bold text-[var(--navy)] ring-4 ring-[var(--navy)]">
+              <li key={step.stage} className="relative">
+                <Reveal delay={0.15 + i * 0.12} distance={20} className="flex gap-4">
+                <span className="relative z-10 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[var(--primary)] text-xs font-bold text-white ring-4 ring-sky-50">
                   {i + 1}
                 </span>
-                <div className="flex-1 rounded-2xl border border-white/10 bg-white/[0.04] p-4 transition hover:border-sky-400/40 hover:bg-white/[0.07]">
-                  <p className="text-[11px] font-semibold uppercase tracking-wider text-sky-300">{step.stage}</p>
-                  <h3 className="mt-1 text-base font-bold text-white">{step.title}</h3>
-                  <p className="mt-1.5 text-sm leading-6 text-slate-300">{step.text}</p>
+                <div className="flex-1 rounded-2xl border border-slate-200 bg-white p-4 transition hover:border-sky-300 hover:shadow-[0_12px_30px_rgba(0,119,182,0.08)]">
+                  <p className="text-[11px] font-semibold uppercase tracking-wider text-[var(--primary)]">{step.stage}</p>
+                  <h3 className="mt-1 text-base font-bold text-[var(--text-heading)]">{step.title}</h3>
+                  <p className="mt-1.5 text-sm leading-6 text-slate-600">{step.text}</p>
                 </div>
+                </Reveal>
               </li>
             ))}
             </ol>
           </div>
         </div>
+        </Reveal>
       </div>
     </section>
   );

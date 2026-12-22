@@ -6,10 +6,10 @@ import { buildMetadata, routes } from "@/lib/site";
 export const metadata: Metadata = buildMetadata({
   title: "Web, Mobile & SaaS Development",
   description:
-    "Custom web applications, mobile apps, CRM & ERP systems and SaaS products built by Oryen Solutions for startups and businesses in the US and worldwide.",
+    "Custom web applications, mobile apps, CRM & ERP systems and SaaS products built by oryensolutions for startups and businesses in the US and worldwide.",
   path: routes.servicesWeb,
   image: `${routes.servicesWeb}/opengraph-image`,
-  keywords: ["Next.js development services", "SaaS development company", "custom CRM development"],
+  keywords: ["custom web application development", "web development company India", "outsource web development to India", "website development company", "Next.js development services", "SaaS development company", "custom CRM development"],
 });
 
 export default function WebDevelopmentPage() {
@@ -62,7 +62,7 @@ export default function WebDevelopmentPage() {
       stack={["React", "Next.js", "Node.js", "TypeScript", "PostgreSQL", "MongoDB", "AWS", "Vercel", "Stripe", "Figma"]}
       faqs={[
         {
-          question: "What does Oryen Solutions build in web and mobile projects?",
+          question: "What does oryensolutions build in web and mobile projects?",
           answer:
             "We build business websites, web applications, customer portals, mobile apps for Android and iOS, CRM and ERP systems, dashboards and full SaaS products, with a focus on performance, usability and maintainability.",
         },
@@ -84,7 +84,7 @@ export default function WebDevelopmentPage() {
         {
           question: "Do you develop custom SaaS products?",
           answer:
-            "Yes. Oryen Solutions develops SaaS products from MVP to scale, including dashboards, role-based user areas, admin panels, and connected business workflows.",
+            "Yes. oryensolutions develops SaaS products from MVP to scale, including dashboards, role-based user areas, admin panels, and connected business workflows.",
         },
         {
           question: "Can you build a custom CRM as part of web development?",
@@ -122,9 +122,9 @@ export default function WebDevelopmentPage() {
             "Yes. We support ongoing optimization, feature iteration, performance tuning, and maintenance after launch.",
         },
         {
-          question: "Why choose Oryen Solutions as a web development company in India?",
+          question: "Why choose oryensolutions as a web development company in India?",
           answer:
-            "Oryen Solutions combines modern engineering, SEO-aware architecture, and practical business workflow understanding from Ahmedabad, Gujarat, India for local and global clients.",
+            "oryensolutions combines modern engineering, SEO-aware architecture, and practical business workflow understanding from Ahmedabad, Gujarat, India for local and global clients.",
         },
       ]}
     />

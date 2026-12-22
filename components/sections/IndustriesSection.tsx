@@ -18,106 +18,107 @@ import {
   UtensilsIcon,
 } from "@/components/ui/icons";
 import { routes } from "@/lib/site";
+import { BrandGradient, Reveal } from "@/components/ui/brand";
 
 const industries = [
   {
     name: "Healthcare",
-    tint: "bg-rose-50 text-rose-600",
+    tint: "bg-sky-50 text-[#0077b6]",
     short: "Healthcare",
     text: "Easier access for patients, less admin for clinics.",
     solutions: ["Patient portals", "Appointment booking", "Clinic management"],
     icon: HeartPulseIcon,
-    tile: "from-rose-400 to-rose-600",
-    edge: "#9f1239",
-    glow: "bg-rose-400/25",
+    tile: "from-sky-400 to-[#0077b6]",
+    edge: "#005f92",
+    glow: "bg-sky-200/50",
   },
   {
     name: "Banking & Finance",
-    tint: "bg-blue-50 text-blue-600",
+    tint: "bg-sky-50 text-[#0077b6]",
     short: "Finance",
     text: "Secure, compliant software for faster approvals.",
     solutions: ["Loan workflows", "KYC onboarding", "Finance dashboards"],
     icon: BankIcon,
-    tile: "from-blue-500 to-blue-700",
-    edge: "#1e3a8a",
-    glow: "bg-blue-500/25",
+    tile: "from-sky-400 to-[#0077b6]",
+    edge: "#005f92",
+    glow: "bg-sky-200/50",
   },
   {
     name: "Education",
-    tint: "bg-violet-50 text-violet-600",
+    tint: "bg-sky-50 text-[#0077b6]",
     short: "Education",
     text: "Simpler learning, teaching and administration.",
     solutions: ["Learning platforms", "Student portals", "Fee management"],
     icon: GraduationIcon,
-    tile: "from-violet-400 to-violet-600",
-    edge: "#5b21b6",
-    glow: "bg-violet-400/25",
+    tile: "from-sky-400 to-[#0077b6]",
+    edge: "#005f92",
+    glow: "bg-sky-200/50",
   },
   {
     name: "Logistics & Supply Chain",
-    tint: "bg-orange-50 text-orange-600",
+    tint: "bg-sky-50 text-[#0077b6]",
     short: "Logistics",
     text: "Real-time visibility from warehouse to doorstep.",
     solutions: ["Shipment tracking", "Fleet apps", "Warehouse systems"],
     icon: TruckIcon,
-    tile: "from-amber-400 to-orange-500",
-    edge: "#9a3412",
-    glow: "bg-orange-400/25",
+    tile: "from-sky-400 to-[#0077b6]",
+    edge: "#005f92",
+    glow: "bg-sky-200/50",
   },
   {
     name: "Automotive",
-    tint: "bg-slate-100 text-slate-700",
+    tint: "bg-sky-50 text-[#0077b6]",
     short: "Automotive",
     text: "Tools for dealers and service centres to sell and serve better.",
     solutions: ["Dealer CRMs", "Service booking", "Inventory tools"],
     icon: CarIcon,
-    tile: "from-slate-500 to-slate-700",
-    edge: "#1e293b",
-    glow: "bg-slate-400/25",
+    tile: "from-sky-400 to-[#0077b6]",
+    edge: "#005f92",
+    glow: "bg-sky-200/50",
   },
   {
     name: "Retail & Fashion",
-    tint: "bg-fuchsia-50 text-fuchsia-600",
+    tint: "bg-sky-50 text-[#0077b6]",
     short: "Retail",
     text: "Shopping experiences that build loyal customers.",
     solutions: ["E-commerce stores", "Catalogues", "Loyalty apps"],
     icon: BagIcon,
-    tile: "from-pink-400 to-fuchsia-600",
-    edge: "#86198f",
-    glow: "bg-fuchsia-400/25",
+    tile: "from-sky-400 to-[#0077b6]",
+    edge: "#005f92",
+    glow: "bg-sky-200/50",
   },
   {
     name: "Travel & Hospitality",
-    tint: "bg-sky-50 text-sky-600",
+    tint: "bg-sky-50 text-[#0077b6]",
     short: "Travel",
     text: "Seamless booking and guest journeys.",
     solutions: ["Booking engines", "Itinerary apps", "Guest experience"],
     icon: PlaneIcon,
-    tile: "from-sky-400 to-sky-600",
-    edge: "#075985",
-    glow: "bg-sky-400/25",
+    tile: "from-sky-400 to-[#0077b6]",
+    edge: "#005f92",
+    glow: "bg-sky-200/50",
   },
   {
     name: "Food & Restaurants",
-    tint: "bg-red-50 text-red-600",
+    tint: "bg-sky-50 text-[#0077b6]",
     short: "Food",
     text: "Ordering and operations that keep the kitchen moving.",
     solutions: ["Online ordering", "POS integrations", "Delivery apps"],
     icon: UtensilsIcon,
-    tile: "from-red-400 to-red-600",
-    edge: "#991b1b",
-    glow: "bg-red-400/25",
+    tile: "from-sky-400 to-[#0077b6]",
+    edge: "#005f92",
+    glow: "bg-sky-200/50",
   },
   {
     name: "Real Estate",
-    tint: "bg-emerald-50 text-emerald-600",
+    tint: "bg-sky-50 text-[#0077b6]",
     short: "Real Estate",
     text: "Capture, nurture and convert property leads.",
     solutions: ["Property listings", "Lead CRMs", "Site visit scheduling"],
     icon: HomeIcon,
-    tile: "from-emerald-400 to-emerald-600",
-    edge: "#065f46",
-    glow: "bg-emerald-400/25",
+    tile: "from-sky-400 to-[#0077b6]",
+    edge: "#005f92",
+    glow: "bg-sky-200/50",
   },
 ] as const;
 
@@ -128,22 +129,22 @@ export function IndustriesSection() {
 
   return (
     <section id="industries" className="relative scroll-mt-20 overflow-hidden bg-slate-50 py-20 sm:py-24">
-      <div className="pointer-events-none absolute -right-40 top-10 h-[420px] w-[420px] rounded-full bg-violet-200/40 blur-[120px]" />
+      <div className="pointer-events-none absolute -right-40 top-10 h-[420px] w-[420px] rounded-full bg-sky-100/60 blur-[120px]" />
       <div className="pointer-events-none absolute -left-40 bottom-0 h-[380px] w-[380px] rounded-full bg-sky-200/50 blur-[120px]" />
 
       <div className="relative mx-auto grid w-full max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[1fr_1.05fr] lg:items-center lg:gap-x-16 lg:px-8">
-        <div className="lg:col-start-1 lg:row-start-1">
+        <Reveal className="lg:col-start-1 lg:row-start-1" distance={24}>
           <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-[var(--primary)]">
             <span className="h-px w-6 bg-[var(--primary)]" />
             Industries we serve
           </p>
           <h2 className="mt-4 text-balance text-3xl font-extrabold leading-[1.1] sm:text-4xl lg:text-[2.75rem]">
-            Built for <span className="text-gradient-dark">your industry</span>, not a template
+            Built for <BrandGradient>your industry</BrandGradient>, not a template
           </h2>
           <p className="mt-5 max-w-xl text-pretty text-base leading-7 text-[var(--text-body)] sm:text-lg sm:leading-8">
             Every product is shaped around the way your industry actually works. Pick an industry to see what we build for it.
           </p>
-        </div>
+        </Reveal>
 
         {/* 3×3 industry picker */}
         <div
@@ -200,9 +201,8 @@ export function IndustriesSection() {
             id="industry-panel"
             role="tabpanel"
             aria-labelledby={`industry-tab-${active}`}
-            className="relative overflow-hidden rounded-3xl bg-[var(--navy)] p-6 shadow-[0_30px_60px_rgba(2,16,36,0.25)] sm:p-8"
+            className="relative overflow-hidden rounded-3xl border border-slate-200 bg-white p-6 shadow-[0_30px_60px_rgba(0,119,182,0.10)] sm:p-8"
           >
-            <div className="pointer-events-none absolute inset-0 dark-grid opacity-50" />
             <AnimatePresence mode="wait" initial={false}>
               <motion.div
                 key={current.name}
@@ -222,18 +222,18 @@ export function IndustriesSection() {
                     <Icon className="h-7 w-7 drop-shadow" />
                   </span>
                   <div>
-                    <h3 className="text-xl font-bold text-white">{current.name}</h3>
-                    <p className="mt-1 text-sm leading-6 text-slate-300">{current.text}</p>
+                    <h3 className="text-xl font-bold text-[var(--text-heading)]">{current.name}</h3>
+                    <p className="mt-1 text-sm leading-6 text-slate-600">{current.text}</p>
                   </div>
                 </div>
-                <p className="relative mt-6 text-xs font-semibold uppercase tracking-[0.16em] text-slate-400">What we build</p>
+                <p className="relative mt-6 text-xs font-semibold uppercase tracking-[0.16em] text-slate-500">What we build</p>
                 <ul className="relative mt-3 grid gap-2.5 sm:grid-cols-3">
                   {current.solutions.map((solution) => (
                     <li
                       key={solution}
-                      className="flex items-center gap-2 rounded-xl border border-white/10 bg-white/[0.06] px-3.5 py-3 text-sm font-medium text-slate-100"
+                      className="flex items-center gap-2 rounded-xl border border-sky-100 bg-sky-50/60 px-3.5 py-3 text-sm font-medium text-slate-700"
                     >
-                      <CheckIcon className="h-4 w-4 shrink-0 text-emerald-300" />
+                      <CheckIcon className="h-4 w-4 shrink-0 text-[var(--primary)]" />
                       {solution}
                     </li>
                   ))}

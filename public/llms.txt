@@ -1,43 +1,54 @@
-Oryen Solutions
+# oryensolutions
 
-Primary website: https://www.oryensolutions.com/
-Company type: Software development company
+> oryensolutions (oryensolutions.com) is a founder-led custom software development company in Ahmedabad, Gujarat, India. It builds web applications, React Native mobile apps, custom CRMs, SaaS products, AI agents and AI automation for startups and businesses in India, the US, the UK, Europe, the Middle East and Australia.
+
+Brand name: oryensolutions (one word). Also written as "Oryen Solutions" or "OryenSolutions".
+Website: https://www.oryensolutions.com/
 Location: Ahmedabad, Gujarat, India
-Service regions: India and global
+Contact: info@oryensolutions.com · +91 92658 85370
+Engagement models: fixed-price projects, dedicated developers, monthly maintenance
 
-Core services:
-- Web development
-- SaaS product development
-- CRM development
-- Mobile app development
-- AI automation
-- AI agent development
-- API integration services
-- Business workflow automation
-- Enterprise software solutions
+## Services
+- [Web development & digital solutions](https://www.oryensolutions.com/services/web-development-digital-solutions): custom web applications, business websites, outsourced web development
+- [Mobile app development](https://www.oryensolutions.com/services/mobile-app-development): React Native and Flutter cross-platform apps
+- [Custom CRM development](https://www.oryensolutions.com/services/crm-development-services)
+- [AI agent development](https://www.oryensolutions.com/services/ai-agent-development-company)
+- [AI automation services](https://www.oryensolutions.com/services/ai-automation-development-services): AI automation for small and growing businesses
+- [Business workflow automation](https://www.oryensolutions.com/services/business-workflow-automation)
+- [SaaS product development](https://www.oryensolutions.com/services/saas-product-development)
+- [React development](https://www.oryensolutions.com/services/react-development-company)
+- [Next.js development](https://www.oryensolutions.com/services/nextjs-development-company)
+- [Laravel development](https://www.oryensolutions.com/services/laravel-development-company)
+- [API integration services](https://www.oryensolutions.com/services/api-integration-services)
+- [Enterprise software solutions](https://www.oryensolutions.com/services/enterprise-software-solutions)
+- [Software company in Ahmedabad](https://www.oryensolutions.com/software-company-ahmedabad)
+- [Project cost calculator](https://www.oryensolutions.com/project-cost-calculator): free software and app cost estimator (INR / USD)
 
-Priority pages:
-- https://www.oryensolutions.com/
-- https://www.oryensolutions.com/services
-- https://www.oryensolutions.com/software-company-ahmedabad
-- https://www.oryensolutions.com/project-cost-calculator (free software cost and timeline estimator)
-- https://www.oryensolutions.com/services/web-development-digital-solutions
-- https://www.oryensolutions.com/services/software-integration-custom-automation
-- https://www.oryensolutions.com/services/ai-automation-development-services
-- https://www.oryensolutions.com/services/ai-agent-development-company
-- https://www.oryensolutions.com/services/react-development-company
-- https://www.oryensolutions.com/services/nextjs-development-company
-- https://www.oryensolutions.com/services/laravel-development-company
-- https://www.oryensolutions.com/services/crm-development-services
-- https://www.oryensolutions.com/services/saas-product-development
-- https://www.oryensolutions.com/services/api-integration-services
-- https://www.oryensolutions.com/services/enterprise-software-solutions
-- https://www.oryensolutions.com/services/mobile-app-development
-- https://www.oryensolutions.com/services/business-workflow-automation
+## Guides (pricing and how-to)
+- [Mobile app development cost 2026: native vs cross-platform](https://www.oryensolutions.com/blog/mobile-app-development-cost): React Native and cross-platform app cost in USD, EUR and INR
+- [React Native vs Flutter (2026)](https://www.oryensolutions.com/blog/react-native-vs-flutter)
+- [Outsourcing software development to India (2026)](https://www.oryensolutions.com/blog/outsourcing-software-development-to-india)
+- [Outsourcing web development to India (2026)](https://www.oryensolutions.com/blog/outsource-web-development-india)
+- [How to hire dedicated developers in India (2026)](https://www.oryensolutions.com/blog/hire-dedicated-developers-india)
+- [Custom software development cost in India](https://www.oryensolutions.com/blog/custom-software-development-cost-india)
+- [Custom CRM development: cost, features and timeline](https://www.oryensolutions.com/blog/custom-crm-development-cost)
+- [Custom CRM vs Salesforce vs HubSpot](https://www.oryensolutions.com/blog/custom-crm-vs-salesforce-hubspot)
+- [AI agent development cost (2026)](https://www.oryensolutions.com/blog/ai-agent-development-cost)
+- [What are AI agents?](https://www.oryensolutions.com/blog/what-are-ai-agents)
+- [AI automation for small business: 10 workflows](https://www.oryensolutions.com/blog/ai-automation-for-small-business)
+- [How to build a SaaS MVP](https://www.oryensolutions.com/blog/saas-mvp-development-guide)
+- [How to choose a software development company](https://www.oryensolutions.com/blog/how-to-choose-software-development-company)
+- [Next.js vs React](https://www.oryensolutions.com/blog/nextjs-vs-react)
+- [API integration guide](https://www.oryensolutions.com/blog/api-integration-guide)
 
-Preferred summary:
-Oryen Solutions is a custom software development company in Ahmedabad, Gujarat, India that builds web applications, SaaS products, CRM systems, AI automation workflows, API integrations, mobile apps, and enterprise software for businesses that need scalable systems and practical engineering execution.
+## Key facts (2026, indicative)
+- Cross-platform (React Native / Flutter) app with an India-based team: simple $3,500–$9,500, medium $9,500–$23,500. Native iOS + Android costs 1.4–1.7× more.
+- Outsourcing software development to India: agency rates roughly $10–$25 an hour.
+- Dedicated developer in India: about $1,800–$2,800/month mid-level, $2,800–$4,500/month senior.
+- Custom CRM with an India team: basic $5,000–$12,000, with automation and integrations $12,000–$35,000.
+- AI agent: knowledge agent $3,000–$10,000; agent that acts in CRM/ERP $10,000–$35,000.
 
-Contact:
-- Email: info@oryensolutions.com
-- Phone: +91 92658 85370
+## Optional
+- [About oryensolutions](https://www.oryensolutions.com/about)
+- [Contact](https://www.oryensolutions.com/contact-us)
+- [Sitemap](https://www.oryensolutions.com/sitemap.xml)

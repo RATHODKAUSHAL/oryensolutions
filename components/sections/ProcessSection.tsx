@@ -5,6 +5,7 @@ import { motion, useMotionValueEvent, useReducedMotion, useScroll, useSpring } f
 
 import { SectionHeading } from "@/components/sections/SectionHeading";
 import { CheckIcon, CodeIcon, LayersIcon, RocketIcon, TargetIcon } from "@/components/ui/icons";
+import { BrandGradient } from "@/components/ui/brand";
 
 const processSteps = [
   {
@@ -57,13 +58,13 @@ export function ProcessSection() {
 
   return (
     <section id="process" className="relative scroll-mt-20 overflow-hidden bg-white py-20 sm:py-28">
-      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-[420px] bg-[radial-gradient(ellipse_at_bottom,rgba(139,92,246,0.08),transparent_65%)]" />
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-[420px] bg-[radial-gradient(ellipse_at_bottom,rgba(56,189,248,0.08),transparent_65%)]" />
       <div className="relative mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="How we work"
           title={
             <>
-              A clear path from <span className="text-gradient-dark">idea to launch</span>
+              A clear path from <BrandGradient>idea to launch</BrandGradient>
             </>
           }
           description="Five steps, each ending with something concrete you can review. No black boxes, no surprises at the end."
@@ -74,13 +75,13 @@ export function ProcessSection() {
           <div className="pointer-events-none absolute left-[10%] right-[10%] top-7 hidden h-[3px] rounded-full bg-slate-200 lg:block">
             <motion.div
               style={{ scaleX: reduceMotion ? 1 : progress }}
-              className="h-full origin-left rounded-full bg-gradient-to-r from-[var(--primary)] via-sky-400 to-violet-500"
+              className="h-full origin-left rounded-full bg-gradient-to-r from-[var(--primary)] to-sky-400"
             />
           </div>
           <div className="pointer-events-none absolute bottom-7 left-7 top-7 w-[3px] -translate-x-1/2 rounded-full bg-slate-200 lg:hidden">
             <motion.div
               style={{ scaleY: reduceMotion ? 1 : progress }}
-              className="h-full origin-top rounded-full bg-gradient-to-b from-[var(--primary)] via-sky-400 to-violet-500"
+              className="h-full origin-top rounded-full bg-gradient-to-b from-[var(--primary)] to-sky-400"
             />
           </div>
 
@@ -93,7 +94,7 @@ export function ProcessSection() {
                   <span
                     className={`absolute left-0 top-0 flex h-14 w-14 items-center justify-center rounded-2xl ring-8 ring-white transition-all duration-500 lg:relative lg:mx-auto ${
                       isReached
-                        ? "bg-gradient-to-br from-[var(--primary)] to-violet-500 text-white shadow-[0_12px_28px_rgba(0,119,182,0.35)]"
+                        ? "bg-gradient-to-br from-sky-400 to-[var(--primary)] text-white shadow-[0_12px_28px_rgba(0,119,182,0.35)]"
                         : "bg-slate-100 text-slate-400"
                     }`}
                   >
@@ -113,7 +114,7 @@ export function ProcessSection() {
                     <p className="mt-2 text-[15px] leading-7 text-[var(--text-body)]">{step.detail}</p>
                     <p
                       className={`mt-4 inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold transition-colors duration-500 ${
-                        isReached ? "bg-emerald-50 text-emerald-700" : "bg-slate-100 text-slate-500"
+                        isReached ? "bg-sky-50 text-[var(--primary)]" : "bg-slate-100 text-slate-500"
                       }`}
                     >
                       <CheckIcon className="h-3.5 w-3.5" />

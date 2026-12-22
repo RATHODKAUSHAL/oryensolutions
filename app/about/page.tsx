@@ -13,6 +13,7 @@ import { WhyChooseUs } from "@/components/sections/WhyChooseUs";
 import { ArrowRightIcon, EyeIcon, SparklesIcon, TargetIcon, UsersIcon } from "@/components/ui/icons";
 import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 import { breadcrumbList, buildMetadata, faqSchema, organizationSchema, routes, webPageSchema } from "@/lib/site";
+import { BrandGradient } from "@/components/ui/brand";
 
 const values = [
   {
@@ -26,38 +27,38 @@ const values = [
     title: "Transparency",
     text: "Honest estimates, weekly demos and open communication. You always know where things stand.",
     icon: EyeIcon,
-    tone: "from-indigo-300 to-indigo-600",
-    edge: "#2a2a7a",
+    tone: "from-sky-400 to-[#005f92]",
+    edge: "#03406b",
   },
   {
     title: "Craft",
     text: "Clean, well-tested code and thoughtful design that stays easy to change as your business grows.",
     icon: SparklesIcon,
-    tone: "from-cyan-300 to-teal-600",
-    edge: "#0b4a4a",
+    tone: "from-sky-300 to-sky-600",
+    edge: "#075985",
   },
   {
     title: "Partnership",
     text: "We stay with you after launch, improving the product as you learn what your users need.",
     icon: UsersIcon,
-    tone: "from-emerald-300 to-emerald-600",
-    edge: "#0b4d34",
+    tone: "from-cyan-400 to-[#0077b6]",
+    edge: "#03406b",
   },
 ] as const;
 
 const aboutFaqs = [
   {
-    question: "What does Oryen Solutions do?",
+    question: "What does oryensolutions do?",
     answer:
-      "Oryen Solutions builds custom web platforms, mobile apps, CRM and ERP systems, SaaS products and AI-powered automation, using an agile, founder-led delivery approach.",
+      "oryensolutions builds custom web platforms, mobile apps, CRM and ERP systems, SaaS products and AI-powered automation, using an agile, founder-led delivery approach.",
   },
   {
-    question: "Where is Oryen Solutions based?",
+    question: "Where is oryensolutions based?",
     answer:
       "We're based in Ahmedabad, Gujarat, India, and work with startups and businesses in the US and around the world through remote collaboration.",
   },
   {
-    question: "Why does Oryen Solutions use agile engineering?",
+    question: "Why does oryensolutions use agile engineering?",
     answer:
       "Agile lets us validate progress early, reduce rework and keep delivery aligned with real business priorities, with a working demo every week.",
   },
@@ -69,11 +70,11 @@ const aboutFaqs = [
 ] as const;
 
 export const metadata: Metadata = buildMetadata({
-  title: "About Us – Software Company in Ahmedabad",
+  title: "About oryensolutions – Founder-Led Team",
   description:
-    "Oryen Solutions is a founder-led software studio in Ahmedabad, India, building web, mobile, CRM, SaaS and AI automation solutions for clients in the US and worldwide.",
+    "About oryensolutions: a founder-led software studio in Ahmedabad, India building web, mobile, CRM, SaaS and AI automation solutions for clients worldwide.",
   path: routes.about,
-  keywords: ["about Oryen Solutions", "Ahmedabad software company", "founder-led software studio"],
+  keywords: ["about oryensolutions", "oryensolutions", "oryensolutions team", "software company in Ahmedabad", "founder-led software company India", "IT company in Ahmedabad"],
 });
 
 export default function AboutPage() {
@@ -83,9 +84,9 @@ export default function AboutPage() {
         data={[
           organizationSchema(),
           webPageSchema({
-            name: "About Oryen Solutions",
+            name: "About oryensolutions",
             description:
-              "Learn about Oryen Solutions, an Ahmedabad-based software and automation company focused on agile engineering and practical digital delivery.",
+              "Learn about oryensolutions, an Ahmedabad-based software and automation company focused on agile engineering and practical digital delivery.",
             path: routes.about,
             type: "AboutPage",
           }),
@@ -100,10 +101,10 @@ export default function AboutPage() {
 
       <PageHero
         breadcrumb="About us"
-        eyebrow="About Oryen Solutions"
+        eyebrow="About oryensolutions"
         title={
           <>
-            Engineers who build software <span className="text-gradient">like it&apos;s our own</span>
+            Engineers who build software <BrandGradient>like it&apos;s our own</BrandGradient>
           </>
         }
         description="We're a founder-led software studio based in Ahmedabad, India, partnering with startups and businesses in the US and worldwide to turn ideas and messy workflows into reliable software."
@@ -111,19 +112,19 @@ export default function AboutPage() {
         secondaryCta={{ label: "See how we work", href: routes.agileMindset }}
         aside={
           <div className="grid gap-4 sm:grid-cols-2">
-            <div className="rounded-3xl border border-white/10 bg-white/[0.05] p-6 backdrop-blur sm:col-span-2">
-              <p className="text-xs font-semibold uppercase tracking-wider text-sky-300">Our mission</p>
-              <p className="mt-3 text-xl font-bold leading-snug text-white">
+            <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-[0_18px_40px_rgba(0,119,182,0.08)] sm:col-span-2">
+              <p className="text-xs font-semibold uppercase tracking-wider text-[var(--primary)]">Our mission</p>
+              <p className="mt-3 text-xl font-bold leading-snug text-[var(--text-heading)]">
                 Help every business run on software that fits the way it actually works.
               </p>
             </div>
-            <div className="rounded-3xl border border-white/10 bg-white/[0.05] p-6 backdrop-blur">
-              <p className="text-xs font-semibold uppercase tracking-wider text-sky-300">What we build</p>
-              <p className="mt-3 text-sm leading-6 text-slate-300">Web & mobile apps, CRMs, SaaS products and AI automation.</p>
+            <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-[0_18px_40px_rgba(0,119,182,0.08)]">
+              <p className="text-xs font-semibold uppercase tracking-wider text-[var(--primary)]">What we build</p>
+              <p className="mt-3 text-sm leading-6 text-slate-600">Web & mobile apps, CRMs, SaaS products and AI automation.</p>
             </div>
-            <div className="rounded-3xl border border-white/10 bg-white/[0.05] p-6 backdrop-blur">
-              <p className="text-xs font-semibold uppercase tracking-wider text-sky-300">Who we serve</p>
-              <p className="mt-3 text-sm leading-6 text-slate-300">Startups and growing businesses across 10+ industries.</p>
+            <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-[0_18px_40px_rgba(0,119,182,0.08)]">
+              <p className="text-xs font-semibold uppercase tracking-wider text-[var(--primary)]">Who we serve</p>
+              <p className="mt-3 text-sm leading-6 text-slate-600">Startups and growing businesses across 10+ industries.</p>
             </div>
           </div>
         }
@@ -136,14 +137,14 @@ export default function AboutPage() {
           <SectionHeading
             align="left"
             eyebrow="Our story"
-            title="Why we started Oryen"
+            title="Why we started oryensolutions"
             description={
               <>
                 Too many businesses are stuck with generic tools that don&apos;t fit, spreadsheets that break as they grow, or
                 agencies that disappear after launch.
                 <br />
                 <br />
-                We started Oryen Solutions to be a different kind of partner: a small, senior team that learns how your business
+                We started oryensolutions to be a different kind of partner: a small, senior team that learns how your business
                 works, builds exactly what you need, and stays around to make it better.
               </>
             }

@@ -10,18 +10,19 @@ import { SectionHeading } from "@/components/sections/SectionHeading";
 import { ChatIcon, GlobeIcon, MailIcon, MapPinIcon, PhoneIcon } from "@/components/ui/icons";
 import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 import { breadcrumbList, buildMetadata, faqSchema, routes, siteConfig, webPageSchema } from "@/lib/site";
+import { BrandGradient } from "@/components/ui/brand";
 
 export const metadata: Metadata = buildMetadata({
   title: "Contact Us – Book a Free Consultation",
   description:
-    "Book a free consultation with Oryen Solutions to discuss your web, mobile, CRM, SaaS or AI automation project. Serving clients in the US and worldwide.",
+    "Book a free consultation with oryensolutions to discuss your web, mobile, CRM, SaaS or AI automation project. Serving clients in the US and worldwide.",
   path: routes.contact,
-  keywords: ["contact Oryen Solutions", "free software consultation", "hire software development company"],
+  keywords: ["contact oryensolutions", "oryensolutions contact number", "free software consultation", "hire software development company India", "get app development quote"],
 });
 
 const contactFaqs = [
   {
-    question: "How can I contact Oryen Solutions?",
+    question: "How can I contact oryensolutions?",
     answer:
       "Fill in the project form on this page, email info@oryensolutions.com, call +91 92658 85370 or message us on WhatsApp. We work with clients in the US and worldwide.",
   },
@@ -63,8 +64,8 @@ export default function ContactUsPage() {
             { name: "Contact Us", path: routes.contact },
           ]),
           webPageSchema({
-            name: "Contact Oryen Solutions",
-            description: "Contact Oryen Solutions for web development, mobile apps, AI automation, and software integration projects.",
+            name: "Contact oryensolutions",
+            description: "Contact oryensolutions for web development, mobile apps, AI automation, and software integration projects.",
             path: routes.contact,
             type: "ContactPage",
           }),
@@ -72,9 +73,9 @@ export default function ContactUsPage() {
           {
             "@context": "https://schema.org",
             "@type": "ContactPage",
-            name: "Contact Oryen Solutions",
+            name: "Contact oryensolutions",
             url: `${siteConfig.url}${routes.contact}`,
-            description: "Contact page for Oryen Solutions project and partnership inquiries.",
+            description: "Contact page for oryensolutions project and partnership inquiries.",
           },
         ]}
       />
@@ -85,7 +86,7 @@ export default function ContactUsPage() {
         eyebrow="Contact us"
         title={
           <>
-            Let&apos;s build something <span className="text-gradient">great together</span>
+            Let&apos;s build something <BrandGradient>great together</BrandGradient>
           </>
         }
         description="Tell us about your idea or the problem you want solved. We'll come back with honest advice, a suggested approach and a clear next step. No obligation."
@@ -129,17 +130,17 @@ export default function ContactUsPage() {
               </div>
             </div>
 
-            <div className="rounded-3xl bg-[var(--navy)] p-6">
-              <p className="text-xs font-semibold uppercase tracking-wider text-sky-300">What happens next</p>
+            <div className="rounded-3xl border border-sky-100 bg-sky-50 p-6">
+              <p className="text-xs font-semibold uppercase tracking-wider text-[var(--primary)]">What happens next</p>
               <ol className="mt-5 space-y-5">
                 {nextSteps.map((step, i) => (
                   <li key={step.title} className="flex gap-3">
-                    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-sky-400 text-xs font-bold text-[var(--navy)]">
+                    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[var(--primary)] text-xs font-bold text-white">
                       {i + 1}
                     </span>
                     <span>
-                      <span className="block text-sm font-bold text-white">{step.title}</span>
-                      <span className="block text-sm text-slate-300">{step.text}</span>
+                      <span className="block text-sm font-bold text-[var(--text-heading)]">{step.title}</span>
+                      <span className="block text-sm text-slate-600">{step.text}</span>
                     </span>
                   </li>
                 ))}

@@ -87,7 +87,7 @@ export function FooterGlobe() {
         width={SIZE}
         height={SIZE}
         role="img"
-        aria-label="Rotating globe showing Oryen Solutions in Ahmedabad, India, connected to clients in the US and worldwide"
+        aria-label="Rotating globe showing oryensolutions in Ahmedabad, India, connected to clients in the US and worldwide"
         className="relative h-full w-full opacity-0 transition-opacity duration-700"
       />
     </div>

@@ -70,20 +70,20 @@ export function HeroVisual() {
         return (
           <div
             key={chip.title}
-            className={`hero-chip absolute z-10 flex items-center gap-3 rounded-2xl border border-white/20 bg-[#0a2147]/80 px-3.5 py-2.5 text-left shadow-[0_18px_40px_rgba(0,0,0,0.45)] backdrop-blur-md ${chip.className}`}
+            className={`hero-chip absolute z-10 flex items-center gap-3 rounded-2xl border border-slate-200 bg-white/90 px-3.5 py-2.5 text-left shadow-[0_18px_40px_rgba(0,119,182,0.15)] backdrop-blur-md ${chip.className}`}
           >
-            <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-sky-400/30 to-violet-500/30 text-sky-200">
+            <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-sky-400 to-[#0077b6] text-white">
               <Icon className="h-4 w-4" />
             </span>
             <span>
-              <span className="block text-sm font-bold text-white">{chip.title}</span>
-              <span className="block text-xs text-slate-200">{chip.text}</span>
+              <span className="block text-sm font-bold text-[var(--text-heading)]">{chip.title}</span>
+              <span className="block text-xs text-slate-500">{chip.text}</span>
             </span>
           </div>
         );
       })}
 
-      <p className="pointer-events-none absolute inset-x-0 -bottom-2 text-center text-[11px] font-medium uppercase tracking-[0.18em] text-slate-500">
+      <p className="pointer-events-none absolute inset-x-0 -bottom-2 text-center text-[11px] font-medium uppercase tracking-[0.18em] text-slate-400">
         {globeReady ? "Drag to spin the globe" : " "}
       </p>
     </div>

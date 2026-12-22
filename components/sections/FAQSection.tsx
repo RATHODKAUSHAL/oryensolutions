@@ -1,7 +1,6 @@
-import Link from "next/link";
-
 import { SectionHeading } from "@/components/sections/SectionHeading";
 import { FaqAccordion } from "@/components/sections/FaqAccordion";
+import { GlowLink, Reveal } from "@/components/ui/brand";
 import { ArrowRightIcon } from "@/components/ui/icons";
 import { homeFaqs } from "@/lib/faqs";
 import { routes } from "@/lib/site";
@@ -17,16 +16,15 @@ export function FAQSection() {
             title="Questions clients ask before starting"
             description="Can't find what you're looking for? Ask us directly. We're happy to talk through your project, even if it's just an idea."
           />
-          <Link
-            href={routes.contact}
-            className="group mt-8 inline-flex h-12 items-center gap-2 rounded-full bg-[var(--navy)] px-6 text-sm font-semibold text-white transition hover:bg-[var(--primary)]"
-          >
+          <GlowLink href={routes.contact} className="mt-8 h-12 px-6">
             Ask us a question
             <ArrowRightIcon className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-          </Link>
+          </GlowLink>
         </div>
 
-        <FaqAccordion items={homeFaqs} />
+        <Reveal distance={30}>
+          <FaqAccordion items={homeFaqs} />
+        </Reveal>
       </div>
     </section>
   );

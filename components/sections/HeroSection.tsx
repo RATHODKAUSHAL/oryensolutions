@@ -1,9 +1,15 @@
 "use client";
 
-import { useEffect, useRef, useState, type KeyboardEvent } from "react";
 import Link from "next/link";
 import { motion, useReducedMotion } from "framer-motion";
 
+import BlurText from "@/components/reactbits/BlurText";
+import CardSwap, { Card } from "@/components/reactbits/CardSwap";
+import LightRays from "@/components/reactbits/LightRays";
+import Magnet from "@/components/reactbits/Magnet";
+import RotatingText from "@/components/reactbits/RotatingText";
+import ShinyText from "@/components/reactbits/ShinyText";
+import { GlowLink } from "@/components/ui/brand";
 import {
   ArrowRightIcon,
   CheckIcon,
@@ -13,7 +19,6 @@ import {
   SparklesIcon,
   UsersIcon,
 } from "@/components/ui/icons";
-import { HeroVisual } from "@/components/three/HeroVisual";
 import { routes } from "@/lib/site";
 
 const offerings = [
@@ -21,428 +26,224 @@ const offerings = [
     tab: "Web Apps",
     word: "web platforms",
     icon: CodeIcon,
-    summary:
-      "Fast, secure websites, customer portals and web applications that turn visitors into customers.",
-    points: [
-      "Next.js & React",
-      "SEO-ready from day one",
-      "Built to scale with traffic",
-    ],
+    summary: "Fast, secure websites, customer portals and web applications that turn visitors into customers.",
+    points: ["Next.js & React", "SEO-ready from day one", "Built to scale with traffic"],
     href: routes.servicesWeb,
   },
   {
     tab: "Mobile Apps",
     word: "mobile apps",
     icon: MobileIcon,
-    summary:
-      "Android and iOS apps your customers enjoy using, connected to your back office in real time.",
-    points: [
-      "Android & iOS",
-      "Intuitive UI/UX",
-      "Real-time sync with your systems",
-    ],
-    href: routes.servicesWeb,
+    summary: "Android and iOS apps your customers enjoy using, connected to your back office in real time.",
+    points: ["React Native & Flutter", "Intuitive UI/UX", "Real-time sync"],
+    href: "/services/mobile-app-development",
   },
   {
     tab: "CRM & ERP",
     word: "CRM systems",
     icon: UsersIcon,
-    summary:
-      "One place for leads, customers, orders and reports, designed around the way your team sells and operates.",
-    points: [
-      "Lead & pipeline tracking",
-      "Automated follow-ups",
-      "Live dashboards",
-    ],
-    href: routes.servicesWeb,
+    summary: "One place for leads, customers, orders and reports, designed around the way your team sells.",
+    points: ["Lead & pipeline tracking", "Automated follow-ups", "Live dashboards"],
+    href: "/services/crm-development-services",
   },
   {
     tab: "SaaS",
     word: "SaaS products",
     icon: LayersIcon,
-    summary:
-      "From first MVP to a market-ready product, with subscriptions, multi-tenancy and analytics built in.",
-    points: [
-      "MVP in weeks",
-      "Billing & subscriptions",
-      "Multi-tenant architecture",
-    ],
-    href: routes.servicesWeb,
+    summary: "From first MVP to a market-ready product, with subscriptions, multi-tenancy and analytics built in.",
+    points: ["MVP in weeks", "Billing & subscriptions", "Multi-tenant architecture"],
+    href: "/services/saas-product-development",
   },
   {
     tab: "AI & Automation",
-    word: "AI automation",
+    word: "AI agents",
     icon: SparklesIcon,
-    summary:
-      "Connect the tools you already use and let AI and automation take over repetitive manual work.",
-    points: [
-      "AI assistants & chatbots",
-      "API integrations",
-      "Workflow automation",
-    ],
-    href: routes.servicesAutomation,
+    summary: "AI agents and automations that take repetitive work off your team, connected to the tools you use.",
+    points: ["AI agents & chatbots", "API integrations", "Workflow automation"],
+    href: "/services/ai-automation-development-services",
   },
 ] as const;
 
-const assurances = [
-  "Founder-led delivery",
-  "Weekly sprint demos",
-  "Post-launch support",
-] as const;
+const assurances = ["Founder-led delivery", "Weekly sprint demos", "Post-launch support"] as const;
 
-const ROTATE_MS = 4000;
 const EASE = [0.22, 1, 0.36, 1] as const;
 
+const CARD_SURFACE = "[background:linear-gradient(155deg,rgba(14,42,77,0.92),rgba(3,14,32,0.96))]";
+
+/** One glass service card, used in the 3D card stack (desktop) and the swipe row (mobile). */
+function OfferingCard({ item, index }: { item: (typeof offerings)[number]; index: number }) {
+  const Icon = item.icon;
+  return (
+    <div className="flex h-full flex-col p-7">
+      <div className="flex items-center justify-between">
+        <span className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-sky-400 to-[#0077b6] text-white shadow-[0_10px_30px_rgba(56,189,248,0.45)]">
+          <Icon className="h-6 w-6" />
+        </span>
+        <span className="font-mono text-xs tabular-nums text-sky-200/60">
+          {String(index + 1).padStart(2, "0")} / {String(offerings.length).padStart(2, "0")}
+        </span>
+      </div>
+      <h3 className="mt-6 text-2xl font-bold text-white">{item.tab}</h3>
+      <p className="mt-2 text-[15px] leading-6 text-slate-300">{item.summary}</p>
+      <ul className="mt-5 space-y-2">
+        {item.points.map((point) => (
+          <li key={point} className="flex items-center gap-2.5 text-sm text-slate-200">
+            <span className="inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-sky-400/15 ring-1 ring-sky-300/30">
+              <CheckIcon className="h-3 w-3 text-sky-300" />
+            </span>
+            {point}
+          </li>
+        ))}
+      </ul>
+      <Link
+        href={item.href}
+        className="group/link mt-auto inline-flex items-center gap-1.5 pt-6 text-sm font-semibold text-sky-300 transition hover:text-white"
+      >
+        Explore {item.tab}
+        <ArrowRightIcon className="h-4 w-4 transition-transform group-hover/link:translate-x-1" />
+      </Link>
+    </div>
+  );
+}
+
 export function HeroSection() {
-  const [active, setActive] = useState(0);
-  const [paused, setPaused] = useState(false);
   const reduceMotion = useReducedMotion();
-  const sectionRef = useRef<HTMLElement>(null);
-  const tabRefs = useRef<Array<HTMLButtonElement | null>>([]);
-  const tabListRef = useRef<HTMLDivElement>(null);
 
-  useEffect(() => {
-    if (paused || reduceMotion) return;
-    const t = setInterval(
-      () => setActive((i) => (i + 1) % offerings.length),
-      ROTATE_MS,
-    );
-    return () => clearInterval(t);
-  }, [paused, reduceMotion]);
-
-  // Keep the selected tab visible in the swipeable mobile row. Scrolls only the row itself:
-  // scrollIntoView would also scroll the page every time the slide rotates.
-  useEffect(() => {
-    const list = tabListRef.current;
-    const tab = tabRefs.current[active];
-    if (!list || !tab || list.scrollWidth <= list.clientWidth) return;
-    const left = tab.offsetLeft - (list.clientWidth - tab.offsetWidth) / 2;
-    list.scrollTo({ left, behavior: reduceMotion ? "auto" : "smooth" });
-  }, [active, reduceMotion]);
-
-  // Spotlight that follows the cursor; written to CSS variables so it doesn't re-render React.
-  const handlePointerMove = (event: React.PointerEvent<HTMLElement>) => {
-    const el = sectionRef.current;
-    if (!el) return;
-    const rect = el.getBoundingClientRect();
-    el.style.setProperty("--spot-x", `${event.clientX - rect.left}px`);
-    el.style.setProperty("--spot-y", `${event.clientY - rect.top}px`);
-  };
-
-  const selectTab = (index: number, focus = false) => {
-    setActive(index);
-    setPaused(true);
-    if (focus) tabRefs.current[index]?.focus();
-  };
-
-  // Standard tablist keyboard support: arrows move between tabs, Home/End jump to the ends.
-  const handleTabKeyDown = (
-    event: KeyboardEvent<HTMLButtonElement>,
-    index: number,
-  ) => {
-    const last = offerings.length - 1;
-    const next =
-      event.key === "ArrowRight"
-        ? index === last
-          ? 0
-          : index + 1
-        : event.key === "ArrowLeft"
-          ? index === 0
-            ? last
-            : index - 1
-          : event.key === "Home"
-            ? 0
-            : event.key === "End"
-              ? last
-              : null;
-    if (next === null) return;
-    event.preventDefault();
-    selectTab(next, true);
-  };
+  const line = (delay: number) => ({
+    initial: reduceMotion ? false : { opacity: 0, y: 28, filter: "blur(10px)" },
+    animate: { opacity: 1, y: 0, filter: "blur(0px)" },
+    transition: { duration: 0.8, delay, ease: EASE },
+  });
 
   return (
-    <section
-      ref={sectionRef}
-      onPointerMove={handlePointerMove}
-      className="relative isolate overflow-hidden bg-[var(--navy)] text-white [--spot-x:50%] [--spot-y:30%]"
-    >
-      <div className="pointer-events-none absolute inset-0 -z-10 dark-grid" />
-      <div className="pointer-events-none absolute -top-48 left-1/2 -z-10 h-[560px] w-[900px] -translate-x-1/2 rounded-full bg-[#0077b6]/30 blur-[130px]" />
-      <div className="aurora pointer-events-none -z-10 -left-40 top-24 h-[420px] w-[520px] bg-violet-600/25" />
-      <div className="aurora pointer-events-none -z-10 -bottom-40 -right-32 h-[460px] w-[460px] bg-sky-400/20 [animation-delay:-9s]" />
+    <section className="relative isolate overflow-hidden bg-[#020b1a] text-white">
+      {/* React Bits LightRays: brand-blue light pouring from the top, bending toward the cursor. */}
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
+        <LightRays
+          raysOrigin="top-center"
+          raysColor="#38bdf8"
+          raysSpeed={0.8}
+          lightSpread={0.9}
+          rayLength={1.6}
+          followMouse
+          mouseInfluence={0.12}
+          noiseAmount={0.06}
+          distortion={0.04}
+        />
+      </div>
       <div
-        className="pointer-events-none absolute inset-0 -z-10 hidden transition-opacity duration-300 md:block"
-        style={{
-          background:
-            "radial-gradient(500px circle at var(--spot-x) var(--spot-y), rgba(56,189,248,0.13), transparent 70%)",
-        }}
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(to_right,rgba(148,197,255,0.06)_1px,transparent_1px),linear-gradient(to_bottom,rgba(148,197,255,0.06)_1px,transparent_1px)] bg-[size:72px_72px] [mask-image:radial-gradient(ellipse_at_top,black_20%,transparent_70%)]"
       />
+      <div aria-hidden="true" className="pointer-events-none absolute -bottom-40 left-1/2 -z-10 h-[420px] w-[1100px] -translate-x-1/2 rounded-full bg-[#0077b6]/30 blur-[140px]" />
 
-      <div className="mx-auto w-full max-w-7xl px-4 pb-16 pt-12 sm:px-6 sm:pb-20 sm:pt-16 lg:px-8 lg:pt-14">
-        <div className="grid items-center gap-10 lg:grid-cols-[1.08fr_0.92fr] lg:gap-6">
-          <div className="text-center lg:text-left">
-            <p className="fade-up inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-1.5 text-xs font-semibold text-sky-200 backdrop-blur">
+      <div className="mx-auto grid w-full max-w-7xl items-center gap-14 px-4 pb-24 pt-32 sm:px-6 sm:pt-36 lg:min-h-[100svh] lg:pt-28 lg:grid-cols-[1.08fr_0.92fr] lg:gap-8 lg:px-8 lg:pb-28">
+        <div className="min-w-0 text-center lg:text-left">
+          <motion.div {...line(0)} className="inline-flex">
+            <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.06] px-4 py-1.5 text-xs font-semibold backdrop-blur-md">
               <span className="relative flex h-2 w-2 shrink-0">
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-60" />
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400" />
               </span>
-              Serving startups & businesses in the US and worldwide
-            </p>
+              <ShinyText text="Software studio in Ahmedabad · Serving the US & worldwide" color="#bae6fd" shineColor="#ffffff" speed={3} />
+            </span>
+          </motion.div>
 
-            <h1 className="fade-up [animation-delay:60ms] mx-auto mt-7 max-w-5xl text-balance text-[2.5rem] font-extrabold leading-[1.08] tracking-tight text-white sm:text-6xl lg:mx-0 lg:text-[3.6rem] xl:text-[4rem]">
-              <span className="sr-only">
-                We build web platforms, mobile apps, CRM systems, SaaS products
-                and AI automation that move your business forward.
-              </span>
-              <span aria-hidden="true" className="block">
+          <h1 className="mt-8 text-balance text-[2.6rem] font-extrabold text-white leading-[1.04] tracking-tight sm:text-6xl xl:text-[4.4rem]">
+            <span className="sr-only">
+              We build web platforms, mobile apps, CRM systems, SaaS products and AI agents that move your business forward.
+            </span>
+            <span aria-hidden="true">
+              <motion.span {...line(0.1)} className="block">
                 We build
-                {/* Every word sits in the same grid cell, so the slot is always as wide and tall as the longest word:
-                the headline never reflows and words cross-fade without a blank gap. */}
-                <span className="mx-auto mt-1 grid w-fit justify-items-center lg:mx-0 lg:justify-items-start">
-                  {offerings.map((item, i) => {
-                    const isCurrent = i === active;
-                    return (
-                      <motion.span
-                        key={item.word}
-                        initial={false}
-                        animate={
-                          reduceMotion
-                            ? { opacity: isCurrent ? 1 : 0 }
-                            : {
-                                opacity: isCurrent ? 1 : 0,
-                                y: isCurrent
-                                  ? "0%"
-                                  : i < active
-                                    ? "-35%"
-                                    : "35%",
-                                filter: isCurrent ? "blur(0px)" : "blur(6px)",
-                              }
-                        }
-                        transition={{ duration: 0.55, ease: EASE }}
-                        className="text-gradient col-start-1 row-start-1 whitespace-nowrap pb-[0.08em]"
-                      >
-                        {item.word}
-                      </motion.span>
-                    );
-                  })}
-                </span>
-                <span className="block">that move your business forward.</span>
-              </span>
-            </h1>
+              </motion.span>
+              <motion.span {...line(0.25)} className="mt-2 block">
+                <RotatingText
+                  texts={offerings.map((item) => item.word)}
+                  rotationInterval={2600}
+                  effect="slide"
+                  highlight
+                  highlightColor="#0077b6"
+                  staggerDuration={0.02}
+                  staggerFrom="last"
+                  mainClassName="mx-auto w-fit text-white shadow-[0_0_0_1px_rgba(125,211,252,0.35),0_18px_50px_rgba(14,165,233,0.45)] lg:mx-0"
+                  splitLevelClassName="overflow-hidden pb-[0.08em]"
+                />
+              </motion.span>
+              <motion.span {...line(0.4)} className="mt-2 block bg-gradient-to-r from-white via-sky-100 to-sky-300 bg-clip-text pb-[0.06em] text-transparent">
+                that move your business forward.
+              </motion.span>
+            </span>
+          </h1>
 
-            <p className="fade-up [animation-delay:120ms] mx-auto mt-6 max-w-2xl lg:mx-0 text-pretty text-base leading-7 text-slate-300 sm:text-lg sm:leading-8">
-              A founder-led engineering team designing, building and supporting
-              custom software around how your business actually works, for
-              startups and growing companies.
-            </p>
+          <BlurText
+            text="oryensolutions is a founder-led software company in Ahmedabad, India. We design, build and support custom software around how your business actually works."
+            delay={35}
+            animateBy="words"
+            direction="bottom"
+            className="mx-auto mt-7 max-w-xl justify-center text-pretty text-base leading-7 text-slate-300 sm:text-lg sm:leading-8 lg:mx-0 lg:justify-start"
+          />
 
-            <div className="fade-up [animation-delay:180ms] mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row lg:justify-start">
-              <Link
-                href={routes.contact}
-                className="group inline-flex w-full items-center justify-center gap-2 rounded-full bg-sky-400 px-7 py-3.5 text-sm font-bold text-[var(--navy)] shadow-[0_14px_34px_rgba(56,189,248,0.35)] transition hover:-translate-y-0.5 hover:bg-sky-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-300 sm:w-auto"
-              >
+          <motion.div {...line(0.7)} className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row lg:justify-start">
+            <Magnet padding={60} magnetStrength={4}>
+              <GlowLink href={routes.contact} className="h-13 px-8 text-[15px]">
                 Book a free consultation
                 <ArrowRightIcon className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-              </Link>
+              </GlowLink>
+            </Magnet>
+            <Magnet padding={60} magnetStrength={5}>
               <Link
                 href="#services"
-                className="inline-flex w-full items-center justify-center rounded-full border border-white/20 px-7 py-3.5 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-300 sm:w-auto"
+                className="inline-flex h-13 items-center justify-center rounded-full border border-white/20 bg-white/[0.06] px-8 text-[15px] font-semibold text-white backdrop-blur-md transition hover:border-sky-300/60 hover:bg-white/[0.12]"
               >
                 Explore our services
               </Link>
-            </div>
+            </Magnet>
+          </motion.div>
 
-            <ul className="fade-up mt-7 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 [animation-delay:220ms] lg:justify-start">
-              {assurances.map((item) => (
-                <li
-                  key={item}
-                  className="flex items-center gap-2 text-sm text-slate-300"
-                >
-                  <CheckIcon className="h-4 w-4 text-emerald-300" />
-                  {item}
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          {/* Interactive 3D globe on desktop; skipped on phones to keep the hero short and light. */}
-          <div className="fade-up hidden [animation-delay:200ms] lg:block">
-            <HeroVisual />
-          </div>
+          <motion.ul {...line(0.85)} className="mt-9 flex flex-wrap items-center justify-center gap-2.5 lg:justify-start">
+            {assurances.map((item) => (
+              <li
+                key={item}
+                className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-3.5 py-1.5 text-sm text-slate-300 backdrop-blur-sm"
+              >
+                <CheckIcon className="h-3.5 w-3.5 text-sky-300" />
+                {item}
+              </li>
+            ))}
+          </motion.ul>
         </div>
 
-        <div
-          onMouseEnter={() => setPaused(true)}
-          onMouseLeave={() => setPaused(false)}
-          onFocusCapture={() => setPaused(true)}
-          className="fade-up relative mx-auto mt-14 max-w-5xl rounded-[28px] border border-white/10 bg-white/[0.04] p-2 text-left shadow-[0_30px_80px_rgba(0,0,0,0.35)] backdrop-blur-xl [animation-delay:280ms] sm:mt-16 sm:p-3"
+        {/* Desktop: React Bits CardSwap, a 3D stack that cycles through the services. */}
+        <motion.div
+          initial={reduceMotion ? false : { opacity: 0, scale: 0.94 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 1, delay: 0.3, ease: EASE }}
+          className="relative hidden h-[520px] lg:block"
         >
-          <div className="pointer-events-none absolute inset-x-10 -top-px h-px bg-gradient-to-r from-transparent via-sky-300/60 to-transparent" />
+          <div aria-hidden="true" className="pointer-events-none absolute inset-10 rounded-full bg-sky-400/20 blur-[90px]" />
+          <CardSwap width={440} height={360} cardDistance={56} verticalDistance={64} delay={4200} pauseOnHover theme="dark" cardRadius={28}>
+            {offerings.map((item, index) => (
+              <Card key={item.tab} className={`border border-white/10 backdrop-blur-xl ${CARD_SURFACE}`}>
+                <OfferingCard item={item} index={index} />
+              </Card>
+            ))}
+          </CardSwap>
+        </motion.div>
 
-          <div className="flex flex-col gap-1 px-3 pb-4 pt-3 sm:flex-row sm:items-end sm:justify-between sm:px-4">
-            <div>
-              <h2
-                id="hero-build-title"
-                className="text-lg font-bold text-white sm:text-xl"
-              >
-                What do you want to build?
-              </h2>
-              <p className="mt-1 text-sm text-slate-400">
-                Pick a product type to see what we deliver.
-              </p>
-            </div>
-            <p
-              className="hidden text-xs font-medium tabular-nums text-slate-500 sm:block"
-              aria-hidden="true"
-            >
-              {String(active + 1).padStart(2, "0")} /{" "}
-              {String(offerings.length).padStart(2, "0")}
-            </p>
-          </div>
-
-          {/* One swipeable row on small screens, an even row of tabs on large ones. */}
-          <div className="relative">
-            <div
-              ref={tabListRef}
-              role="tablist"
-              aria-labelledby="hero-build-title"
-              className="-mx-2 flex snap-x snap-mandatory gap-1.5 overflow-x-auto px-2 pb-1 [scrollbar-width:none] sm:mx-0 sm:px-1 [&::-webkit-scrollbar]:hidden"
-            >
-              {offerings.map((item, i) => {
-                const TabIcon = item.icon;
-                const selected = i === active;
-                return (
-                  <button
-                    key={item.tab}
-                    ref={(el) => {
-                      tabRefs.current[i] = el;
-                    }}
-                    type="button"
-                    role="tab"
-                    id={`hero-tab-${i}`}
-                    aria-selected={selected}
-                    aria-controls="hero-panel"
-                    tabIndex={selected ? 0 : -1}
-                    onClick={() => selectTab(i)}
-                    onKeyDown={(event) => handleTabKeyDown(event, i)}
-                    className={`relative isolate flex shrink-0 snap-start items-center justify-center gap-2 whitespace-nowrap rounded-2xl px-4 py-3 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-300 lg:flex-1 ${
-                      selected
-                        ? "text-[var(--navy)]"
-                        : "text-slate-300 hover:bg-white/5 hover:text-white"
-                    }`}
-                  >
-                    {selected ? (
-                      <motion.span
-                        layoutId="hero-tab-pill"
-                        transition={{
-                          type: "spring",
-                          stiffness: 420,
-                          damping: 34,
-                        }}
-                        className="absolute inset-0 -z-10 rounded-2xl bg-white shadow-[0_8px_24px_rgba(56,189,248,0.25)]"
-                      />
-                    ) : null}
-                    <TabIcon
-                      className={`h-4 w-4 ${selected ? "text-[var(--primary)]" : ""}`}
-                    />
-                    {item.tab}
-                    {selected && !paused && !reduceMotion ? (
-                      <motion.span
-                        key={`progress-${active}`}
-                        initial={{ scaleX: 0 }}
-                        animate={{ scaleX: 1 }}
-                        transition={{
-                          duration: ROTATE_MS / 1000,
-                          ease: "linear",
-                        }}
-                        className="absolute inset-x-4 bottom-1 h-0.5 origin-left rounded-full bg-sky-400"
-                      />
-                    ) : null}
-                  </button>
-                );
-              })}
-            </div>
-            <div className="pointer-events-none absolute inset-y-0 right-0 w-10 bg-gradient-to-l from-[#071b38] to-transparent lg:hidden" />
-          </div>
-
-          <div
-            id="hero-panel"
-            role="tabpanel"
-            aria-labelledby={`hero-tab-${active}`}
-            className="mt-2 grid overflow-hidden rounded-[22px] border border-white/10 bg-gradient-to-br from-[#082247]/90 to-[#061a38]/90"
-          >
-            {/* All panels share one grid cell so the card keeps the height of the tallest one and never shifts the page. */}
-            {offerings.map((item, i) => {
-              const PanelIcon = item.icon;
-              const isCurrent = i === active;
-              return (
-                <motion.div
-                  key={item.tab}
-                  initial={false}
-                  animate={{
-                    opacity: isCurrent ? 1 : 0,
-                    y: isCurrent || reduceMotion ? 0 : 10,
-                  }}
-                  transition={{ duration: 0.35, ease: EASE }}
-                  aria-hidden={!isCurrent}
-                  inert={!isCurrent}
-                  className={`col-start-1 row-start-1 grid gap-6 p-6 sm:p-8 md:grid-cols-[1.25fr_1fr] md:items-center md:gap-10 ${
-                    isCurrent ? "" : "pointer-events-none"
-                  }`}
-                >
-                  <div className="flex flex-col items-start gap-4 sm:flex-row">
-                    <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-sky-400/15 text-sky-300 ring-1 ring-inset ring-sky-300/20 sm:h-14 sm:w-14">
-                      <PanelIcon className="h-6 w-6 sm:h-7 sm:w-7" />
-                    </span>
-                    <div>
-                      <h3 className="text-xl font-bold text-white sm:text-2xl">
-                        {item.tab}
-                      </h3>
-                      <p className="mt-2 text-[15px] leading-7 text-slate-300">
-                        {item.summary}
-                      </p>
-                      <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3">
-                        <Link
-                          href={item.href}
-                          className="group inline-flex items-center gap-1.5 rounded-full bg-white/10 px-4 py-2 text-sm font-semibold text-white transition hover:bg-white/15"
-                        >
-                          Explore {item.tab}
-                          <ArrowRightIcon className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-                        </Link>
-                        <Link
-                          href={routes.contact}
-                          className="text-sm font-semibold text-sky-300 hover:text-sky-200"
-                        >
-                          Get a quote
-                        </Link>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div>
-                    <p className="text-xs font-semibold uppercase tracking-[0.16em] text-slate-400">
-                      What&apos;s included
-                    </p>
-                    <ul className="mt-3 space-y-2.5">
-                      {item.points.map((point) => (
-                        <li
-                          key={point}
-                          className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.04] px-4 py-3 text-sm font-medium text-slate-100"
-                        >
-                          <span className="inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-emerald-400/15">
-                            <CheckIcon className="h-3.5 w-3.5 text-emerald-300" />
-                          </span>
-                          {point}
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                </motion.div>
-              );
-            })}
-          </div>
+        {/* Mobile and tablet: the same cards as a swipeable row. */}
+        <div className="-mx-4 min-w-0 sm:-mx-6 lg:hidden">
+          <ul className="flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-2 [scrollbar-width:none] sm:px-6 [&::-webkit-scrollbar]:hidden">
+            {offerings.map((item, index) => (
+              <li key={item.tab} className={`w-[82%] max-w-sm shrink-0 snap-center rounded-[28px] border border-white/10 text-left ${CARD_SURFACE}`}>
+                <OfferingCard item={item} index={index} />
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
+
+      <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-sky-400/50 to-transparent" />
     </section>
   );
 }

@@ -1,10 +1,11 @@
 import { businessPosts } from "./posts-business";
+import { guidePosts } from "./posts-guides";
 import { technologyPosts } from "./posts-technology";
 import type { BlogPost, BlogSection } from "./types";
 
 export type { BlogPost, BlogSection } from "./types";
 
-export const blogPosts: BlogPost[] = [...businessPosts, ...technologyPosts].sort((a, b) =>
+export const blogPosts: BlogPost[] = [...businessPosts, ...technologyPosts, ...guidePosts].sort((a, b) =>
   b.publishedAt.localeCompare(a.publishedAt),
 );
 

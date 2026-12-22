@@ -27,7 +27,9 @@ const guideLinks = [
   { label: "Outsourcing software development to India", href: "/blog/outsourcing-software-development-to-india" },
   { label: "Mobile app development cost", href: "/blog/mobile-app-development-cost" },
   { label: "Custom software development cost in India", href: "/blog/custom-software-development-cost-india" },
-  { label: "Next.js vs React", href: "/blog/nextjs-vs-react" },
+  { label: "Hire dedicated developers in India", href: "/blog/hire-dedicated-developers-india" },
+  { label: "AI agent development cost", href: "/blog/ai-agent-development-cost" },
+  { label: "Custom CRM development cost", href: "/blog/custom-crm-development-cost" },
 ] as const;
 
 const socials = [
@@ -163,7 +165,7 @@ export function Footer() {
         </div>
 
         <div className="flex flex-col items-center justify-between gap-2 border-t border-white/10 py-6 text-xs text-slate-500 sm:flex-row">
-          <p>© {new Date().getFullYear()} Oryen Solutions. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} oryensolutions. All rights reserved.</p>
           <nav aria-label="Legal" className="flex gap-4">
             <Link href={routes.privacy} className="transition hover:text-white">
               Privacy Policy

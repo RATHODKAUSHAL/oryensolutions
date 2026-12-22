@@ -33,7 +33,7 @@ function ChoiceGroup({ name, label, options }: { name: string; label: string; op
         {options.map((option) => (
           <label key={option} className="cursor-pointer">
             <input type="radio" name={name} value={option} className="peer sr-only" />
-            <span className="inline-flex rounded-full border border-slate-200 bg-white px-3.5 py-2 text-xs font-semibold text-slate-600 transition peer-checked:border-[var(--navy)] peer-checked:bg-[var(--navy)] peer-checked:text-white peer-focus-visible:ring-4 peer-focus-visible:ring-sky-100 hover:border-slate-300">
+            <span className="inline-flex rounded-full border border-slate-200 bg-white px-3.5 py-2 text-xs font-semibold text-slate-600 transition peer-checked:border-[var(--primary)] peer-checked:bg-[var(--primary)] peer-checked:text-white peer-focus-visible:ring-4 peer-focus-visible:ring-sky-100 hover:border-slate-300">
               {option}
             </span>
           </label>
@@ -169,7 +169,7 @@ export function ContactUsForm() {
       <label className="mt-5 flex items-start gap-3 text-sm text-slate-600">
         <input type="checkbox" name="consent" required className="mt-0.5 h-4 w-4 shrink-0 rounded border-slate-300 accent-[var(--primary)]" />
         <span>
-          I agree to Oryen Solutions contacting me about this enquiry, as described in the{" "}
+          I agree to oryensolutions contacting me about this enquiry, as described in the{" "}
           <Link href={routes.privacy} className="font-semibold text-[var(--primary)] underline underline-offset-2">
             Privacy Policy
           </Link>
@@ -182,7 +182,7 @@ export function ContactUsForm() {
       <button
         type="submit"
         disabled={loading}
-        className="group mt-7 inline-flex h-13 w-full items-center justify-center gap-2 rounded-full bg-[var(--navy)] py-3.5 text-sm font-semibold text-white transition hover:bg-[var(--primary)] disabled:opacity-60 sm:w-auto sm:px-8"
+        className="group mt-7 inline-flex h-13 w-full items-center justify-center gap-2 rounded-full bg-[var(--primary)] py-3.5 text-sm font-semibold text-white transition hover:bg-[var(--primary-dark)] disabled:opacity-60 sm:w-auto sm:px-8"
       >
         {loading ? "Sending…" : "Send enquiry"}
         {!loading ? <ArrowRightIcon className="h-4 w-4 transition-transform group-hover:translate-x-0.5" /> : null}

@@ -6,10 +6,10 @@ import { buildMetadata, routes } from "@/lib/site";
 export const metadata: Metadata = buildMetadata({
   title: "AI, Integration & Custom Automation",
   description:
-    "Connect business systems, automate manual workflows, and improve operational control with Oryen Solutions integration and automation services.",
+    "Connect business systems, automate manual workflows, and improve operational control with oryensolutions integration and automation services.",
   path: routes.servicesAutomation,
   image: `${routes.servicesAutomation}/opengraph-image`,
-  keywords: ["API integration services", "workflow automation company", "custom software integration"],
+  keywords: ["software integration services", "custom automation solutions", "API integration services", "workflow automation company", "WhatsApp automation for business", "ERP integration services"],
 });
 
 export default function SoftwareIntegrationPage() {
@@ -124,7 +124,7 @@ export default function SoftwareIntegrationPage() {
         {
           question: "Do you offer software integration services for businesses in India and globally?",
           answer:
-            "Yes. Oryen Solutions supports software integration and automation projects for companies in Ahmedabad, Gujarat, India and international markets.",
+            "Yes. oryensolutions supports software integration and automation projects for companies in Ahmedabad, Gujarat, India and international markets.",
         },
       ]}
     />

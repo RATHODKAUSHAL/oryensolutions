@@ -39,7 +39,7 @@ export default function ThankYouPage() {
         <ol className="mt-10 grid gap-4 sm:grid-cols-3">
           {nextSteps.map((step, index) => (
             <li key={step.title} className="rounded-2xl border border-slate-200 bg-slate-50/60 p-5">
-              <span className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-[var(--navy)] text-sm font-bold text-white">
+              <span className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-[var(--primary)] text-sm font-bold text-white">
                 {index + 1}
               </span>
               <h2 className="mt-3 text-lg font-semibold text-[var(--navy)]">{step.title}</h2>

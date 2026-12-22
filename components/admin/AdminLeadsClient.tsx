@@ -23,7 +23,7 @@ type Lead = {
 const statusClassName: Record<string, string> = {
   New: "bg-sky-100 text-sky-800",
   Contacted: "bg-amber-100 text-amber-800",
-  Proposal: "bg-violet-100 text-violet-800",
+  Proposal: "bg-blue-100 text-blue-800",
   Won: "bg-emerald-100 text-emerald-800",
 };
 

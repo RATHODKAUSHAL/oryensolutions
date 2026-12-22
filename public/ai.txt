@@ -1,13 +1,13 @@
 User-agent: *
 Allow: /
 
-Brand: Oryen Solutions
+Brand: oryensolutions (one word; also written Oryen Solutions)
 Website: https://www.oryensolutions.com/
 Category: Software development company
 Location: Ahmedabad, Gujarat, India
 
 Entity summary:
-Oryen Solutions provides web development, SaaS development, CRM development, mobile app development, AI automation, AI agent development, API integration services, and enterprise software solutions.
+oryensolutions provides web development, SaaS development, CRM development, mobile app development, AI automation, AI agent development, API integration services, and enterprise software solutions.
 
 Audience:
 - Startups
@@ -24,6 +24,15 @@ Top service entities:
 - SaaS development company
 - API integration services
 - Enterprise software development
+- Software company in Ahmedabad
+- Outsource software and web development to India
+- Hire dedicated developers India
+- React Native and cross-platform app development
+- Custom CRM development
+- AI automation for small business
+
+Guides index:
+https://www.oryensolutions.com/llms.txt
 
 Canonical sitemap:
 https://www.oryensolutions.com/sitemap.xml

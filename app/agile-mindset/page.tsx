@@ -11,6 +11,7 @@ import { SprintCycle } from "@/components/sections/SprintCycle";
 import { CheckIcon, ClockIcon, EyeIcon, LayersIcon, SparklesIcon } from "@/components/ui/icons";
 import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 import { articleSchema, breadcrumbList, buildMetadata, faqSchema, routes, webPageSchema } from "@/lib/site";
+import { BrandGradient } from "@/components/ui/brand";
 
 const principles = [
   {
@@ -60,7 +61,7 @@ const agileFaqs = [
       "Yes. That's one of agile's biggest advantages. Priorities are reviewed every sprint, so new ideas and feedback can be added without derailing the project.",
   },
   {
-    question: "Why does Oryen Solutions use agile for every project?",
+    question: "Why does oryensolutions use agile for every project?",
     answer:
       "Agile improves visibility, shortens feedback loops and helps teams deliver the most important outcomes first, whether that's a web app, a mobile app or an AI automation workflow.",
   },
@@ -69,9 +70,9 @@ const agileFaqs = [
 export const metadata: Metadata = buildMetadata({
   title: "Our Agile Delivery Approach",
   description:
-    "See how Oryen Solutions uses agile sprints, weekly demos and continuous improvement to reduce project risk and deliver web, SaaS, CRM and AI automation projects faster.",
+    "How oryensolutions uses agile sprints, weekly demos and continuous improvement to reduce risk and deliver web, SaaS, CRM and AI projects faster.",
   path: routes.agileMindset,
-  keywords: ["agile software delivery", "agile development company", "weekly sprint demos"],
+  keywords: ["agile software development company India", "agile software delivery", "scrum development team", "weekly sprint demos", "dedicated agile team India"],
 });
 
 export default function AgileMindsetPage() {
@@ -85,12 +86,12 @@ export default function AgileMindsetPage() {
           ]),
           webPageSchema({
             name: "Agile Delivery Approach",
-            description: "How Oryen Solutions uses agile delivery to accelerate software and automation projects.",
+            description: "How oryensolutions uses agile delivery to accelerate software and automation projects.",
             path: routes.agileMindset,
           }),
           articleSchema({
-            headline: "How Oryen Solutions Delivers Faster With Agile",
-            description: "An overview of the agile planning, sprint execution and continuous improvement methods used by Oryen Solutions.",
+            headline: "How oryensolutions Delivers Faster With Agile",
+            description: "An overview of the agile planning, sprint execution and continuous improvement methods used by oryensolutions.",
             path: routes.agileMindset,
           }),
           faqSchema([...agileFaqs]),
@@ -103,7 +104,7 @@ export default function AgileMindsetPage() {
         eyebrow="How we work"
         title={
           <>
-            Agile delivery: <span className="text-gradient">see progress every week</span>, not just at the end
+            Agile delivery: <BrandGradient>see progress every week</BrandGradient>, not just at the end
           </>
         }
         description="Agile isn't just a process for us. It's how we keep you in control, catch problems early and get working software into your hands faster."
@@ -159,14 +160,14 @@ export default function AgileMindsetPage() {
             <div className="grid grid-cols-[1fr_1fr_1fr] bg-slate-50 text-xs font-bold uppercase tracking-wider sm:grid-cols-[1.1fr_1fr_1fr]">
               <div className="px-4 py-4 text-slate-500 sm:px-6"> </div>
               <div className="px-4 py-4 text-slate-500 sm:px-6">Traditional</div>
-              <div className="bg-[var(--navy)] px-4 py-4 text-sky-300 sm:px-6">Oryen agile</div>
+              <div className="bg-[var(--primary)] px-4 py-4 text-white sm:px-6">Oryen agile</div>
             </div>
             {comparison.map((row) => (
               <div key={row.topic} className="grid grid-cols-[1fr_1fr_1fr] border-t border-slate-200 text-sm sm:grid-cols-[1.1fr_1fr_1fr]">
                 <div className="px-4 py-4 font-semibold text-[var(--navy)] sm:px-6">{row.topic}</div>
                 <div className="px-4 py-4 text-slate-500 sm:px-6">{row.traditional}</div>
-                <div className="flex items-start gap-2 bg-[var(--navy)] px-4 py-4 font-semibold text-white sm:px-6">
-                  <CheckIcon className="mt-0.5 h-4 w-4 shrink-0 text-emerald-300" />
+                <div className="flex items-start gap-2 bg-sky-50 px-4 py-4 font-semibold text-[var(--text-heading)] sm:px-6">
+                  <CheckIcon className="mt-0.5 h-4 w-4 shrink-0 text-[var(--primary)]" />
                   {row.agile}
                 </div>
               </div>

@@ -8,17 +8,19 @@ import { PageHero } from "@/components/sections/PageHero";
 import { ArrowRightIcon } from "@/components/ui/icons";
 import { blogPath, blogPosts, formatDate, readingMinutes } from "@/lib/blog";
 import { absoluteUrl, breadcrumbList, buildMetadata, routes, webPageSchema } from "@/lib/site";
+import { Badge } from "@/components/ui/badge";
+import { BrandGradient, GlowCard, Reveal } from "@/components/ui/brand";
 
 // Intentionally not linked from the navbar or footer; discovered via sitemap.xml and internal links.
 
 const description =
-  "Practical guides on software development costs, AI automation, AI agents, SaaS MVPs, CRMs, API integration and choosing the right tech stack, from the Oryen Solutions team.";
+  "Practical guides on software development cost, AI automation, AI agents, SaaS MVPs, CRMs and outsourcing to India, from the oryensolutions team.";
 
 export const metadata: Metadata = buildMetadata({
   title: "Blog: Software, AI Automation & SaaS Guides",
   description,
   path: routes.blog,
-  keywords: ["software development blog", "AI automation guides", "SaaS development guide"],
+  keywords: ["oryensolutions blog", "software development blog", "app development cost guides", "outsourcing to India guide", "AI automation guides", "SaaS development guide"],
 });
 
 export default function BlogIndexPage() {
@@ -30,7 +32,7 @@ export default function BlogIndexPage() {
             { name: "Home", path: routes.home },
             { name: "Blog", path: routes.blog },
           ]),
-          webPageSchema({ name: "Oryen Solutions Blog", description, path: routes.blog, type: "CollectionPage" }),
+          webPageSchema({ name: "oryensolutions Blog", description, path: routes.blog, type: "CollectionPage" }),
           {
             "@context": "https://schema.org",
             "@type": "ItemList",
@@ -50,7 +52,7 @@ export default function BlogIndexPage() {
         eyebrow="Insights & guides"
         title={
           <>
-            Practical guides for <span className="text-gradient">building better software</span>
+            Practical guides for <BrandGradient>building better software</BrandGradient>
           </>
         }
         description={description}
@@ -58,13 +60,11 @@ export default function BlogIndexPage() {
 
       <section className="py-16 sm:py-20">
         <div className="mx-auto grid w-full max-w-7xl gap-6 px-4 sm:px-6 md:grid-cols-2 lg:grid-cols-3 lg:px-8">
-          {blogPosts.map((post) => (
-            <Link
-              key={post.slug}
-              href={blogPath(post.slug)}
-              className="group flex flex-col rounded-3xl border border-slate-200 bg-white p-7 transition hover:-translate-y-1 hover:border-sky-200 hover:shadow-[0_24px_50px_rgba(2,16,36,0.08)]"
-            >
-              <p className="text-xs font-bold uppercase tracking-[0.14em] text-[var(--primary)]">{post.category}</p>
+          {blogPosts.map((post, index) => (
+            <Reveal key={post.slug} delay={(index % 3) * 0.08} distance={30}>
+            <GlowCard className="h-full p-0">
+            <Link href={blogPath(post.slug)} className="group flex h-full flex-col p-7">
+              <Badge variant="secondary" className="bg-sky-50 font-bold uppercase tracking-[0.12em] text-[var(--primary)]">{post.category}</Badge>
               <h2 className="mt-3 text-xl font-bold leading-snug text-[var(--navy)] group-hover:text-[var(--primary)]">{post.title}</h2>
               <p className="mt-3 flex-1 text-[15px] leading-7 text-[var(--text-body)]">{post.excerpt}</p>
               <div className="mt-6 flex items-center justify-between text-sm text-slate-500">
@@ -74,6 +74,8 @@ export default function BlogIndexPage() {
                 <ArrowRightIcon className="h-4 w-4 text-[var(--primary)] transition-transform group-hover:translate-x-1" />
               </div>
             </Link>
+            </GlowCard>
+            </Reveal>
           ))}
         </div>
       </section>

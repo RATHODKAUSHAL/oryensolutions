@@ -2,9 +2,9 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Oryen Solutions",
+    name: "oryensolutions",
     short_name: "Oryen",
-    description: "Web development, mobile apps, AI automation, and custom software solutions from Oryen Solutions.",
+    description: "Web development, mobile apps, AI automation, and custom software solutions from oryensolutions.",
     start_url: "/",
     display: "standalone",
     background_color: "#ffffff",

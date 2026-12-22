@@ -1,6 +1,6 @@
 import { ogContentType, ogSize, renderOgCard } from "@/lib/og";
 
-export const alt = "Software development cost calculator – Oryen Solutions";
+export const alt = "Software development cost calculator – oryensolutions";
 export const size = ogSize;
 export const contentType = ogContentType;
 

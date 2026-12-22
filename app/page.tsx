@@ -20,22 +20,33 @@ import { blogPostMap } from "@/lib/blog";
 import { homeFaqs } from "@/lib/faqs";
 import { breadcrumbList, buildMetadata, faqSchema, routes, serviceSchema, webPageSchema } from "@/lib/site";
 
-const homeTitle = "Oryen Solutions – Custom Software & App Development Company";
+const homeTitle = "oryensolutions | Software Company in Ahmedabad, India";
 
 export const metadata: Metadata = {
   ...buildMetadata({
     title: homeTitle,
     description:
-      "Oryen Solutions builds web platforms, mobile apps, CRM & ERP systems, SaaS products and startup MVPs for clients in the US and worldwide, across 10+ industries. Book a free consultation.",
+      "oryensolutions is a software company in Ahmedabad, India building web apps, React Native mobile apps, custom CRMs, SaaS and AI automation for global clients.",
     path: routes.home,
-    keywords: ["custom software development", "mobile app development company", "CRM development company", "SaaS development company"],
+    keywords: [
+      "oryensolutions",
+      "oryen solutions",
+      "oryensolutions.com",
+      "software company in Ahmedabad",
+      "custom software development company India",
+      "outsource software development to India",
+      "hire dedicated developers India",
+      "mobile app development company India",
+      "AI agent development company",
+      "custom CRM development",
+    ],
   }),
   // Brand first, and never suffixed by the layout's title template.
   title: { absolute: homeTitle },
 };
 
 /** The guides that already earn search impressions get the strongest internal link: the home page. */
-const featuredGuides = ["outsourcing-software-development-to-india", "mobile-app-development-cost", "custom-software-development-cost-india"]
+const featuredGuides = ["outsourcing-software-development-to-india", "mobile-app-development-cost", "hire-dedicated-developers-india"]
   .map((slug) => blogPostMap[slug])
   .filter(Boolean);
 
@@ -46,9 +57,9 @@ export default function Home() {
         data={[
           breadcrumbList([{ name: "Home", path: routes.home }]),
           webPageSchema({
-            name: "Oryen Solutions Home",
+            name: "oryensolutions | Software Company in Ahmedabad, India",
             description:
-              "Homepage for Oryen Solutions, a software development company offering web development, mobile apps, AI automation, and software integration services.",
+              "Homepage for oryensolutions, a software development company offering web development, mobile apps, AI automation, and software integration services.",
             path: routes.home,
           }),
           faqSchema([...homeFaqs]),
